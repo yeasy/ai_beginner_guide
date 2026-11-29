@@ -19,7 +19,7 @@
 ## 从哪里开始
 
 - **第一次接触 AI** · 从[第一章](https://yeasy.gitbook.io/ai_beginner_guide/di-yi-bu-fen-ai-ji-chu-ru-men/01_ai_intro)开始，先了解人工智能有哪些类型、能做哪些事。
-- **想先动手试试** · 打开[提示词黄金三原则](https://yeasy.gitbook.io/ai_beginner_guide/di-san-bu-fen-shi-zhan-ying-yong-ji-qiao/11_prompt_basics/11.2_principles)，按书中的模板改写一个日常提问，对照两次回答。
+- **想先动手试试** · 打开[BROKE 提示词框架](https://yeasy.gitbook.io/ai_beginner_guide/di-san-bu-fen-shi-zhan-ying-yong-ji-qiao/11_prompt_basics/11.2_principles)，按书中的模板改写一个日常提问，对照两次回答。
 - **想用代码验证原理** · 具备 AI 基础并能用 Python 运行脚本的读者，可以读[机器学习原理](https://yeasy.gitbook.io/ai_beginner_guide/di-er-bu-fen-he-xin-ji-shu-jie-xi/04_machine_learning)，并做一个[线性回归实验](https://github.com/yeasy/ai_beginner_guide/blob/main/labs/README.md#运行方式)。
 
 基础使用与工程实践两条路线的前置条件、练习任务和验收标准见[附录 D · AI 学习路线图](https://yeasy.gitbook.io/ai_beginner_guide/fu-lu/appendix_d_learning_path)。

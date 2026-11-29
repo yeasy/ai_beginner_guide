@@ -90,7 +90,7 @@
 
 * [第十一章 提示词工程入门](11_prompt_basics/README.md)
   * [11.1 提示词工程简介](11_prompt_basics/11.1_what_is_prompt.md)
-  * [11.2 提示词黄金三原则](11_prompt_basics/11.2_principles.md)
+  * [11.2 BROKE 提示词框架](11_prompt_basics/11.2_principles.md)
   * [11.3 常用提示词模式](11_prompt_basics/11.3_patterns.md)
   * [11.4 常见错误清单](11_prompt_basics/11.4_mistakes.md)
   * [11.5 提示词工程的失效边界](11_prompt_basics/11.5_when_prompting_fails.md)

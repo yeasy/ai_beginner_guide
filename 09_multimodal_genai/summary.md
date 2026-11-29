@@ -11,12 +11,11 @@
 
 **图像生成技术**
 - 扩散模型是当前主流方法
-- 主要模型：DALL-E、Midjourney、Stable Diffusion
+- 代表产品：Stable Diffusion（开源）、Midjourney
 - 广泛应用于创意设计、电商等领域
 
 **视频与音频生成**
 - 视频生成技术快速发展（Sora、Runway）
-- 语音合成在不少场景已接近可商用水平（如配音、客服、辅助播报）
 - 音乐生成成为可能（Suno、Udio）
 
 **多模态融合应用**
