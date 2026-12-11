@@ -23,7 +23,9 @@ BUILD_WORKFLOWS = (
 )
 MDPRESS_WORKFLOWS = BUILD_WORKFLOWS + (ROOT / ".github/workflows/preview-pdf.yml",)
 VERIFIER = ROOT / "tools/verify_artifacts.py"
-# 允许出现在 workflow 里的第三方 action。版本不写死——见下方跨文件一致性断言。
+# 共享的合并步骤锁定在没有发布标签的提交。
+SHARED_AUTOMERGE_ACTION = "yeasy/AgentGo/.github/actions/dependency-automerge"
+# 允许出现在 workflow 里的 action。版本不写死——见下方跨文件一致性断言。
 ALLOWED_ACTIONS = frozenset(
     {
         "actions/checkout",
@@ -32,6 +34,7 @@ ALLOWED_ACTIONS = frozenset(
         "browser-actions/setup-chrome",
         "dependabot/fetch-metadata",
         "softprops/action-gh-release",
+        SHARED_AUTOMERGE_ACTION,
     }
 )
 TEST_REPOSITORY = "owner/repo"
@@ -268,16 +271,21 @@ class WorkflowSafetyTests(unittest.TestCase):
                 self.assertGreater(len(uses_lines), 0)
                 for line in uses_lines:
                     match = re.search(
-                        r"uses:\s+(?P<action>[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)@"
-                        r"(?P<sha>[0-9a-f]{40})\s+#\s+(?P<version>v\d+\.\d+\.\d+)\s*$",
+                        r"uses:\s+(?P<action>[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)+)@"
+                        r"(?P<sha>[0-9a-f]{40})(?:\s+#\s+(?P<version>v\d+\.\d+\.\d+))?\s*$",
                         line,
                     )
                     self.assertIsNotNone(match, line)
                     action = match.group("action")
                     self.assertIn(action, ALLOWED_ACTIONS)
-                    observed.setdefault(action, set()).add(
-                        (match.group("sha"), match.group("version"))
+                    version = match.group("version") or ""
+                    shared_automerge = (
+                        workflow.name == "dependabot-automerge.yml"
+                        and action == SHARED_AUTOMERGE_ACTION
                     )
+                    if not shared_automerge:
+                        self.assertTrue(version, line)
+                    observed.setdefault(action, set()).add((match.group("sha"), version))
                 self.assertIn("permissions:", text)
                 if "actions/checkout@" in text:
                     checkout_index = text.index("actions/checkout@")
