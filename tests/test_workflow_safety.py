@@ -304,6 +304,68 @@ class WorkflowSafetyTests(unittest.TestCase):
                     f"{action} is pinned inconsistently across workflows: {sorted(pins)}",
                 )
 
+    def test_native_language_switch_and_downloads(self) -> None:
+        languages = (ROOT / "LANGS.md").read_text(encoding="utf-8").splitlines()
+        self.assertEqual(languages, ["* [中文](.)", "* [English](en/)"])
+        base = "https://github.com/yeasy/ai_beginner_guide/releases/download/preview-pdf/"
+        for path in [ROOT / "README.md", ROOT / "en/README.md"]:
+            navigation = path.read_text(encoding="utf-8").splitlines()[6]
+            for pdf in ["ai_beginner_guide.pdf", "ai_beginner_guide-en.pdf"]:
+                self.assertRegex(navigation, r"\[[^\]]*PDF[^\]]*\]\(" + re.escape(base + pdf) + r"\)")
+
+    def test_pdf_build_maps_localized_titles_and_rejects_incomplete_pairs(self) -> None:
+        with tempfile.TemporaryDirectory() as directory:
+            work = Path(directory)
+            mdpress = work / "mdpress"
+            mdpress.write_text(
+                '#!/bin/bash\nset -eu\n'
+                '[[ "$1 $2 $3 $4" == "build --format pdf --output" ]]\n'
+                'mkdir -p "$5/en"\n'
+                'echo zh > "$5/零基础学-AI.pdf"\n'
+                'if [[ $PAIR == yes ]]; then echo en > "$5/en/AI-for-Beginners.pdf"; fi\n'
+            )
+            mdpress.chmod(0o755)
+            for pair in ("no", "yes"):
+                base = work / "dist/ai_beginner_guide-v1.0"
+                result = subprocess.run(
+                    ["bash", "tools/build_pdfs.sh", str(base)],
+                    cwd=ROOT,
+                    env={**os.environ, "PATH": f"{work}:{os.environ['PATH']}", "PAIR": pair},
+                    capture_output=True,
+                    text=True,
+                )
+                if pair == "no":
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertEqual(list(base.parent.iterdir()), [])
+                else:
+                    self.assertEqual(result.returncode, 0, result.stderr)
+                    self.assertEqual(Path(f"{base}.pdf").read_text().strip(), "zh")
+                    self.assertEqual(Path(f"{base}-en.pdf").read_text().strip(), "en")
+
+    def test_both_pdfs_are_built_verified_and_transferred(self) -> None:
+        for workflow in MDPRESS_WORKFLOWS:
+            with self.subTest(workflow=workflow.name):
+                text = workflow.read_text(encoding="utf-8")
+                build = job_block(text, "build")
+                stem = "ai_beginner_guide"
+                if workflow.name == "auto-release.yml":
+                    stem += "-${TAG}"
+                self.assertIn(f'bash tools/build_pdfs.sh "dist/{stem}"', build)
+                self.assertIn("sha256sum en/README.md", build)
+                self.assertIn("--readme en/README.md", build)
+                self.assertIn('--expected-readme-sha "$EXPECTED_EN_README_SHA"', build)
+                self.assertIn('--expected-title "AI for Beginners"', build)
+                self.assertIn(f'--pdf "dist/{stem}-en.pdf"', build)
+                checksum = next(line for line in build.splitlines() if "> SHA256SUMS" in line)
+                for suffix in [".pdf", "-en.pdf"]:
+                    self.assertIn(stem + suffix, checksum)
+                    if workflow.name != "auto-release.yml":
+                        self.assertIn(f"            dist/{stem}{suffix}\n", build)
+        preview = (WORKFLOW_DIR / "preview-pdf.yml").read_text(encoding="utf-8")
+        upload = next(line for line in preview.splitlines() if "gh release upload" in line)
+        for name in ["ai_beginner_guide.pdf", "ai_beginner_guide-en.pdf", "SHA256SUMS"]:
+            self.assertIn("dist/" + name, upload)
+
     def test_builds_require_verified_pdf_html_and_source_integrity(self) -> None:
         for workflow in BUILD_WORKFLOWS:
             with self.subTest(workflow=workflow.name):
@@ -312,7 +374,6 @@ class WorkflowSafetyTests(unittest.TestCase):
                 self.assertIn("sha256sum README.md", text)
                 self.assertIn("tools/verify_artifacts.py", text)
                 self.assertIn("--expected-readme-sha", text)
-                self.assertRegex(text, r"mdpress build --format pdf --output dist/[^\s]+\.pdf")
                 self.assertIn("tools/build_html_reader.py", text)
                 self.assertIn("timeout --signal=TERM 8m python3 tools/render_mermaid.py", text)
                 # Mermaid 渲染失败必须让流水线红，不能降级发布带原始源码的版本
@@ -330,7 +391,7 @@ class WorkflowSafetyTests(unittest.TestCase):
         self.assertIn("python3 tools/verify_artifacts.py", preview)
         self.assertIn("--expected-readme-sha", preview)
         self.assertIn("--pdf dist/ai_beginner_guide.pdf", preview)
-        self.assertIn("sha256sum ai_beginner_guide.pdf > SHA256SUMS", preview)
+        self.assertIn("sha256sum ai_beginner_guide.pdf ai_beginner_guide-en.pdf > SHA256SUMS", preview)
         self.assertIn("sha256sum -c SHA256SUMS", preview)
         self.assertIn("dist/SHA256SUMS", preview)
         self.assertLess(
@@ -552,6 +613,14 @@ class ArtifactVerifierTests(unittest.TestCase):
             except SystemExit as error:
                 self.fail(f"PDF-only artifact verification must be supported: {error}")
         self.assertIsNone(args.html)
+
+    def test_each_edition_requires_its_own_chapter_marker(self) -> None:
+        verifier = load_verifier()
+        heading = "Chapter 1. An Introduction to Artificial Intelligence"
+        verifier.validate_book_text("AI for Beginners\n" + heading, expected_title="AI for Beginners")
+        for title, wrong_marker in [("AI for Beginners", "第一章"), ("零基础学 AI", heading)]:
+            with self.subTest(title=title), self.assertRaises(verifier.ArtifactVerificationError):
+                verifier.validate_book_text(title + "\n" + wrong_marker, expected_title=title)
 
     def test_readme_hash_detects_source_mutation(self) -> None:
         verifier = load_verifier()

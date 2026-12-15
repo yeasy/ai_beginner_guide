@@ -12,7 +12,11 @@ from pathlib import Path
 
 
 DEFAULT_TITLE = "零基础学 AI"
-REQUIRED_BOOK_MARKERS = ("第一章",)
+ENGLISH_TITLE = "AI for Beginners"
+CHAPTER_MARKERS = {
+    DEFAULT_TITLE: "第一章",
+    ENGLISH_TITLE: "Chapter 1. An Introduction to Artificial Intelligence",
+}
 FORBIDDEN_MDPRESS_MARKERS = (
     "Why Teams Use mdPress",
     "Get Started In 60 Seconds",
@@ -43,14 +47,12 @@ def verify_readme(path: Path, expected_sha256: str) -> None:
 
 
 def validate_book_text(text: str, expected_title: str = DEFAULT_TITLE) -> None:
-    normalized = html.unescape(text)
+    normalized = " ".join(html.unescape(text).split())
     if expected_title not in normalized:
         raise ArtifactVerificationError(f"artifact is missing the book title: {expected_title}")
-    missing = [marker for marker in REQUIRED_BOOK_MARKERS if marker not in normalized]
-    if missing:
-        raise ArtifactVerificationError(
-            "artifact is missing expected book content: " + ", ".join(missing)
-        )
+    chapter = CHAPTER_MARKERS[expected_title]
+    if chapter not in normalized:
+        raise ArtifactVerificationError(f"artifact is missing expected book content: {chapter}")
     polluted = [marker for marker in FORBIDDEN_MDPRESS_MARKERS if marker in normalized]
     if polluted:
         raise ArtifactVerificationError(
@@ -95,7 +97,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--expected-readme-sha", required=True)
     parser.add_argument("--pdf", type=Path, required=True)
     parser.add_argument("--html", type=Path)
-    parser.add_argument("--expected-title", default=DEFAULT_TITLE)
+    parser.add_argument("--expected-title", choices=CHAPTER_MARKERS, default=DEFAULT_TITLE)
     return parser.parse_args()
 
 

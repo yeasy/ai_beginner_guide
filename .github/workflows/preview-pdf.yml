@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   build:
-    name: Build and verify preview PDF
+    name: Build and verify preview PDFs
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -28,7 +28,9 @@ jobs:
         run: python3 check_project_rules.py
 
       - name: Record source integrity
-        run: echo "EXPECTED_README_SHA=$(sha256sum README.md | awk '{print $1}')" >> "$GITHUB_ENV"
+        run: |
+          echo "EXPECTED_README_SHA=$(sha256sum README.md | awk '{print $1}')" >> "$GITHUB_ENV"
+          echo "EXPECTED_EN_README_SHA=$(sha256sum en/README.md | awk '{print $1}')" >> "$GITHUB_ENV"
 
       - name: Install Chromium and CJK fonts
         uses: browser-actions/setup-chrome@48ad923757ca74d66703209fe939badbdf80f2f4 # v2.2.0
@@ -58,24 +60,25 @@ jobs:
           tar --extract --gzip --file "$archive" --directory "$extract_dir" mdpress
           sudo install -m 0755 "$extract_dir/mdpress" /usr/local/bin/mdpress
           echo "${EXPECTED_README_SHA}  README.md" | sha256sum -c -
+          echo "${EXPECTED_EN_README_SHA}  en/README.md" | sha256sum -c -
           mdpress --version
 
-      - name: Build latest preview PDF
+      - name: Build latest preview PDFs
         run: |
-          # mdPress PDF generation drives headless Chrome, which intermittently dies with
-          # "websocket url timeout reached" + dbus errors. Retry the build, not the whole job.
-          mdpress() { local a; for a in 1 2 3; do command mdpress "$@" && return 0;
-            echo "::warning::mdpress attempt $a failed; retrying in 10s"; sleep 10; done; return 1; }
-          mkdir -p dist
-          mdpress build --format pdf --output dist/ai_beginner_guide.pdf
+          bash tools/build_pdfs.sh "dist/ai_beginner_guide"
 
-      - name: Verify preview PDF and checksum
+      - name: Verify preview PDFs and checksums
         run: |
           python3 tools/verify_artifacts.py \
             --readme README.md \
             --expected-readme-sha "$EXPECTED_README_SHA" \
             --pdf dist/ai_beginner_guide.pdf
-          (cd dist && sha256sum ai_beginner_guide.pdf > SHA256SUMS)
+          python3 tools/verify_artifacts.py \
+            --readme en/README.md \
+            --expected-readme-sha "$EXPECTED_EN_README_SHA" \
+            --expected-title "AI for Beginners" \
+            --pdf "dist/ai_beginner_guide-en.pdf"
+          (cd dist && sha256sum ai_beginner_guide.pdf ai_beginner_guide-en.pdf > SHA256SUMS)
           (cd dist && sha256sum -c SHA256SUMS)
 
       - name: Transfer verified preview artifacts
@@ -84,12 +87,13 @@ jobs:
           name: ai_beginner_guide-preview
           path: |
             dist/ai_beginner_guide.pdf
+            dist/ai_beginner_guide-en.pdf
             dist/SHA256SUMS
           if-no-files-found: error
           retention-days: 1
 
   publish:
-    name: Publish verified preview PDF
+    name: Publish verified preview PDFs
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -111,7 +115,7 @@ jobs:
       - name: Write release notes
         run: |
           cat > dist/release-notes.md <<EOF
-          Auto-updated preview PDF from \`${GITHUB_SHA::7}\`.
+          Chinese and English PDF previews from \`${GITHUB_SHA::7}\`.
 
           - Branch: \`${GITHUB_REF_NAME}\`
           - Commit: https://github.com/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA}
@@ -191,4 +195,4 @@ jobs:
         run: gh release delete-asset preview-pdf latest.pdf -y || true
 
       - name: Upload verified preview artifacts
-        run: gh release upload preview-pdf dist/ai_beginner_guide.pdf dist/SHA256SUMS --clobber
+        run: gh release upload preview-pdf dist/ai_beginner_guide.pdf dist/ai_beginner_guide-en.pdf dist/SHA256SUMS --clobber

@@ -4,7 +4,7 @@
 
 **[在线阅读](https://baohua.ai/books/ai_beginner_guide/)** · [English edition](https://baohua.ai/books/ai_beginner_guide/en/) · [GitBook 阅读](https://yeasy.gitbook.io/ai_beginner_guide/di-yi-bu-fen-ai-ji-chu-ru-men/01_ai_intro)
 
-[全书目录（GitHub）](https://github.com/yeasy/ai_beginner_guide/blob/main/SUMMARY.md) · [正式 PDF（发布页）](https://github.com/yeasy/ai_beginner_guide/releases/latest)
+[全书目录（GitHub）](https://github.com/yeasy/ai_beginner_guide/blob/main/SUMMARY.md) · [中文 PDF 预览版](https://github.com/yeasy/ai_beginner_guide/releases/download/preview-pdf/ai_beginner_guide.pdf) · [英文 PDF 预览版](https://github.com/yeasy/ai_beginner_guide/releases/download/preview-pdf/ai_beginner_guide-en.pdf) · [正式 PDF（发布页）](https://github.com/yeasy/ai_beginner_guide/releases/latest)
 
 <img src="cover.jpg" width="210" alt="零基础学 AI 封面">
 
@@ -67,14 +67,15 @@
 
 <summary>本地开发与预览</summary>
 
-安装 [mdPress](https://github.com/yeasy/mdpress) 后，在仓库根目录启动本地预览，再打开 `http://localhost:9000`。
+安装 [mdPress](https://github.com/yeasy/mdpress) 后，在仓库根目录启动本地预览，打开 `http://localhost:9000` 即可切换中英文。以下命令已在 mdPress 0.23.1 上验证。
 
 ```bash
-brew install --cask yeasy/tap/mdpress-cli
-mdpress-cli serve
+mdpress serve
 ```
 
-[默认分支 PDF 预览版](https://github.com/yeasy/ai_beginner_guide/releases/download/preview-pdf/ai_beginner_guide.pdf)随主线更新，正式版本以发布页为准。
+若安装的是同版本的 Homebrew 包 `mdpress-cli`，请用 `mdpress-cli serve`。
+
+中英文 PDF 预览版随主线更新，正式版本以发布页为准。
 
 </details>
 

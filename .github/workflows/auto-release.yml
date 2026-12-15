@@ -21,7 +21,9 @@ jobs:
           persist-credentials: false
 
       - name: Record source integrity
-        run: echo "EXPECTED_README_SHA=$(sha256sum README.md | awk '{print $1}')" >> "$GITHUB_ENV"
+        run: |
+          echo "EXPECTED_README_SHA=$(sha256sum README.md | awk '{print $1}')" >> "$GITHUB_ENV"
+          echo "EXPECTED_EN_README_SHA=$(sha256sum en/README.md | awk '{print $1}')" >> "$GITHUB_ENV"
 
       - name: Install Chromium
         id: setupchrome
@@ -49,6 +51,7 @@ jobs:
           tar --extract --gzip --file "$archive" --directory "$extract_dir" mdpress
           sudo install -m 0755 "$extract_dir/mdpress" /usr/local/bin/mdpress
           echo "${EXPECTED_README_SHA}  README.md" | sha256sum -c -
+          echo "${EXPECTED_EN_README_SHA}  en/README.md" | sha256sum -c -
           mdpress --version
 
       - name: Install locked Mermaid CLI
@@ -79,12 +82,8 @@ jobs:
         env:
           TAG: ${{ steps.tag.outputs.SAFE_TAG_NAME }}
         run: |
-          # mdPress PDF generation drives headless Chrome, which intermittently dies with
-          # "websocket url timeout reached" + dbus errors. Retry the build, not the whole job.
-          mdpress() { local a; for a in 1 2 3; do command mdpress "$@" && return 0;
-            echo "::warning::mdpress attempt $a failed; retrying in 10s"; sleep 10; done; return 1; }
-          mkdir -p dist /tmp/mmsvg
-          mdpress build --format pdf --output dist/ai_beginner_guide-${TAG}.pdf
+          bash tools/build_pdfs.sh "dist/ai_beginner_guide-${TAG}"
+          mkdir -p /tmp/mmsvg
           if ! timeout --signal=TERM 8m python3 tools/render_mermaid.py --book-dir . --svg-out /tmp/mmsvg --strict; then
             echo "::error::Mermaid rendering failed — refusing to publish an edition with raw diagram source."
             exit 1
@@ -101,7 +100,12 @@ jobs:
             --expected-readme-sha "$EXPECTED_README_SHA" \
             --pdf "dist/ai_beginner_guide-${TAG}.pdf" \
             --html "dist/ai_beginner_guide-${TAG}.html"
-          (cd dist && sha256sum "ai_beginner_guide-${TAG}.pdf" "ai_beginner_guide-${TAG}.html" > SHA256SUMS)
+          python3 tools/verify_artifacts.py \
+            --readme en/README.md \
+            --expected-readme-sha "$EXPECTED_EN_README_SHA" \
+            --expected-title "AI for Beginners" \
+            --pdf "dist/ai_beginner_guide-${TAG}-en.pdf"
+          (cd dist && sha256sum "ai_beginner_guide-${TAG}.pdf" "ai_beginner_guide-${TAG}-en.pdf" "ai_beginner_guide-${TAG}.html" > SHA256SUMS)
           (cd dist && sha256sum -c SHA256SUMS)
 
       - name: Transfer verified editions

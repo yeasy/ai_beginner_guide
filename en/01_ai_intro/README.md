@@ -4,9 +4,9 @@
 
 ---
 
-Artificial intelligence (AI) was once the stuff of science fiction. Today a voice assistant reads your schedule in the morning, a navigation app finds a route through traffic, and an online store recommends products. In the evening, a streaming service suggests a film you might enjoy.
+Artificial intelligence (AI), once a theme of science fiction, is now part of everyday life. A voice assistant reads your morning schedule. A navigation app plans a route around traffic. Online stores recommend products, and streaming services suggest films.
 
-All these services use AI. What do they have in common? How do they work, and how might they change our lives?
+How do these services use AI? What do they have in common, and how might they change our lives?
 
 This chapter introduces the basic idea behind AI, traces its history, and looks at how different kinds of AI work in practice.
 

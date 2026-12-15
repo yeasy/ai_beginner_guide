@@ -4,9 +4,9 @@
 
 ---
 
-Training and running models such as those behind ChatGPT and Claude requires substantial computing power. The choice of chip influences how much a model costs to run and whether it can operate on a phone, a laptop, or a cloud server.
+The models behind ChatGPT and Claude require substantial computing power for both training and inference. The choice of chip influences how much a model costs to run and whether it can operate on a phone, a laptop, or a cloud server.
 
-Quantum computers are also available for experiments. Their potential advantages in simulation and optimization, and their implications for cryptography, differ from the demands of training or running today’s AI models.
+Researchers are exploring how quantum computers might help with simulation and optimization and what they could mean for cryptography. Their usefulness for training and running today’s AI models is a separate question.
 
 ## In This Chapter
 
