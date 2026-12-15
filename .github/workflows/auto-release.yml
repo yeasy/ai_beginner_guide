@@ -36,8 +36,8 @@ jobs:
 
       - name: Install mdPress (checksum-verified)
         env:
-          MDPRESS_VERSION: "0.10.0"
-          MDPRESS_SHA256: "9c5f751dc859966329aa6c61a192657077e82a4f3ff1856323e7a3d523ca2897"
+          MDPRESS_VERSION: "0.23.0"
+          MDPRESS_SHA256: "5275940c2ccf63f5ef29ba505613e40189fb826ef5fa783a93b86317a0adc1a0"
         run: |
           archive="/tmp/mdpress_${MDPRESS_VERSION}_linux_amd64.tar.gz"
           extract_dir="$(mktemp -d)"
