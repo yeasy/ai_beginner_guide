@@ -2,7 +2,7 @@
 
 从认识 AI 到用它解决日常问题，无需编程基础。
 
-**[在线阅读](https://baohua.ai/books/ai_beginner_guide/)** · [GitBook 阅读](https://yeasy.gitbook.io/ai_beginner_guide/di-yi-bu-fen-ai-ji-chu-ru-men/01_ai_intro)
+**[在线阅读](https://baohua.ai/books/ai_beginner_guide/)** · [English edition](https://baohua.ai/books/ai_beginner_guide/en/) · [GitBook 阅读](https://yeasy.gitbook.io/ai_beginner_guide/di-yi-bu-fen-ai-ji-chu-ru-men/01_ai_intro)
 
 [全书目录（GitHub）](https://github.com/yeasy/ai_beginner_guide/blob/main/SUMMARY.md) · [正式 PDF（发布页）](https://github.com/yeasy/ai_beginner_guide/releases/latest)
 
