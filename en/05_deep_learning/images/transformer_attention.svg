@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="455" viewBox="0 0 920 455" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>How attention connects words</title>
+  <rect x="0" y="0" width="920" height="455" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How attention connects words</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="57" y="173.5" width="104" height="57" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
+  <text x="109" y="209.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">The</text>
+  <rect x="196" y="173.5" width="104" height="57" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
+  <text x="248" y="209.92" font-size="24" font-weight="700" fill="#087b74" text-anchor="middle">cat</text>
+  <rect x="335" y="173.5" width="104" height="57" fill="#ffffff" rx="12" stroke="#122f4b" stroke-width="2"/>
+  <text x="387" y="209.92" font-size="24" font-weight="700" fill="#122f4b" text-anchor="middle">sat</text>
+  <rect x="474" y="173.5" width="104" height="57" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
+  <text x="526" y="209.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">on</text>
+  <rect x="613" y="173.5" width="104" height="57" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
+  <text x="665" y="209.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">the</text>
+  <rect x="752" y="173.5" width="104" height="57" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
+  <text x="804" y="209.92" font-size="24" font-weight="700" fill="#087b74" text-anchor="middle">mat</text>
+  <path d="M375 167Q322 88 254 159 M399 167Q601 18 799 158" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(248 166) rotate(132)" d="M0 0L-13 -7.8V7.8Z" fill="#087b74"/>
+  <path transform="translate(805 165) rotate(39)" d="M0 0L-13 -7.8V7.8Z" fill="#087b74"/>
+  <text x="459" y="275" font-size="24" font-weight="500" fill="#122f4b" text-anchor="middle">For “sat,” the subject “cat” and the location “mat” both matter.</text>
+  <rect x="99" y="326" width="34" height="34" fill="#eaf1f8" rx="5" stroke="#285785" stroke-width="2"/>
+  <path d="M137 343L159.8 343" stroke="#285785" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(167 343) rotate(0)" d="M0 0L-9 -5.4V5.4Z" fill="#285785"/>
+  <path d="M570 302L570 315" stroke="#087b74" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(570 323) rotate(90)" d="M0 0L-10 -6V6Z" fill="#087b74"/>
+  <rect x="553" y="326" width="34" height="34" fill="#dff3ee" rx="5" stroke="#087b74" stroke-width="2"/>
+  <rect x="171" y="326" width="34" height="34" fill="#eaf1f8" rx="5" stroke="#285785" stroke-width="2"/>
+  <path d="M209 343L231.8 343" stroke="#285785" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(239 343) rotate(0)" d="M0 0L-9 -5.4V5.4Z" fill="#285785"/>
+  <path d="M642 302L642 315" stroke="#087b74" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(642 323) rotate(90)" d="M0 0L-10 -6V6Z" fill="#087b74"/>
+  <rect x="625" y="326" width="34" height="34" fill="#dff3ee" rx="5" stroke="#087b74" stroke-width="2"/>
+  <rect x="243" y="326" width="34" height="34" fill="#eaf1f8" rx="5" stroke="#285785" stroke-width="2"/>
+  <path d="M281 343L303.8 343" stroke="#285785" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(311 343) rotate(0)" d="M0 0L-9 -5.4V5.4Z" fill="#285785"/>
+  <path d="M714 302L714 315" stroke="#087b74" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(714 323) rotate(90)" d="M0 0L-10 -6V6Z" fill="#087b74"/>
+  <rect x="697" y="326" width="34" height="34" fill="#dff3ee" rx="5" stroke="#087b74" stroke-width="2"/>
+  <rect x="315" y="326" width="34" height="34" fill="#eaf1f8" rx="5" stroke="#285785" stroke-width="2"/>
+  <path d="M786 302L786 315" stroke="#087b74" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(786 323) rotate(90)" d="M0 0L-10 -6V6Z" fill="#087b74"/>
+  <rect x="769" y="326" width="34" height="34" fill="#dff3ee" rx="5" stroke="#087b74" stroke-width="2"/>
+  <path d="M460 304L460 422" stroke="#ccd8e3" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="224" y="405" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">RNN: one step at a time</text>
+  <text x="679" y="405" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">Transformer: parallel inputs</text>
+</svg>

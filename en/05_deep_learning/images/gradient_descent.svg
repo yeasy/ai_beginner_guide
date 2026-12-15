@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="437" viewBox="0 0 920 437" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Gradient descent</title>
+  <rect x="0" y="0" width="920" height="437" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Gradient descent</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M93 364L879.8 364" stroke="#425c73" stroke-width="2.6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(891 364) rotate(0)" d="M0 0L-14 -8.4V8.4Z" fill="#425c73"/>
+  <path d="M93 365L93 98.2" stroke="#425c73" stroke-width="2.6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(93 87) rotate(-90)" d="M0 0L-14 -8.4V8.4Z" fill="#425c73"/>
+  <text x="57" y="226" font-size="24" font-weight="500" fill="#425c73" text-anchor="middle" transform="rotate(-90 57 226)">Loss</text>
+  <text x="494" y="404" font-size="24" font-weight="500" fill="#425c73" text-anchor="middle">Parameter value</text>
+  <path d="M134 95 Q490 530 846 95" stroke="#285785" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M166.04 132.39L248.25 211.74" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(255.16 218.41) rotate(43.99)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
+  <circle cx="166.04" cy="132.39" r="8" fill="#ba4d28" stroke="#ffffff" stroke-width="2"/>
+  <path d="M262.16 223.41L327.52 265.06" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(335.62 270.22) rotate(32.51)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
+  <circle cx="262.16" cy="223.41" r="8" fill="#ba4d28" stroke="#ffffff" stroke-width="2"/>
+  <path d="M342.62 275.22L395.62 293.8" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(404.68 296.97) rotate(19.31)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
+  <circle cx="342.62" cy="275.22" r="8" fill="#ba4d28" stroke="#ffffff" stroke-width="2"/>
+  <path d="M411.68 301.97L473.43 306.76" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(483 307.5) rotate(4.43)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
+  <circle cx="411.68" cy="301.97" r="8" fill="#ba4d28" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="490" cy="312.5" r="8" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+  <text x="191" y="139" font-size="23" font-weight="700" fill="#ba4d28" text-anchor="start">Starting point</text>
+  <text x="512" y="347" font-size="23" font-weight="700" fill="#087b74" text-anchor="start">Minimum</text>
+</svg>

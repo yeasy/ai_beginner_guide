@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="444" viewBox="0 0 920 444" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>An agent learns from the consequences of its actions</title>
+  <rect x="0" y="0" width="920" height="444" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">An agent learns from the consequences of its actions</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="31" y="124" width="194" height="254" fill="#fff1dc" rx="18" stroke="none" stroke-width="1.5"/>
+  <rect x="695" y="124" width="194" height="254" fill="#dff3ee" rx="18" stroke="none" stroke-width="1.5"/>
+  <rect x="74" y="190" width="108" height="86" fill="#ffffff" rx="18" stroke="#ba4d28" stroke-width="5"/>
+  <circle cx="105" cy="226" r="7" fill="#ba4d28" stroke="none" stroke-width="2"/>
+  <circle cx="151" cy="226" r="7" fill="#ba4d28" stroke="none" stroke-width="2"/>
+  <path d="M108 250L148 250" stroke="#ba4d28" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M128 164L128 190" stroke="#ba4d28" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="128" cy="164" r="8" fill="#fff1dc" stroke="#ba4d28" stroke-width="5"/>
+  <path d="M63 215L63 248" stroke="#ba4d28" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M193 215L193 248" stroke="#ba4d28" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M728 218V160H855V285H728V240 M728 189H761V160 M761 189V219H732 M802 160V194H855 M816 194V250H780V285 M752 254V235H786 M845 251H855" stroke="#087b74" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="128" y="331" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">Agent</text>
+  <text x="792" y="331" font-size="25" font-weight="700" fill="#122f4b" text-anchor="middle">Environment</text>
+  <text x="460" y="144" font-size="25" font-weight="700" fill="#ba4d28" text-anchor="middle">Action (A)</text>
+  <path d="M241 160L666.4 160" stroke="#ba4d28" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(680 160) rotate(0)" d="M0 0L-17 -10.2V10.2Z" fill="#ba4d28"/>
+  <text x="460" y="249" font-size="25" font-weight="700" fill="#087b74" text-anchor="middle">New state (S)</text>
+  <path d="M680 265L254.6 265" stroke="#087b74" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(241 265) rotate(180)" d="M0 0L-17 -10.2V10.2Z" fill="#087b74"/>
+  <text x="460" y="354" font-size="25" font-weight="700" fill="#285785" text-anchor="middle">Reward (R)</text>
+  <path d="M680 370L254.6 370" stroke="#285785" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(241 370) rotate(180)" d="M0 0L-17 -10.2V10.2Z" fill="#285785"/>
+</svg>

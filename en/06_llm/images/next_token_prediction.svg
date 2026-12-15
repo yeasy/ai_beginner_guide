@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>How a language model predicts the next token</title>
+  <rect x="0" y="0" width="920" height="410" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How a language model predicts the next token</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="150" y="118" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Prompt</text>
+  <text x="433" y="118" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Model</text>
+  <text x="671" y="118" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Next token</text>
+  <text x="817" y="118" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Probability</text>
+  <rect x="32" y="180.5" width="234" height="83" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
+  <text x="149" y="231.57" font-size="29" font-weight="700" fill="#285785" text-anchor="middle">Bái rì yī shān</text>
+  <path d="M276 221L310.8 221" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(322 221) rotate(0)" d="M0 0L-14 -8.4V8.4Z" fill="#285785"/>
+  <rect x="329" y="177" width="209" height="90" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
+  <text x="433" y="215" font-size="24" font-weight="700" fill="#087b74" text-anchor="middle">Language</text>
+  <text x="433" y="245" font-size="24" font-weight="700" fill="#087b74" text-anchor="middle">model</text>
+  <path d="M538 221H568V161H592 M568 221V281H592 M568 221H592" stroke="#285785" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(601 161) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <rect x="610" y="138" width="270" height="46" fill="#087b74" rx="6" stroke="none" stroke-width="1.5"/>
+  <text x="672" y="169" font-size="24" font-weight="600" fill="#ffffff" text-anchor="middle">jìn</text>
+  <text x="819" y="169" font-size="24" font-weight="600" fill="#ffffff" text-anchor="middle">99%</text>
+  <path transform="translate(601 221) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <rect x="610" y="198" width="270" height="46" fill="#eaf1f8" rx="6" stroke="none" stroke-width="1.5"/>
+  <text x="672" y="229" font-size="24" font-weight="600" fill="#122f4b" text-anchor="middle">gāo</text>
+  <text x="819" y="229" font-size="24" font-weight="600" fill="#122f4b" text-anchor="middle">0.5%</text>
+  <path transform="translate(601 281) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <rect x="610" y="258" width="270" height="46" fill="#eaf1f8" rx="6" stroke="none" stroke-width="1.5"/>
+  <text x="672" y="289" font-size="24" font-weight="600" fill="#122f4b" text-anchor="middle">chóng</text>
+  <text x="819" y="289" font-size="24" font-weight="600" fill="#122f4b" text-anchor="middle">0.4%</text>
+  <path d="M34 334L886 334" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="37" y="376" font-size="22" font-weight="500" fill="#425c73" text-anchor="start">Most likely completion</text>
+  <text x="322" y="376" font-size="25" font-weight="700" fill="#087b74" text-anchor="start">Bái rì yī shān jìn</text>
+  <text x="884" y="376" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">Illustrative probabilities</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="394" viewBox="0 0 920 394" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Fast and slow thinking</title>
+  <rect x="0" y="0" width="920" height="394" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Fast and slow thinking</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="31" y="90" width="408" height="276" fill="#fff1dc" rx="14" stroke="none" stroke-width="1.5"/>
+  <text x="235" y="139" font-size="28" font-weight="700" fill="#ba4d28" text-anchor="middle">System 1</text>
+  <text x="235" y="177" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">Intuitive judgment</text>
+  <circle cx="91" cy="245" r="24" fill="#ffffff" stroke="#ba4d28" stroke-width="2"/>
+  <text x="91" y="253" font-size="22" font-weight="700" fill="#ba4d28" text-anchor="middle">A</text>
+  <path d="M120 245L340.4 245" stroke="#ba4d28" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(350 245) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
+  <circle cx="379" cy="245" r="24" fill="#ffffff" stroke="#ba4d28" stroke-width="2"/>
+  <text x="379" y="253" font-size="22" font-weight="700" fill="#ba4d28" text-anchor="middle">B</text>
+  <text x="235" y="310" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Recognize a familiar pattern</text>
+  <text x="235" y="340" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">and respond immediately.</text>
+  <rect x="481" y="90" width="408" height="276" fill="#eaf1f8" rx="14" stroke="none" stroke-width="1.5"/>
+  <text x="685" y="139" font-size="28" font-weight="700" fill="#285785" text-anchor="middle">System 2</text>
+  <text x="685" y="177" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">Deliberate reasoning</text>
+  <circle cx="541" cy="245" r="24" fill="#ffffff" stroke="#285785" stroke-width="2"/>
+  <text x="541" y="253" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">A</text>
+  <path d="M570 245L598.4 245" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(608 245) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <circle cx="637" cy="245" r="24" fill="#ffffff" stroke="#285785" stroke-width="2"/>
+  <text x="637" y="253" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">1</text>
+  <path d="M666 245L694.4 245" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(704 245) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <circle cx="733" cy="245" r="24" fill="#ffffff" stroke="#285785" stroke-width="2"/>
+  <text x="733" y="253" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">2</text>
+  <path d="M762 245L790.4 245" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(800 245) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <circle cx="829" cy="245" r="24" fill="#ffffff" stroke="#285785" stroke-width="2"/>
+  <text x="829" y="253" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">B</text>
+  <text x="685" y="310" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Work through the problem</text>
+  <text x="685" y="340" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">one step at a time.</text>
+</svg>

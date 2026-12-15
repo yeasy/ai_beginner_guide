@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="437" viewBox="0 0 920 437" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>Local and global minima</title>
+  <rect x="0" y="0" width="920" height="437" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Local and global minima</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M93 364L879.8 364" stroke="#425c73" stroke-width="2.6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(891 364) rotate(0)" d="M0 0L-14 -8.4V8.4Z" fill="#425c73"/>
+  <path d="M93 365L93 98.2" stroke="#425c73" stroke-width="2.6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(93 87) rotate(-90)" d="M0 0L-14 -8.4V8.4Z" fill="#425c73"/>
+  <text x="57" y="226" font-size="24" font-weight="500" fill="#425c73" text-anchor="middle" transform="rotate(-90 57 226)">Loss</text>
+  <text x="494" y="404" font-size="24" font-weight="500" fill="#425c73" text-anchor="middle">Parameter value</text>
+  <path d="M129 103 C149 156 180 223 275 223 C397 223 355 143 463 143 C548 143 552 292 700 292 C790 292 828 200 858 104" stroke="#285785" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M275 215Q500 -46 693 274" stroke="#087b74" stroke-width="3.5" fill="none" stroke-linecap="butt" stroke-linejoin="round" stroke-dasharray="10 7"/>
+  <path transform="translate(701 284) rotate(60)" d="M0 0L-15 -9V9Z" fill="#087b74"/>
+  <circle cx="275" cy="223" r="10" fill="#ba4d28" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="700" cy="292" r="10" fill="#087b74" stroke="#ffffff" stroke-width="2"/>
+  <text x="275" y="264" font-size="23" font-weight="700" fill="#ba4d28" text-anchor="middle">Local minimum</text>
+  <text x="700" y="332" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">Global minimum</text>
+  <text x="660" y="113" font-size="22" font-weight="700" fill="#087b74" text-anchor="middle">Momentum</text>
+</svg>

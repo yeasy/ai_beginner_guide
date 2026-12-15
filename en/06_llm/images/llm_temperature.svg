@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="443" viewBox="0 0 920 443" role="img" font-family="Arial, Helvetica, sans-serif">
+  <title>How temperature affects token selection</title>
+  <rect x="0" y="0" width="920" height="443" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How temperature affects token selection</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="151" y="114" font-size="23" font-weight="700" fill="#285785" text-anchor="middle">Most likely token</text>
+  <path d="M60 247L242 247" stroke="#285785" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="70" y="148" width="30" height="98" fill="#285785" rx="3" stroke="none" stroke-width="1.5"/>
+  <circle cx="151" cy="290" r="6" fill="#285785" stroke="none" stroke-width="2"/>
+  <text x="151" y="339" font-size="26" font-weight="700" fill="#285785" text-anchor="middle">0</text>
+  <text x="151" y="383" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">Code and calculations</text>
+  <text x="459" y="114" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">Moderate variation</text>
+  <path d="M368 247L550 247" stroke="#087b74" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="378" y="174" width="30" height="72" fill="#087b74" rx="3" stroke="none" stroke-width="1.5"/>
+  <rect x="422" y="230" width="30" height="16" fill="#087b74" rx="3" stroke="none" stroke-width="1.5"/>
+  <rect x="466" y="238" width="30" height="8" fill="#087b74" rx="3" stroke="none" stroke-width="1.5"/>
+  <rect x="510" y="244" width="30" height="2" fill="#087b74" rx="3" stroke="none" stroke-width="1.5"/>
+  <circle cx="459" cy="290" r="6" fill="#087b74" stroke="none" stroke-width="2"/>
+  <text x="459" y="339" font-size="26" font-weight="700" fill="#087b74" text-anchor="middle">0.5</text>
+  <text x="459" y="383" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">General writing</text>
+  <text x="767" y="114" font-size="23" font-weight="700" fill="#ba4d28" text-anchor="middle">More variation</text>
+  <path d="M676 247L858 247" stroke="#ba4d28" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="686" y="199" width="30" height="47" fill="#ba4d28" rx="3" stroke="none" stroke-width="1.5"/>
+  <rect x="730" y="220" width="30" height="26" fill="#ba4d28" rx="3" stroke="none" stroke-width="1.5"/>
+  <rect x="774" y="229" width="30" height="17" fill="#ba4d28" rx="3" stroke="none" stroke-width="1.5"/>
+  <rect x="818" y="238" width="30" height="8" fill="#ba4d28" rx="3" stroke="none" stroke-width="1.5"/>
+  <circle cx="767" cy="290" r="6" fill="#ba4d28" stroke="none" stroke-width="2"/>
+  <text x="767" y="339" font-size="26" font-weight="700" fill="#ba4d28" text-anchor="middle">1</text>
+  <text x="767" y="383" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">Poetry and ideas</text>
+  <path d="M151 290L212.6 290" stroke="#285785" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="151" cy="290" r="5" fill="#285785" stroke="none" stroke-width="2"/>
+  <path d="M212.6 290L274.2 290" stroke="#285785" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="212.6" cy="290" r="5" fill="#285785" stroke="none" stroke-width="2"/>
+  <path d="M274.2 290L335.8 290" stroke="#285785" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="274.2" cy="290" r="5" fill="#285785" stroke="none" stroke-width="2"/>
+  <path d="M335.8 290L397.4 290" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="335.8" cy="290" r="5" fill="#087b74" stroke="none" stroke-width="2"/>
+  <path d="M397.4 290L459 290" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="397.4" cy="290" r="5" fill="#087b74" stroke="none" stroke-width="2"/>
+  <path d="M459 290L520.6 290" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="459" cy="290" r="5" fill="#087b74" stroke="none" stroke-width="2"/>
+  <path d="M520.6 290L582.2 290" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="520.6" cy="290" r="5" fill="#087b74" stroke="none" stroke-width="2"/>
+  <path d="M582.2 290L643.8 290" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="582.2" cy="290" r="5" fill="#ba4d28" stroke="none" stroke-width="2"/>
+  <path d="M643.8 290L705.4 290" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="643.8" cy="290" r="5" fill="#ba4d28" stroke="none" stroke-width="2"/>
+  <path d="M705.4 290L767 290" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="705.4" cy="290" r="5" fill="#ba4d28" stroke="none" stroke-width="2"/>
+  <text x="460" y="425" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">Illustrative distributions for four candidate tokens</text>
+</svg>
