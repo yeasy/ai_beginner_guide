@@ -6,7 +6,7 @@ Learn how AI works and how to use it for everyday tasks. No programming experien
 
 [Contents on GitHub](https://github.com/yeasy/ai_beginner_guide/blob/main/en/SUMMARY.md) · [PDF releases (Chinese)](https://github.com/yeasy/ai_beginner_guide/releases/latest)
 
-<img src="cover.jpg" width="210" alt="Cover of the Chinese edition of AI for Beginners">
+<img src="../cover.jpg" width="210" alt="Cover of the Chinese edition of AI for Beginners">
 
 ## About This Book
 
