@@ -22,4 +22,4 @@
 - **11.4 避免常见错误**：新手最容易犯的错误
 - **11.5 当提示词失效时**：理解提示词工程的局限与突破方向
 
-> 💡 **延伸阅读**：如需系统掌握提示词工程，请参阅[《大模型提示词工程指南》](https://yeasy.gitbook.io/prompt_engineering_guide)和[《Claude 技术指南》](https://yeasy.gitbook.io/claude_guide)。
+> 💡 **延伸阅读**：如需系统掌握提示词工程，请参阅[《大模型提示词工程指南》](https://baohua.ai/books/prompt_engineering_guide/)和[《Claude 技术指南》](https://baohua.ai/books/claude_guide/)。

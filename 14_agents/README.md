@@ -22,4 +22,4 @@ AI 正在从聊天机器人演进为智能体（Agent），从只能“说”到
 
 - **[14.4 多智能体协作系统](14.4_multi_agent_systems.md)**：协作模式、架构与实战
 
-> 💡 **延伸阅读**：如需深入学习智能体技术，请参阅[《智能体 AI 权威指南》](https://yeasy.gitbook.io/agentic_ai_guide)和[《OpenClaw 从入门到精通》](https://yeasy.gitbook.io/openclaw_guide)。
+> 💡 **延伸阅读**：如需深入学习智能体技术，请参阅[《智能体 AI 权威指南》](https://baohua.ai/books/agentic_ai_guide/)和[《OpenClaw 入门到精通》](https://baohua.ai/books/openclaw_guide/)。

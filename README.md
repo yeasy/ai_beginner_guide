@@ -43,19 +43,19 @@
 
 ## 延伸阅读
 
-- [大模型提示词工程指南](https://yeasy.gitbook.io/prompt_engineering_guide/) · 系统练习任务拆解和提示词设计。
-- [智能体 AI 权威指南](https://yeasy.gitbook.io/agentic_ai_guide/) · 深入理解智能体的架构与协作。
-- [大模型原理与架构](https://yeasy.gitbook.io/llm_internals/) · 深入理解 Transformer、训练和推理。
+- [大模型提示词工程指南](https://baohua.ai/books/prompt_engineering_guide/) · 系统练习任务拆解和提示词设计。
+- [智能体 AI 权威指南](https://baohua.ai/books/agentic_ai_guide/) · 深入理解智能体的架构与协作。
+- [大模型原理与架构](https://baohua.ai/books/llm_internals/) · 深入理解 Transformer、训练和推理。
 
 <details>
 
 <summary>更多系列图书</summary>
 
-- [大模型上下文工程权威指南](https://yeasy.gitbook.io/context_engineering_guide/)
-- [Claude 技术指南](https://yeasy.gitbook.io/claude_guide/)
-- [大模型安全权威指南](https://yeasy.gitbook.io/ai_security_guide/)
-- [OpenClaw 从入门到精通](https://yeasy.gitbook.io/openclaw_guide/)
-- [智能体 Harness 工程指南](https://yeasy.gitbook.io/harness_engineering_guide/)
+- [大模型上下文工程权威指南](https://baohua.ai/books/context_engineering_guide/)
+- [Claude 技术指南](https://baohua.ai/books/claude_guide/)
+- [大模型安全权威指南](https://baohua.ai/books/ai_security_guide/)
+- [OpenClaw 入门到精通](https://baohua.ai/books/openclaw_guide/)
+- [智能体 Harness 工程指南](https://baohua.ai/books/harness_engineering_guide/)
 
 </details>
 

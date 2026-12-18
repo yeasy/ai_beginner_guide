@@ -20,4 +20,4 @@ This chapter examines individual agents, the platforms used to build them, and t
 
 - **[14.4 Collaborative Multi-Agent Systems](14.4_multi_agent_systems.md)**: Collaboration patterns, architecture, and hands-on examples
 
-> 💡 **Further Reading**: For an in-depth look at agent technology, see [The Definitive Guide to Agentic AI](https://yeasy.gitbook.io/agentic_ai_guide) and [OpenClaw: From Beginner to Expert](https://yeasy.gitbook.io/openclaw_guide).
+> 💡 **Further Reading**: For an in-depth look at agent technology, see [Agentic AI Guide](https://baohua.ai/books/agentic_ai_guide/en/) and [OpenClaw Guide](https://baohua.ai/books/openclaw_guide/en/).

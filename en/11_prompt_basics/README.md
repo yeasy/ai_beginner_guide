@@ -14,4 +14,4 @@ A response can be accurate and still miss the point. If the model lacks the audi
 - **11.4 Avoiding Common Mistakes**: The mistakes beginners are most likely to make
 - **11.5 When Prompts Fail**: Understanding the limits of prompt engineering and how to move beyond them
 
-> 💡 **Further Reading**: For a systematic introduction to prompt engineering, see the [Guide to Prompt Engineering for Large Language Models](https://yeasy.gitbook.io/prompt_engineering_guide) and the [Claude Technical Guide](https://yeasy.gitbook.io/claude_guide).
+> 💡 **Further Reading**: For a systematic introduction to prompt engineering, see the [Prompt Engineering Guide](https://baohua.ai/books/prompt_engineering_guide/en/) and the [Claude Technical Guide](https://baohua.ai/books/claude_guide/en/).
