@@ -50,22 +50,14 @@ Chapter 13 applies these techniques to weekly reports, travel planning, English 
 
 #### Key Figures
 
-```text
-Comparing results:
-- General-purpose AI alone: ✓ Usable, but results are poor
-- Refined prompts: ✓ Some improvement, especially when format, role, constraints, and acceptance criteria are clearer
-- Adding a RAG knowledge base: ✓ Usually more reliable for tasks such as answering questions about proprietary knowledge and retrieving internal documents
-- Full context engineering: ✓ Professional-quality results, but measure them using accuracy, recall, human review against acceptance criteria, or business metrics
+| Approach | Typical result | Cost |
+| --- | --- | --- |
+| Ask directly | Usable but generic | Lowest |
+| Refine the prompt | Clearer format, role, and requirements | A little time |
+| Add a RAG knowledge base | More reliable on internal material | Material must be organized and updated |
+| Full context engineering | Combines material, tools, and history | Highest cost and upkeep |
 
-Costs:
-- RAG systems: Costs depend on the size of the document collection, the vector database, update frequency, and how the system is operated and maintained.
-- API costs: Longer context usually increases token costs and latency.
-- ROI: Measure actual results using accuracy, recall, rework rates, human review against acceptance criteria, or business metrics.
-
-Context window sizes (2026):
-- Some long-context models already support a million tokens or more. Check the provider's current documentation for exact limits, regional availability, pricing, and model versions.
-- A bigger context window isn't always better. Larger windows typically mean higher costs, longer delays, and a greater need to select context carefully.
-```
+Judge whether it is worthwhile by accuracy, rework, and human review. A larger context window is not always better either. The more you put in, the more it costs, the longer it takes, and the more carefully you must select.
 
 #### Practical Advice
 
@@ -131,19 +123,13 @@ Context window sizes (2026):
 
 ##### How It Differs from Fine-Tuning
 
-```text
-Fine-tuning: Changes the model itself
-- High cost (requires GPUs and lengthy training)
-- Once complete, applies to every question
-- Best for: Teaching the model a consistent way to express itself, such as a fixed format, tone, or industry terminology
+| | Fine-tuning | Context engineering |
+| --- | --- | --- |
+| What changes | The model itself | The information given to the model |
+| Cost | Higher, with training data and computing power | Lower, mainly organizing and retrieving material |
+| Best for | A consistent way of speaking, such as a fixed format, tone, or industry phrasing | Facts the model does not know, such as current data and internal documents |
 
-Context engineering: Changes the input
-- Low cost (requires only a vector database)
-- Used only when needed
-- Best for: Giving the model facts it doesn't already know, such as current data, internal documents, and information that can change at any time
-
-Recommendation: Try context engineering first. Consider fine-tuning only when you really need it.
-```
+Try context engineering first. Consider fine-tuning only when it falls short.
 
 First decide **whether you want to change how the model responds or what information it can use**. A few hundred to a few thousand carefully selected examples can sometimes establish a style or format. The brand copy example in [Section 11.5](../11_prompt_basics/11.5_when_prompting_fails.md) used just over 1,000 examples. In another comparison, 1,000 carefully selected examples outperformed 52,000. These counts are examples, not minimum requirements.
 
@@ -151,43 +137,7 @@ If the task depends on unfamiliar or changing facts, consider supplying the mate
 
 ##### How It Relates to Agents
 
-```text
-Agents = Context engineering + Tool calling + Planning
-
-Agents are the next step:
-1. Context engineering gives the AI enough knowledge.
-2. Tool calling lets the AI take action.
-3. Planning lets the AI decide on its own what to do.
-
-Understanding context engineering lays the groundwork for learning about agents.
-```
-
-#### Where This Chapter Fits
-
-Here’s where you are in the learning path:
-
-```text
-└─ Part 1: Foundations
-   ├─ What Is AI?
-   └─ Basic Concepts
-
-└─ Part 2: Core Technologies
-   ├─ Machine Learning and Deep Learning
-   ├─ LLMs and Reasoning Models
-   └─ New Architectures (Mamba, MoE)
-
-└─ Part 3: Practical Applications
-   ├─ Using AI Tools (ChatGPT, Claude, and others)
-   ├─ Prompt Engineering (required fundamentals)
-   └─ Context Engineering (required intermediate skills) ← You are here
-
-└─ Part 4: Advanced Topics and Outlook
-   ├─ Agents and Automation
-   ├─ Ethics and Safety
-   └─ The Outlook for AGI
-```
-
-Context engineering builds on the prompting techniques introduced earlier.
+An agent combines context engineering, tool calling, and planning. Context tells the AI about the situation, tools let it act, and planning lets it decide what to do first. Understanding context engineering is therefore a foundation for learning about agents.
 
 #### Next Steps
 

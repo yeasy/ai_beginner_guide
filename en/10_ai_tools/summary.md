@@ -1,20 +1,20 @@
 ## Chapter Summary
 
-Choose one tool and try it on a task you perform regularly.
+**Tools come and go, but the habits of asking clearly, checking answers, and protecting privacy last.** Before you move on, pick at least one tool and complete its small task.
 
 ### Key Takeaways
 
-1. **Start with the task.** For general questions and coordination, choose an assistant that works with the services you already use.
-2. **Claude** is useful for writing, reviewing long documents, and asking detailed follow-up questions.
-3. **Gemini** can connect Gmail, Calendar, Docs, and Maps when you grant the appropriate permissions.
-4. **Specialized tools** include Midjourney for images, Perplexity for research, and Suno for music.
-5. **Tools available in China** include ERNIE Bot for reference questions using Baidu Search and its knowledge graph, Qwen for Chinese writing, DeepSeek for cost-sensitive tasks, and Kimi for long documents. Doubao offers voice conversations with AI characters. Check that the deployment meets your organization’s data handling requirements.
+1. **ChatGPT (10.1).** Check the address, your region, and whether you need an account, then practice on something small. After uploading a file, ask for quoted sentences and check each one.
+2. **Claude (10.2).** It suits long material and can build small web pages that run. Test the result with real numbers.
+3. **Gemini (10.3).** With permission, it can consult your email and calendar. Let it look before you let it change anything, and disconnect when you finish.
+4. **Tools from China (10.4).** Qwen, DeepSeek, Kimi, ERNIE, and Doubao are directly available in mainland China. Compare them with the same material and the same questions.
+5. **Specialized tools (10.5).** Choose by the work you often do. Before publishing what you generate, confirm the license and the consent of anyone shown.
 
 ### Advice for Beginners
 
-- **Start small.** Spend ten minutes describing a real task in ordinary language and refining the response.
-- **Revisit earlier experiments.** A task that failed with one version may work with another.
-- **Verify the result.** Check important claims and use your judgment before acting on advice.
+- **Start now.** Ten minutes of use teaches more than ten tutorials. Begin with something you can judge yourself.
+- **Check before you use it.** Open the sources, recalculate the numbers, and find each quotation in the original.
+- **Hold the line.** Keep passwords, identity documents, and other people’s private information out of chats. Follow your employer’s rules for work files.
 
 ### Coming Up Next
 

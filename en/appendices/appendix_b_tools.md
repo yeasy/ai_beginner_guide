@@ -38,6 +38,6 @@
 | Tool | Website | Key Features | Use Cases |
 | :--- | :--- | :--- | :--- |
 | **GitHub Copilot** | [Features](https://github.com/features/copilot) | Code completion | Completing code in real time as you type |
-| **Cursor** | [cursor.com](https://cursor.com) | AI code editor | Chatting about your codebase within the IDE |
+| **Cursor (now Grok Build)** | [cursor.com](https://cursor.com) | AI code editor | Chatting about your codebase within the IDE |
 | **Claude Code** | [claude.ai](https://claude.ai) | Terminal-based coding assistant | AI-assisted programming and code review from the command line |
-| **Coze** | [coze.cn](https://coze.cn) | Low-code agent development | Building your own AI bot |
+| **TRAE 轻量版 (formerly Coze in China)** | [lite.trae.cn](https://lite.trae.cn) | Agents built by conversation | Building your own AI assistant |

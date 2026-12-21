@@ -84,10 +84,10 @@ All five experiments use fixed inputs and run locally on the CPU alone. For expe
 **Topics**:
 1. **Advanced prompting**: Master techniques such as [chain-of-thought (CoT) prompting](../12_prompt_advanced/12.1_chain_of_thought.md), [structured output](../12_prompt_advanced/12.2_structured_output.md) (specifying the output format), and iterative refinement.
 2. **Building a knowledge base**: Learn to build a knowledge base with a [low-code platform](../14_agents/14.3_no_code_platform.md) so AI can answer questions using your private data. The underlying technique is retrieval-augmented generation (RAG), covered in [Section 12.5](../12_prompt_advanced/12.5_context_engineering.md). In simple terms, the AI consults the materials you provide before answering.
-3. **Workflow automation**: Start using Coze and Zapier to integrate AI into your daily workflows (for example, fetch news automatically -> summarize it with AI -> send the summary to your phone).
+3. **Workflow automation**: Start using Dify and Zapier to integrate AI into your daily workflows (for example, fetch news automatically -> summarize it with AI -> send the summary to your phone).
 4. **Underlying concepts**: Read the first half of this book to understand [Transformers](../05_deep_learning/5.3_architectures.md), tokens, and overfitting.
 
-**Milestone.** You have built a custom GPT or agent that colleagues can use.
+**Milestone.** You have built an agent or workflow that colleagues can use.
 
 ## Stage 3: AI Developer
 
