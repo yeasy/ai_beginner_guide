@@ -88,7 +88,7 @@ def cosine_similarity(a: dict[str, float], b: dict[str, float]) -> float:
 
 def retrieve(query: str, k: int = 3, documents: list[str] | None = None) -> list[SearchHit]:
     """Retrieve top-k relevant document chunks for a query."""
-    corpus = documents or DOCUMENTS
+    corpus = DOCUMENTS if documents is None else documents
     idf = build_idf(corpus)
     query_vector = vectorize(query, idf)
     explicit_terms = {token for token in tokenize(query) if len(token) > 1}
@@ -96,7 +96,7 @@ def retrieve(query: str, k: int = 3, documents: list[str] | None = None) -> list
     scored = []
     for doc in corpus:
         score = cosine_similarity(query_vector, vectorize(doc, idf))
-        # Teaching crutch, not part of TF-IDF: on a 3-document corpus the cosine
+        # Teaching crutch, not part of TF-IDF: on this small corpus the cosine
         # scores are too close to rank stably, so an exact-keyword hit gets +0.25.
         score += 0.25 * len(explicit_terms & set(tokenize(doc)))
         scored.append((score, doc))
@@ -166,10 +166,12 @@ def evaluate(result: dict[str, object]) -> dict[str, object]:
     """Confirm retrieval, context assembly, and grounded generation."""
     hits = result.get("hits", [])
     answer = str(result.get("answer", ""))
+    context = str(result.get("context", ""))
+    evidence = hits[0]["text"] if hits else ""
     checks = {
-        "retrieved_relevant_context": bool(hits) and "RAG" in hits[0]["text"],
-        "context_is_explicit": "检索上下文" in str(result.get("context", "")),
-        "answer_is_grounded": "基于检索结果" in answer and hits[0]["text"] in answer,
+        "retrieved_relevant_context": "RAG" in evidence,
+        "context_is_explicit": bool(evidence) and "检索上下文" in context and evidence in context,
+        "answer_is_grounded": bool(evidence) and "基于检索结果" in answer and evidence in answer,
     }
     return {"passed": all(checks.values()), "checks": checks}
 

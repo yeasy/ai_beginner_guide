@@ -99,6 +99,14 @@ class LabContractTests(unittest.TestCase):
         self.assertIn("检索上下文", result["context"])
         self.assertIn("基于检索结果", result["answer"])
 
+    def test_lab_04_respects_empty_corpus_and_checks_evidence(self) -> None:
+        lab = load_lab("04_rag_minimal.py")
+        self.assertEqual(lab.retrieve("RAG", documents=[]), [])
+        result = lab.run_experiment()
+        for change in ({"context": "检索上下文："}, {"hits": []}, {"answer": "基于检索结果"}):
+            with self.subTest(change=change):
+                self.assertFalse(lab.evaluate({**result, **change})["passed"])
+
     def test_lab_05_returns_two_case_eval_report(self) -> None:
         result = load_lab("05_agent_evals.py").run_experiment()
         self.assertEqual(result["test_cases_evaluated"], 2)
