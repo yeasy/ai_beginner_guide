@@ -6,7 +6,7 @@
 
 Ask an AI assistant which snacks Chengdu is famous for, and it can answer at once. Now ask it to plan two days in Chengdu with two elderly travelers who must reach the airport by 5 p.m. on the second day. A rushed answer can easily miss one of those conditions.
 
-**Reasoning models** are built for the second kind of request. They break a problem down, work through it, and check the result before answering. That makes them more reliable on difficult questions, and also slower and more expensive. OpenAI released a preview of o1 in September 2024, and other companies followed. By the time of Claude Sonnet 5.5, a model could decide for itself whether to think and for how long. For specific models, see [Appendix F](../appendices/appendix_f_volatile_facts.md).
+**Reasoning models** are built for the second kind of request. They break a problem down, work through it, and check the result before answering. That makes them more reliable on difficult questions, and also slower and more expensive. OpenAI released a preview of o1 in September 2024, and other companies followed. By the time of Claude Sonnet 5.6, a model could decide for itself whether to think and for how long. For specific models, see [Appendix F](../appendices/appendix_f_volatile_facts.md).
 
 This chapter starts with two modes of human thinking to show what problem reasoning models solve. It then explains how they work and why the extra effort helps, compares several approaches, and closes with their limits and costs.
 

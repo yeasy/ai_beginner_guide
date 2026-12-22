@@ -5,7 +5,7 @@
 - **7.1 两种思维方式**：直接作答像 System 1，先打草稿、再检查像 System 2。
 - **7.2 工作原理**：模型通过强化学习养成分步推导和检查的习惯。想得久不保证答对，展示出来的思路也不能当作证据。
 - **7.3 推理计算**：训练像考前复习，推理计算像考场上的思考时间，两者都能让 AI 变强。
-- **7.4 主流路线**：OpenAI 和 Claude 把推理放进通用模型，例如 Claude Sonnet 5.5 会自己决定想多久；DeepSeek-R1 开放权重；Gemini Deep Research 擅长查资料写报告。当前型号见[快变事实核验表](../appendices/appendix_f_volatile_facts.md)。
+- **7.4 主流路线**：OpenAI 和 Claude 把推理放进通用模型，例如 Claude Sonnet 5.6 会自己决定想多久；DeepSeek-R1 开放权重；Gemini Deep Research 擅长查资料写报告。当前型号见[快变事实核验表](../appendices/appendix_f_volatile_facts.md)。
 - **7.5 局限与成本**：等待更久、费用更高，缺少的事实仍要靠查询补上。
 
 ### 核心概念

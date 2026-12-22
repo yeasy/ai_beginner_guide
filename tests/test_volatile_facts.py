@@ -89,11 +89,11 @@ class VolatileFactContentTests(unittest.TestCase):
             "Claude Sonnet 5",
             "`claude-sonnet-5`",
             "Claude Fable 5.1 于 2026-09-01 发布",
-            "Fable 5.2、Opus 5.5、Sonnet 5.5 与 Haiku 5.5",
+            "Fable 5.2、Opus 5.6、Sonnet 5.6 与 Haiku 5.5",
             "`claude-fable-5-2`",
             "`claude-haiku-5-5`",
-            "`claude-opus-5-5`",
-            "`claude-sonnet-5-5`",
+            "`claude-opus-5-6`",
+            "`claude-sonnet-5-6`",
             "已与 Opus 4.8 等 4.x 型号一同移入 legacy（旧版）区",
             "https://platform.claude.com/docs/en/release-notes/overview",
             "https://www.anthropic.com/news/redeploying-fable-5",
@@ -107,7 +107,7 @@ class VolatileFactContentTests(unittest.TestCase):
         for chapter in AFFECTED_CHAPTERS:
             with self.subTest(chapter=chapter.relative_to(ROOT)):
                 text = chapter.read_text(encoding="utf-8")
-                self.assertIn("Claude Sonnet 5.5", text)
+                self.assertIn("Claude Sonnet 5.6", text)
                 self.assertIn("appendix_f_volatile_facts.md", text)
 
     def test_no_stale_pause_status_is_copied_outside_ledger(self) -> None:

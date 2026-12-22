@@ -5,7 +5,7 @@
 - **7.1 Two ways of thinking**: Answering directly resembles System 1. Drafting and checking first resembles System 2.
 - **7.2 How reasoning models work**: Reinforcement learning teaches them to work in steps and check the results. Longer thinking does not guarantee a correct answer, and the reasoning they display is not proof.
 - **7.3 Inference-time compute**: Training resembles studying for an exam, and inference-time compute resembles thinking time during it. Both can improve AI.
-- **7.4 Leading approaches**: OpenAI and Claude build reasoning into general-purpose models. Claude Sonnet 5.5, for example, decides for itself how long to think. DeepSeek-R1 has open weights. Gemini Deep Research gathers sources and writes reports. For current models, see [Appendix F](../appendices/appendix_f_volatile_facts.md).
+- **7.4 Leading approaches**: OpenAI and Claude build reasoning into general-purpose models. Claude Sonnet 5.6, for example, decides for itself how long to think. DeepSeek-R1 has open weights. Gemini Deep Research gathers sources and writes reports. For current models, see [Appendix F](../appendices/appendix_f_volatile_facts.md).
 - **7.5 Limitations and costs**: Waits are longer and bills are higher, and missing facts still have to be looked up.
 
 ### Key Concepts
