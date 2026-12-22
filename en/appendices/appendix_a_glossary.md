@@ -8,7 +8,7 @@ Entries are arranged by the first letter of their English names.
 A function, such as ReLU, that introduces nonlinearity into a neural network. Without one, a multilayer network is equivalent to a single linear transformation and can’t learn complex patterns.
 
 **Agent**
-A system that uses a model to plan actions, call tools, observe the results, and adjust its next step. See [Chapter 14](../14_agents/README.md).
+A system that observes, acts, and adjusts to the results. In reinforcement learning, it is the learner that acts in an environment, such as AlphaGo (see [Section 4.4](../04_machine_learning/4.4_reinforcement.md)). Today the term usually means an AI system built around a large language model that plans steps and calls tools (see [Chapter 14](../14_agents/README.md)).
 
 **Alignment**
 The process of making a system’s behavior consistent with human intentions and values. A model can follow the literal wording of a request and still miss the user’s goal.
@@ -76,7 +76,7 @@ A training technique in which a smaller model learns from the outputs of a large
 AI that runs locally on a device such as a phone, for example to recognize a face without contacting a server. It responds quickly and helps protect privacy, but the device’s computing power limits what it can do. See [Section 3.4](../03_ai_ecosystem/3.4_cloud_edge.md).
 
 **Emergent Abilities**
-Abilities that small models lack and that appear only once models reach a certain scale, such as adding and subtracting multidigit numbers. How sudden the change looks [depends in part on the metric used](https://arxiv.org/abs/2304.15004).
+Abilities that small models lack and that appear only once models reach a certain scale, such as adding and subtracting multidigit numbers. How sudden the change looks [depends in part on the metric used](https://arxiv.org/abs/2304.15004). [Section 5.1](../05_deep_learning/5.1_neural_networks.md) uses “emergence” more broadly, for abilities that a whole has but its individual parts lack.
 
 ## F
 
@@ -111,12 +111,12 @@ Deriving general rules from specific observations. Deduction works the other way
 Using a trained model to process new input and produce a result. It can run in the cloud or on a device such as a phone. See [Section 6.6](../06_llm/6.6_deployment.md). Inference is a different idea from the “reasoning” in “reasoning model.”
 
 **Instruction Fine-Tuning**
-Further training of a pretrained model on many instruction-response pairs so that it learns to answer as requested. Assistants such as ChatGPT go through this kind of training.
+Further training of a pretrained model on many instruction-response pairs so that it learns to answer as requested. Assistants such as ChatGPT go through this kind of training. Chapter 6 calls this supervised fine-tuning (SFT). See [Section 6.4](../06_llm/6.4_pretrain_finetune.md).
 
 ## K
 
 **KV Cache**
-The “notepad” a language model keeps while generating text. It stores intermediate results for earlier tokens so they needn’t be recomputed for each new one. This speeds up generation but takes up a lot of GPU memory. See [Section 8.1](../08_new_architectures/8.1_transformer_limitation.md).
+The “notepad” a language model keeps while generating text. It stores intermediate results for earlier tokens so they needn’t be recomputed for each new one. This speeds up generation but takes up a lot of GPU memory. See [Section 6.6](../06_llm/6.6_deployment.md).
 
 ## L
 
@@ -221,7 +221,7 @@ Training a model on data that comes with labels, or correct answers. It is often
 ## T
 
 **Temperature**
-A setting that controls the randomness of output. At a low value such as 0.1, the model favors high-probability tokens and gives more stable results. At a high value such as 0.9, results are more varied and more prone to error.
+A setting that controls the randomness of output. At a low value such as 0.1, the model favors high-probability tokens and gives more stable results. At a high value, such as above 1, results are more varied and more prone to error.
 
 **Tensor Processing Unit (TPU)**
 An AI chip designed by Google. It handles certain deep learning tasks efficiently but is less versatile than a GPU. Google uses TPUs itself and offers them to customers mainly through its cloud services.
@@ -260,4 +260,4 @@ Memory dedicated to a GPU and the main bottleneck when running large models. GPT
 ## W
 
 **Weak AI**
-AI without human-level general intelligence, which describes all of today’s AI. Some systems do only one thing, such as AlphaGo, which plays Go. Others, such as ChatGPT, handle many kinds of tasks. See [Section 1.3](../01_ai_intro/1.3_ai_types.md).
+Also called narrow AI or artificial narrow intelligence (ANI). AI without human-level general intelligence, which describes all of today’s AI. Some systems do only one thing, such as AlphaGo, which plays Go. Others, such as ChatGPT, handle many kinds of tasks. See [Section 1.3](../01_ai_intro/1.3_ai_types.md).

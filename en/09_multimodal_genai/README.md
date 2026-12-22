@@ -12,5 +12,5 @@ This chapter starts with how models match images to text, then explains how imag
 
 - **[9.1 Multimodal Learning](9.1_multimodal.md)**: How a model learns that a picture and a sentence describe the same thing
 - **[9.2 Image Generation and Diffusion Models](9.2_image_generation.md)**: How random noise becomes an image
-- **[9.3 Video and Audio Generation](9.3_video_audio.md)**: What Sora, Seedance, and Suno can do, and what to watch for when using such tools
+- **[9.3 Video and Audio Generation](9.3_video_audio.md)**: How video and music are generated, from Sora to Seedance and Suno, and what to watch for
 - **[9.4 Native Omnimodality and Embodied AI](9.4_fusion.md)**: From seeing and hearing to acting

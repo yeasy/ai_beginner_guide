@@ -16,6 +16,7 @@ BOOK_PATHS = sorted(
     for pattern in ("[01][0-9]_*/*.md", "appendices/*.md", "labs/*.md")
     for path in ROOT.glob(pattern)
 )
+TITLE_LINK = re.compile(r"(?m)^\s*\* \[(.*?)\]\((\S+?\.md)\)")
 FENCE = re.compile(r"(?ms)^[ >]*```.*?^[ >]*```")
 
 
@@ -35,7 +36,7 @@ def structure(text: str) -> dict[str, object]:
 
 def title_mismatches(summary: str, base: Path) -> list[str]:
     mismatches = []
-    for title, link in re.findall(r"(?m)^\s*\* \[(.*?)\]\((\S+?\.md)\)", summary):
+    for title, link in TITLE_LINK.findall(summary):
         heading = re.search(r"(?m)^#{1,3} (.+)$", (base / link).read_text(encoding="utf-8"))
         if heading is None or heading.group(1).strip() != title:
             mismatches.append(f"{link}: {title}")
@@ -48,7 +49,7 @@ class TitleAndStructureTests(unittest.TestCase):
             with self.subTest(edition=edition or "zh"):
                 base = ROOT / edition
                 summary = (base / "SUMMARY.md").read_text(encoding="utf-8")
-                self.assertGreater(len(re.findall(r"\.md\)", summary)), 90)
+                self.assertEqual(len(TITLE_LINK.findall(summary)), summary.count(".md)"))
                 self.assertEqual(title_mismatches(summary, base), [])
 
     def test_title_check_can_fail(self) -> None:
@@ -79,13 +80,24 @@ class WorkedExampleTests(unittest.TestCase):
     def test_model_memory_estimates(self) -> None:
         # Llama 3 70B: 80 layers, 8 key/value heads of 128 numbers each, 2 bytes per number.
         per_token = 80 * 8 * 128 * 2 * 2
-        self.assertEqual(round(per_token / 1e6, 2), 0.33)
-        self.assertEqual(round(per_token * 8000 / 1e9, 1), 2.6)
-        self.assertEqual(round(per_token * 8000 * 50 / 1e9, -1), 130)
-        for edition in ("", "en"):
+        patterns = {
+            "": (r"有 (\d+) 亿参数", r"([\d,]+) Token 的对话约占 ([\d.]+) GB。(\d+) 段.*?约占 (\d+) GB"),
+            "en": (
+                r"has (\d+) billion parameters",
+                r"conversation of ([\d,]+) tokens takes about ([\d.]+) GB\. (\w+) .*?about (\d+) GB",
+            ),
+        }
+        for edition, (size, conversation) in patterns.items():
             text = read(Path(edition) / "06_llm/6.6_deployment.md")
-            for figure in ("140 GB", "70 GB", "35 GB", "0.33 MB", "2.6 GB", "130 GB"):
-                self.assertIn(figure, text)
+            billions = int(re.search(size, text).group(1)) / (1 if edition else 10)
+            for bytes_per_parameter in (2, 1, 0.5):
+                self.assertRegex(text, rf"\b{billions * bytes_per_parameter:g} GB")
+            self.assertIn(f"{per_token / 1e6:.2f} MB", text)
+            tokens, one, count, total = re.search(conversation, text).groups()
+            one_size = per_token * int(tokens.replace(",", "")) / 1e9
+            self.assertEqual(one, f"{one_size:.1f}")
+            sessions = {"Fifty": 50}.get(count) or int(count)
+            self.assertAlmostEqual(int(total), one_size * sessions, delta=2)
 
     def test_spam_filter_metrics(self) -> None:
         caught, blocked, spam, total = 6, 8, 10, 100
@@ -98,16 +110,21 @@ class WorkedExampleTests(unittest.TestCase):
                 self.assertIn(f"{figure}%", text)
 
     def test_gradient_descent_and_backpropagation_steps(self) -> None:
-        weight, trace = 0.0, []
-        for _ in range(3):
-            trace.append((round(weight, 2), round((weight - 3) ** 2, 2)))
-            weight -= 0.1 * 2 * (weight - 3)
-        self.assertEqual(trace, [(0.0, 9.0), (0.6, 5.76), (1.08, 3.69)])
-        w1, w2 = 2 - 0.01 * 6, 3 - 0.01 * 4
-        self.assertEqual(round((w1 * w2 - 5) ** 2, 2), 0.55)
         for edition in ("", "en"):
             text = read(Path(edition) / "05_deep_learning/5.5_math_intuition.md")
-            for figure in ("5.76", "3.69", "1.94", "2.96", "0.55"):
+            updates = re.findall(r"w = ([\d.]+) - 0\.1×\((-[\d.]+)\) = ([\d.]+) .*?([\d.]+) .*?(-[\d.]+)\n", text)
+            self.assertEqual(len(updates), 2)
+            for before, slope, after, loss, next_slope in updates:
+                before, after = float(before), float(after)
+                self.assertAlmostEqual(float(slope), 2 * (before - 3))
+                self.assertAlmostEqual(after, before - 0.1 * float(slope))
+                self.assertAlmostEqual(float(loss), (after - 3) ** 2, delta=0.005)
+                self.assertAlmostEqual(float(next_slope), 2 * (after - 3))
+            self.assertIn(f"{(0 - 1.1 * -6 - 3) ** 2:.2f}", text)
+            slopes = [int(value) for value in re.findall(r"= \S*×\S+ += .*?= (\d+)\n", text)]
+            self.assertEqual(slopes[-3:], [4, 6, 6])
+            w1, w2 = 2 - 0.01 * slopes[-1], 3 - 0.01 * slopes[-3]
+            for figure in (f"{w1:.2f}", f"{w2:.2f}", f"{(w1 * w2 - 5) ** 2:.2f}"):
                 self.assertIn(figure, text)
 
     def test_shipping_window_counts_working_days(self) -> None:
@@ -120,7 +137,7 @@ class WorkedExampleTests(unittest.TestCase):
 
         self.assertEqual((after(7), after(10)), (26, 29))
         self.assert_in_both(
-            "12_prompt_advanced/12.5_context_engineering.md", "1 月 26 日至 29 日", "January 26"
+            "12_prompt_advanced/12.5_context_engineering.md", "1 月 26 日至 29 日", "January 26 and January 29"
         )
 
     def test_json_example_passes_the_lab_check(self) -> None:
@@ -141,10 +158,9 @@ class WorkedExampleTests(unittest.TestCase):
     def test_sparse_peak_is_never_shown_as_dense(self) -> None:
         for edition in ("", "en"):
             text = read(Path(edition) / "16_ai_hardware_quantum/16.1_ai_chips.md")
-            lines = [line for line in text.splitlines() if "1,979" in line]
-            self.assertTrue(lines)
-            for line in lines:
-                self.assertRegex(line, r"稀疏|[Ss]pars")
+            labelled = re.findall(r"稀疏 1,979 TFLOPS|1,979 TFLOPS (?:sparse|with sparsity)", text)
+            self.assertTrue(labelled)
+            self.assertEqual(len(labelled), text.count("1,979"))
 
 
 class EvaluationLabTests(unittest.TestCase):

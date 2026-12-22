@@ -11,11 +11,12 @@ ChatGPT、Claude 和 Gemini 在中国大陆的使用受到限制，注册前先�
 | 工具名称 | 网址 | 特点 | 适用场景 |
 | :--- | :--- | :--- | :--- |
 | **ChatGPT** | [chatgpt.com](https://chatgpt.com) | 综合能力均衡 | 综合问答、逻辑分析、编程 |
-| **Claude** | [claude.ai](https://claude.ai) | 长文与写作表现稳定 | 长文阅读、创意写作、代码预览 |
-| **Gemini** | [gemini.google.com](https://gemini.google.com) | 生态整合能力强 | 多模态输入、长视频分析 |
+| **Claude** | [claude.ai](https://claude.ai) | 常用于长文阅读和写作 | 长文阅读、创意写作、代码预览 |
+| **Gemini** | [gemini.google.com](https://gemini.google.com) | 生态整合能力强 | 多模态输入、视频分析（免费版限 5 分钟） |
 | **千问** | [qianwen.com](https://www.qianwen.com/) | 阿里的 AI 助手 | 问答、写作、翻译 |
 | **DeepSeek** | [deepseek.com](https://www.deepseek.com/) | 界面简洁，擅长推理 | 解题、写代码、分析问题 |
 | **豆包** | [doubao.com](https://www.doubao.com/) | 支持语音和视频通话 | 日常问答、口语练习 |
+| **文心助手** | [wenxin.baidu.com](https://wenxin.baidu.com/) | 百度的 AI 助手 | 写作、画图、文档阅读 |
 | **Kimi** | [kimi.com](https://www.kimi.com/) | 擅长处理长材料 | 阅读中文研报、财报 |
 | **Perplexity** | [perplexity.ai](https://www.perplexity.ai/) | AI 搜索，回答附编号来源 | 查询事实、查找资料 |
 | **秘塔搜索** | [metaso.cn](https://metaso.cn) | AI 搜索 | 查找网页和学术资料 |

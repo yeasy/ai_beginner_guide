@@ -9,7 +9,7 @@
 
 ### Coming Up Next
 
-Part II, “Core Technologies Explained,” ends here. [Chapter 10](../10_ai_tools/README.md) opens Part III, “Practical Techniques,” with ChatGPT, Claude, and Gemini.
+Part II, “How AI Works,” ends here. [Chapter 10](../10_ai_tools/README.md) opens Part III, “Using AI,” with ChatGPT, Claude, and Gemini.
 
 ---
 

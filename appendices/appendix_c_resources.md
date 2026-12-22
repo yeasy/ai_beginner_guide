@@ -10,7 +10,7 @@
 
 - **[OpenAI Prompt Engineering Guide](https://developers.openai.com/api/docs/guides/prompt-engineering)**：OpenAI 官方的提示词教程，部分示例需要懂一点编程。
 - **[Claude Cookbooks](https://github.com/anthropics/claude-cookbooks)**：Claude 官方的代码示例合集（Jupyter Notebook 形式），覆盖工具调用、RAG、多模态、提示词缓存等常见做法。
-- **[Hugging Face LLM Course](https://huggingface.co/learn/llm-course)**：免费的大语言模型课程（原名 NLP Course），需要会用 Python。
+- **[Hugging Face LLM Course](https://huggingface.co/learn/llm-course)**：免费的大语言模型课程（原名 NLP Course），需要熟练使用 Python，最好先学过深度学习入门课。
 
 ## 经典论文
 
@@ -37,7 +37,7 @@
   - OpenAI 创始成员、前特斯拉 AI 总监。“[Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI)”面向大众讲解大模型的原理；“[Let's build GPT](https://www.youtube.com/watch?v=kCc8FmEb1nY)”带着观众用代码实现一个小型 GPT。
 - **[Fast.ai](https://www.fast.ai/)**：
   - 杰瑞米·霍华德（Jeremy Howard）主讲，先动手做出应用，再讲原理，适合有一些编程经验的人。
-- **[《动手学深度学习》](https://zh.d2l.ai)**（阿斯顿·张、李沐等）：
+- **[《动手学深度学习》](https://zh.d2l.ai)**（亚历山大·斯莫拉；第一版与阿斯顿·张、李沐等合著）：
   - 免费在线阅读，用可运行的代码讲解经典模型，适合会编程的读者。
 
 ## 研究博客

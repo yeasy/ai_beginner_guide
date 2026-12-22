@@ -10,7 +10,7 @@ For current features, limits, and examples, start with the product’s documenta
 
 - **[OpenAI Prompt Engineering Guide](https://developers.openai.com/api/docs/guides/prompt-engineering)** is OpenAI’s official prompting tutorial. Some examples assume a little programming knowledge.
 - **[Claude Cookbooks](https://github.com/anthropics/claude-cookbooks)** is Claude’s official collection of code examples in Jupyter Notebook format. It covers common practices such as tool calling, RAG, multimodal processing, and prompt caching.
-- **[Hugging Face LLM Course](https://huggingface.co/learn/llm-course)** is a free course on large language models, formerly called the NLP Course. You need to know Python.
+- **[Hugging Face LLM Course](https://huggingface.co/learn/llm-course)** is a free course on large language models, formerly called the NLP Course. You need a good knowledge of Python and, ideally, an introductory course in deep learning.
 
 ## Classic Papers
 
@@ -37,7 +37,7 @@ To explore the underlying ideas in depth, start with these papers.
   - Karpathy is a founding member of OpenAI and former director of AI at Tesla. “[Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI)” explains how large models work for a general audience. “[Let’s build GPT](https://www.youtube.com/watch?v=kCc8FmEb1nY)” walks viewers through coding a small GPT.
 - **[Fast.ai](https://www.fast.ai/)**
   - Jeremy Howard’s courses have you build working applications first and cover the theory later. They suit people with some coding experience.
-- **[Dive into Deep Learning](https://d2l.ai)** (Aston Zhang, Mu Li, and others)
+- **[Dive into Deep Learning](https://d2l.ai)** (Alexander J. Smola; first edition with Aston Zhang, Zachary C. Lipton, and Mu Li)
   - This book is free to read online and explains classic models through runnable code. It suits readers who can program.
 
 ## Research Blogs
