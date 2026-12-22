@@ -8,7 +8,7 @@
 - **8.4 Long contexts**: AI can read a whole book at once, but content that fits is not always read accurately. A long window lasts for one conversation. Persistent memory is stored separately by the product.
 - **8.5 DeepSeek**: The company releases model weights and also offers hosted services, so users can choose between control and convenience.
 - **8.6 MLA and MoE**: MLA compresses the model’s notebook and saves GPU memory. MoE uses only some of the parameters and saves computation.
-- **8.7 DeepSeek-R1**: A downloadable reasoning model trained further from V3. Personal computers can run its distilled versions.
+- **8.7 DeepSeek-R1**: A downloadable reasoning model trained further from V3. Ordinary personal computers can run its distilled versions.
 
 ### Key Concepts
 

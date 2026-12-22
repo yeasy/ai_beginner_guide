@@ -6,7 +6,7 @@
 
 - **What AI is.** When a task such as recognizing cats is hard to capture in rules, a model can learn it from labeled examples. We then test it on examples it has never seen.
 - **How the field developed.** Expectations that ran far ahead of capabilities led to two AI winters. After algorithms, computing power, and data had all improved, deep learning broke through in 2012 and ChatGPT reached a wide audience in 2022.
-- **Kinds of AI.** By scope, AI is either narrow or general (AGI), and AGI has not been achieved. By output, models are discriminative or generative.
+- **Kinds of AI.** By whether it has human-like general intelligence, AI is either narrow or general (AGI), and AGI has not been achieved. By output, models are discriminative or generative.
 - **Where AI is used.** Recommendations, navigation, translation, and payments may all rely on AI. Once the technology matures, people often stop calling it AI.
 
 ### Further Questions
