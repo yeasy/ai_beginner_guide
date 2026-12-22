@@ -1,27 +1,11 @@
 ## Chapter Summary
 
-A model can learn a relationship between a caption and a picture, then use it to interpret an image or generate one. Video and audio add the challenge of maintaining consistency over time.
+**Multimodal models connect text, images, and sound, and generative models use those connections to produce new content. A lifelike result is not necessarily true, and it is not necessarily free to use.**
 
-### Review of Key Points
-
-**Multimodal AI Overview**
-- Multimodal AI processes several types of data, including text, images, audio, and video.
-- Technical challenges include aligning and combining modalities and dealing with scarce data.
-- Technologies such as CLIP have made major advances in aligning images and text.
-
-**Image Generation**
-- Diffusion models are the dominant approach today.
-- Leading products include Stable Diffusion (open source) and Midjourney.
-- Applications are widespread in creative design, e-commerce, and other fields.
-
-**Video and Audio Generation**
-- Video generation is advancing rapidly (Sora, Runway).
-- AI can now generate music (Suno, Udio).
-
-**Applications of Multimodal Fusion**
-- Multimodal foundation models include the GPT series, Gemini, and Claude.
-- Applications include intelligent document processing, visual question answering, and accessibility features.
-- The field is moving toward unified multimodal understanding and generation.
+- **9.1 Multimodal learning**: CLIP learned how images and text correspond from 400 million pairs. Models can answer questions about images, but check any figures they read against the original.
+- **9.2 Image generation**: A diffusion model starts with random noise and removes it step by step, guided by a prompt, to form a new image. Some products use other methods, such as autoregressive models.
+- **9.3 Video and audio**: Newer models can generate picture and sound together. Products change quickly, so check the license and whether you can download your work.
+- **9.4 Omnimodality and embodied AI**: A natively multimodal model handles many kinds of information in one network. Embodied AI turns decisions into actions. World models, which predict the results of actions, are still being explored.
 
 ### Coming Up Next
 

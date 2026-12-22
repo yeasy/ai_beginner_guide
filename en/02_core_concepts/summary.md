@@ -1,25 +1,13 @@
 ## Chapter Summary
 
+**AI includes machine learning, and machine learning includes deep learning. A training algorithm turns data into a model, and inference applies that model to new input.**
+
 ### Key Points
 
-**How AI, machine learning, and deep learning relate**
-- AI aims to give machines abilities associated with human intelligence.
-- Machine learning is a branch of AI that draws patterns from data.
-- Deep learning is a branch of machine learning that uses multilayer neural networks to learn features directly from examples.
-
-**Data as AI’s fuel**
-- Data can be as valuable to an AI company as oil is to a refinery.
-- Data quality can limit performance even with a good algorithm. Poor inputs often produce poor outputs (GIGO).
-- Labeling examples can be costly. Synthetic data can supplement human-labeled examples.
-
-**Algorithms and models**
-- A training algorithm is a recipe. A trained model is the resulting dish.
-- The GPT family of models uses the Transformer architecture.
-- Even a model’s designers may find its predictions difficult to explain.
-
-**Training and inference**
-- During training, an algorithm adjusts the parameters to reduce the error measured by a loss function.
-- Inference uses the trained model to make predictions. A single prediction typically costs far less than training.
+- **AI, machine learning, and deep learning.** Machine learning draws patterns from data. Deep learning uses multilayer neural networks to learn features directly. It works well on images, sound, and text but does not always lead on tabular data.
+- **Data.** Data quality often limits how good a model can be, and poor data leads to errors and bias. High-quality labels are expensive, and synthetic data can only supplement real data.
+- **Algorithms and models.** A training algorithm is a recipe, and a model is the finished dish. The Transformer is an architecture, and the GPT family are models. The decisions of a deep learning model are hard to explain.
+- **Training and inference.** Training compares predictions with answers and adjusts the parameters to reduce the loss. Inference uses the trained model, and a single request costs far less than training a large model.
 
 ### Further Questions
 
@@ -27,11 +15,11 @@
 
 2. What risks do black-box AI models pose in fields such as financial risk management and medical diagnosis?
 
-3. Are bigger models always better? What are the advantages and disadvantages of large and small models?
+3. Are bigger models always better? How do large and small models compare in capability and cost?
 
 ### Next Chapter
 
-Chapter 3 compares cloud platforms, open source frameworks, and ways to run AI on a device.
+Chapter 3 covers the technology around AI. It looks at the layers from chips to applications, the major cloud platforms and open source frameworks, and the choice between running a model in the cloud and on a device.
 
 ---
 

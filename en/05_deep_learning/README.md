@@ -11,5 +11,5 @@ ChatGPT and self-driving cars both rely on deep learning. How can the same basic
 - **5.1 Neural Networks**. How neurons, layers, and activation functions work together.
 - **5.2 Training Deep Neural Networks**. How to reduce loss and detect overfitting.
 - **5.3 Deep Learning Architectures**. How CNNs, RNNs, and Transformers process inputs.
-- **5.4 The Limits of Deep Learning**. Why models can forget, invent facts, or resist explanation.
-- **5.5 The Mathematics Behind Neural Networks (Optional)**. How gradients and backpropagation guide each update.
+- **5.4 The Limits of Deep Learning**. Why models are costly to train and can forget, invent facts, or resist explanation.
+- **5.5 The Mathematics Behind Neural Networks (Optional)**. Small worked examples of loss, gradients, and backpropagation.

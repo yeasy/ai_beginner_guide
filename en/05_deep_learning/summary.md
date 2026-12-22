@@ -1,29 +1,14 @@
 ## Chapter Summary
 
+**Deep learning uses networks with many layers to learn from data, and gradient descent steadily reduces the loss. It can handle complex data such as images and language, but it is costly, hard to explain, and prone to error.**
+
 ### Key Points
 
-**Neural Network Basics**
-- An artificial neuron computes a weighted sum, adds a bias, applies an activation function, and passes on the result.
-- Depth refers to the number of layers. Successive layers can represent increasingly abstract features.
-- Activation functions such as ReLU introduce nonlinearity, allowing networks to model complex phenomena.
-- Networks of simple units can exhibit abilities beyond those of any one unit. This is known as emergence.
-
-**Training Deep Learning Models**
-- Gradient descent adjusts parameters in the direction of steepest descent.
-- The learning rate scales each step. Large steps can cause oscillation, while small ones slow progress. Gradually lowering the rate can help.
-- Stochastic updates and momentum can help the model escape shallow local minima. Adam uses momentum and adaptive step sizes.
-
-**Major Architectures**
-- Convolutional neural networks (CNNs) recognize local patterns in images.
-- Recurrent neural networks (RNNs) process sequences but can struggle with long-range dependencies.
-- Transformers use attention to connect related positions and can process many inputs in parallel.
-
-**Limitations of Deep Learning**
-- Limited interpretability can create compliance risks in sensitive fields.
-- Training large models requires substantial computing power and energy.
-- High-quality examples can be scarce, particularly when experts must label them.
-- Learning a new task may impair an earlier skill, a problem known as catastrophic forgetting.
-- Language models can produce plausible but false answers, known as hallucinations.
+- **Neural networks.** Each neuron computes a weighted sum, adds a bias, and applies an activation function. Nonlinear activation functions let a network with many layers represent complex relationships.
+- **Training.** Gradient descent updates parameters in the downhill direction, and the learning rate sets the step size. When validation loss stops improving, stop early to limit overfitting.
+- **Architectures.** CNNs detect local patterns in images. RNNs process data in order but struggle with distant connections. Transformers use attention to link positions directly and can be trained in parallel.
+- **Limits.** Decisions are hard to explain, training consumes large amounts of energy and data, new tasks can erase old skills, and language models can hallucinate.
+- **The mathematics.** Backpropagation uses the chain rule to compute the gradients of all parameters in one backward pass.
 
 ### Next Chapter
 

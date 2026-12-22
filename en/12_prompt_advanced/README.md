@@ -4,17 +4,19 @@
 
 ---
 
-A well-written prompt can specify intermediate results or a data format. The model may also need relevant documents, earlier messages, or information from another system. **Context engineering** is the practice of deciding what information the model needs and how to supply it.
+A customer asks an online store’s chatbot, “Why hasn’t my order shipped yet?” If the chatbot cannot look up the order, no wording of the prompt will produce the reason. A useful answer depends on clear instructions and on the information the model has.
+
+This chapter first shows how to write prompts whose answers are easy to check and reuse. It then turns to **context engineering**, the practice of deciding what information the model needs and how to supply it.
 
 ## Chapter Contents
 
-**Part A: Advanced Prompting**
+**Advanced Prompting**
 
-- **[12.1 Chain-of-Thought](12.1_chain_of_thought.md)**: Encourage AI to “think slowly” and show its reasoning steps
-- **[12.2 Structured Output](12.2_structured_output.md)**: Get AI to produce tables or data directly instead of writing essays
-- **[12.3 Iterative Refinement](12.3_iterative.md)**: Develop effective prompts through experimentation and revision
-- **[12.4 Advanced Techniques](12.4_advanced_techniques.md)**: Practical techniques such as self-consistency, role reversal, and stronger constraints
+- **[12.1 Chain-of-Thought Prompting](12.1_chain_of_thought.md)**: Ask the model for intermediate steps you can check
+- **[12.2 Structured Output](12.2_structured_output.md)**: Get answers as tables or JSON
+- **[12.3 Iterative Refinement](12.3_iterative.md)**: Add requirements round by round, based on what each draft gets wrong
+- **[12.4 Advanced Prompting Techniques](12.4_advanced_techniques.md)**: Role reversal, self-consistency, and acceptance criteria
 
-**Part B: Context Engineering**
+**Context Engineering**
 
-- **[12.5 Context Engineering](12.5_context_engineering.md)**: From prompts to knowledge bases, understand RAG and MCP
+- **[12.5 Context Engineering](12.5_context_engineering.md)**: Choose information for the model and learn what RAG and MCP do

@@ -44,6 +44,8 @@ class AgentEvaluator:
 
     def consistency_eval(self, agent_func: Callable[[str], str], query: str, runs: int = 3) -> dict:
         """Evaluate output consistency across repeated runs."""
+        if runs < 2:
+            raise ValueError("runs must be at least 2 to compare outputs")
         outputs = [agent_func(query) for _ in range(runs)]
         result = {
             "query": query,
@@ -160,7 +162,8 @@ def evaluate(result: dict) -> dict[str, object]:
             detail["consistency"]["consistency_score"] == 1.0 for detail in details
         ),
         "answers_are_grounded": all(
-            detail["faithfulness"]["faithfulness_score"] == 1.0 for detail in details
+            detail.get("faithfulness", {}).get("faithfulness_score") == 1.0
+            for detail in details
         ),
     }
     return {"passed": all(checks.values()), "checks": checks}

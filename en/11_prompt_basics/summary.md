@@ -1,23 +1,19 @@
 ## Chapter Summary
 
+**A prompt states what you need so that you can check the result. When information, tools, or model ability is missing, use another approach.**
+
 ### Key Points
 
-1. **State the task clearly.** A model may interpret a vague instruction literally.
-2. **The five elements of BROKE**:
-   - **B — Background**: Explain the context (who the audience is, what the purpose is, etc.).
-   - **R — Role**: Tell the AI who it is (an expert, a tour guide, a translator, etc.).
-   - **O — Objective**: Specify what you want it to produce.
-   - **K — Key Results**: Specify your criteria (length, format, style, etc.).
-   - **E — Example**: Give it a sample to follow.
-3. **Useful techniques**:
-   - **Few-shot prompting**: Show the AI examples of what you want.
-   - **Step-by-step prompting**: Ask it to “think step by step.”
-4. **Avoid common mistakes.** Be specific, minimize negative instructions, and avoid packing too many tasks into a single prompt.
+1. **Prompt engineering (11.1).** A model can only guess at requirements you leave out.
+2. **The BROKE framework (11.2).** State the background, role, objectives, and key results, and add examples when needed. A role affects tone but adds no expertise.
+3. **Common patterns (11.3).** Give examples for the model to follow, ask for steps so you can check them, and state any format you need.
+4. **Common mistakes (11.4).** Use numbers instead of vague adjectives, say what you want, and split complex tasks.
+5. **Limits (11.5).** Use RAG to look up missing knowledge, function calling to carry out operations, and fine-tuning to keep a set style over time.
 
 ### Next Chapter
 
-Chapter 12 explains how to request intermediate results, check structured output such as JSON, and refine a prompt for a complex task.
+[Chapter 12](../12_prompt_advanced/README.md) covers more advanced techniques: asking for steps you can check, producing structured data such as JSON, revising a prompt over several rounds, and preparing the right material for a model.
 
 ---
 
-> **Found an error or have a suggestion?** [Open an issue](https://github.com/yeasy/ai_beginner_guide/issues) or [submit a pull request](https://github.com/yeasy/ai_beginner_guide/pulls).
+> 📝 **Found an error or have a suggestion?** Please submit an [Issue](https://github.com/yeasy/ai_beginner_guide/issues) or [PR](https://github.com/yeasy/ai_beginner_guide/pulls).

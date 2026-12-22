@@ -11,13 +11,7 @@
 
 ### Next Chapter
 
-What happens when an AI system behaves in ways its users did not intend?
-
-- Will AI take my job?
-- Will AI-generated fake videos (deepfakes) make it impossible to tell what's true?
-- Could Skynet from *The Terminator* become a reality?
-
-Chapter 15 examines the ethical and safety questions behind these concerns.
+Chapter 15 covers the ethics, safety, and future of AI: whether AI is biased, how to guard against AI-generated fake videos (deepfakes), how work may change, and whether AI could escape human control.
 
 ---
 

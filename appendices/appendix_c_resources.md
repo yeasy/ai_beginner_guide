@@ -1,63 +1,63 @@
 # 附录 C：推荐阅读与学习资源
 
-> 保持学习，跟上时代。
+> 想继续深入，可以从这里的官方文档、论文和课程中挑选。
 
 ---
 
 ## 官方文档
 
-官方文档通常是第一手、相对最准确的资料。
+查询产品的最新功能、限制和示例，先看官方文档。
 
-- **[OpenAI Prompt Engineering Guide](https://developers.openai.com/api/docs/guides/prompt-engineering)**：官方的提示词教程，质量很高。
+- **[OpenAI Prompt Engineering Guide](https://developers.openai.com/api/docs/guides/prompt-engineering)**：OpenAI 官方的提示词教程，部分示例需要懂一点编程。
 - **[Claude Cookbooks](https://github.com/anthropics/claude-cookbooks)**：Claude 官方的代码示例合集（Jupyter Notebook 形式），覆盖工具调用、RAG、多模态、提示词缓存等常见做法。
-- **[Hugging Face LLM Course](https://huggingface.co/learn/llm-course)**：开源社区的经典免费 LLM 课程（原 NLP Course，已扩展更名为 LLM Course）。
+- **[Hugging Face LLM Course](https://huggingface.co/learn/llm-course)**：免费的大语言模型课程（原名 NLP Course），需要会用 Python。
 
-## 经典必读论文
+## 经典论文
 
-想深入理解技术原理，以下几篇经典论文必读：
+想深入理解技术原理，可以读以下几篇论文：
 
-1. **Attention Is All You Need (2017)**
-   - [Transformer](../05_deep_learning/5.3_architectures.md) 架构的诞生，大模型时代的开端。
-2. **GPT-3: Language Models are Few-Shot Learners (2020)**
-   - 证明了大力出奇迹，模型大了就能涌现能力。
-3. **Chain-of-Thought Prompting Elicits Reasoning in Large Language Models (2022)**
-   - 发现了[思维链](../12_prompt_advanced/12.1_chain_of_thought.md)的作用。
-4. **Shaping AI's Impact on Billions of Lives (2024)**
-   - 由 Mariano-Florentino Cuéllar、Jeff Dean、David Patterson 等作者撰写，提出了把 AI 研究引向公共利益的一组原则和 18 个具体里程碑。[arXiv:2412.02730](https://arxiv.org/abs/2412.02730)
+1. **[Attention Is All You Need](https://arxiv.org/abs/1706.03762) (2017)**
+   - 提出了 [Transformer](../05_deep_learning/5.3_architectures.md) 架构，今天的大模型大多以它为基础。
+2. **[Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165) (2020)**
+   - GPT-3 的论文。它表明，扩大模型规模后，只需在提示词中给出几个示例，模型就能较好地完成许多任务。
+3. **[Chain-of-Thought Prompting Elicits Reasoning in Large Language Models](https://arxiv.org/abs/2201.11903) (2022)**
+   - 提出了[思维链](../12_prompt_advanced/12.1_chain_of_thought.md)提示，改善了大模型在算术、常识和符号推理任务上的表现。
+4. **[Shaping AI's Impact on Billions of Lives](https://arxiv.org/abs/2412.02730) (2024)**
+   - 由 Mariano-Florentino Cuéllar、Jeff Dean、David Patterson 等作者撰写，提出了把 AI 研究引向公共利益的一组原则和 18 个具体里程碑。
 
-## 优质课程与教程
+## 课程与教程
 
 - **[DeepLearning.AI](https://www.deeplearning.ai/)**（吴恩达）：
-  - 《[ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)》（免费短课，公认的经典）。
-  - 《[AI for Everyone](https://www.coursera.org/learn/ai-for-everyone)》（通俗易懂的 AI 原理课）。
-  - **Coursera: Deep Learning Specialization**：系统性强的深度学习专项课程。
+  - 《[AI for Everyone](https://www.coursera.org/learn/ai-for-everyone)》：面向非技术人员的 AI 入门课，适合零基础读者。
+  - 《[ChatGPT Prompt Engineering for Developers](https://www.deeplearning.ai/courses/chatgpt-prompt-eng)》：免费短课，约 1 小时 40 分钟，需要基本的 Python 知识。
+  - 《[Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning)》：系统的深度学习系列课程，需要编程基础。
 - **[李宏毅（台大）](https://www.youtube.com/@HungyiLeeNTU)**：
-  - 他的机器学习课程风趣幽默，用宝可梦讲 AI，非常适合华语初学者。[YouTube 频道](https://www.youtube.com/@HungyiLeeNTU)。
+  - 用中文讲授机器学习，常以宝可梦等例子解释概念，适合初学者。
 - **[Andrej Karpathy](https://karpathy.ai/)**：
-  - OpenAI 创始成员、前特斯拉 AI 总监（后转向 AI 教育），他的 “[Let's build GPT](https://www.youtube.com/watch?v=kCc8FmEb1nY)” 视频是深入学习底层实现的必修课。
+  - OpenAI 创始成员、前特斯拉 AI 总监。“[Deep Dive into LLMs like ChatGPT](https://www.youtube.com/watch?v=7xTGNNLPyMI)”面向大众讲解大模型的原理；“[Let's build GPT](https://www.youtube.com/watch?v=kCc8FmEb1nY)”带着观众用代码实现一个小型 GPT。
 - **[Fast.ai](https://www.fast.ai/)**：
-  - 杰瑞米·霍华德（Jeremy Howard）主讲，主打“自顶向下”的实战派教学。
-- **《动手学深度学习》（李沐）**：
-  - 偏向代码实战，适合想亲手敲代码复现经典模型的学习者。
+  - 杰瑞米·霍华德（Jeremy Howard）主讲，先动手做出应用，再讲原理，适合有一些编程经验的人。
+- **[《动手学深度学习》](https://zh.d2l.ai)**（阿斯顿·张、李沐等）：
+  - 免费在线阅读，用可运行的代码讲解经典模型，适合会编程的读者。
 
-## 优质博客与专栏
+## 研究博客
 
 1. **[OpenAI Research](https://openai.com/research)**
-   - 了解 GPT 系列、Sora 等模型与研究进展的第一手发布地。
+   - 发布 GPT 系列等模型的研究进展。
 2. **[Anthropic Research](https://www.anthropic.com/research)**
-   - 关注 AI 安全、可解释性（Mechanistic Interpretability）和 Claude 的最新进展。
+   - 关注 AI 安全、可解释性和 Claude 的研究进展。
 3. **[Google DeepMind](https://deepmind.google/discover/blog/)**
-   - 这里的文章偏学术、技术性强，涵盖强化学习、AlphaFold 等基础科学突破。
+   - 介绍 Gemini、AlphaFold 等模型和科学研究，技术性较强。
 4. **[Meta AI](https://ai.meta.com/blog/)**
-   - 开源领域的标杆。关注 LLaMA 系列、PyTorch 框架的最新动态。
+   - 发布 Llama、Muse 等系列模型的进展。
 5. **[Microsoft Research](https://www.microsoft.com/en-us/research/blog/)**
-   - 研究覆盖从基础理论到应用落地的各个方向。
+   - 内容从基础理论到实际应用都有涉及。
 
 ## 工具箱
 
-- **[Hugging Face Papers](https://huggingface.co/papers/trending)**：查看当下热门论文和对应的代码实现（原 Papers with Code 已停止运营，其域名现在也跳转到这里）。
-- **[Product Hunt](https://www.producthunt.com/topics/artificial-intelligence)**：浏览每天新发布的 AI 产品，寻找灵感。
+- **[Hugging Face Papers](https://huggingface.co/papers/trending)**：查看热门论文和对应的代码实现。Papers with Code 停止运营后，其域名也跳转到此页。
+- **[Product Hunt](https://www.producthunt.com/topics/artificial-intelligence)**：浏览每天新发布的 AI 产品。
 
 **选课提醒**：
 
-不要购买“三天速成 AI 大师”一类的付费课，尤其是贩卖焦虑的课程。优质资源大多是免费的（比如官方文档）。
+警惕承诺几天速成、渲染焦虑的付费课。先看官方文档和免费试听内容，再判断课程是否适合自己。

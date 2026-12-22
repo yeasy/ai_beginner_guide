@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, Arial, sans-serif">
+  <title>CNN 怎样识别图像特征</title>
+  <rect x="0" y="0" width="920" height="420" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">CNN 怎样识别图像特征</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="32" y="125" width="190" height="204" fill="#eaf1f8" rx="12" stroke="none" stroke-width="1.5"/>
+  <text x="127" y="106" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">输入</text>
+  <text x="127" y="366" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">扫描图像</text>
+  <path d="M225 228L243.2 228" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(252 228) rotate(0)" d="M0 0L-11 -6.6V6.6Z" fill="#122f4b"/>
+  <rect x="254" y="125" width="190" height="204" fill="#eaf1f8" rx="12" stroke="none" stroke-width="1.5"/>
+  <text x="349" y="106" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">第一层</text>
+  <text x="349" y="366" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">边缘</text>
+  <path d="M447 228L465.2 228" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(474 228) rotate(0)" d="M0 0L-11 -6.6V6.6Z" fill="#122f4b"/>
+  <rect x="476" y="125" width="190" height="204" fill="#dff3ee" rx="12" stroke="none" stroke-width="1.5"/>
+  <text x="571" y="106" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">第二层</text>
+  <text x="571" y="366" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">形状</text>
+  <path d="M669 228L687.2 228" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(696 228) rotate(0)" d="M0 0L-11 -6.6V6.6Z" fill="#122f4b"/>
+  <rect x="698" y="125" width="190" height="204" fill="#fff1dc" rx="12" stroke="none" stroke-width="1.5"/>
+  <text x="793" y="106" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">第三层</text>
+  <text x="793" y="366" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">部件</text>
+  <g transform="translate(127 240) scale(1.08)">
+  <path d="M-65 -27L-70 -82L-25 -51Q0 -59 25 -51L70 -82L65 -27C99 70 -99 70 -65 -27Z" stroke="#122f4b" stroke-width="3" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-41 -12 q12 -14 24 0 q-12 15 -24 0Z" stroke="#122f4b" stroke-width="2.5" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="-29" cy="-12" r="4" fill="#122f4b" stroke="none" stroke-width="2"/>
+  <path d="M-29 4L-80 -3" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-29 11L-80 14" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-29 18L-80 31" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M17 -12 q12 -14 24 0 q-12 15 -24 0Z" stroke="#122f4b" stroke-width="2.5" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="29" cy="-12" r="4" fill="#122f4b" stroke="none" stroke-width="2"/>
+  <path d="M29 4L80 -3" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M29 11L80 14" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M29 18L80 31" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-9 5H9L0 13Z M0 13Q-4 26 -14 18 M0 13Q4 26 14 18" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  </g>
+  <rect x="44" y="138" width="66" height="66" fill="none" rx="2" stroke="#ba4d28" stroke-width="4"/>
+  <path d="M119 150L198.2 150" stroke="#ba4d28" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(207 150) rotate(0)" d="M0 0L-11 -6.6V6.6Z" fill="#ba4d28"/>
+  <g transform="translate(349 249) scale(1)">
+  <path d="M-65 -27L-70 -82L-25 -51Q0 -59 25 -51L70 -82L65 -27C99 70 -99 70 -65 -27Z" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-41 -12 q12 -14 24 0 q-12 15 -24 0Z" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-29 4L-80 -3" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-29 11L-80 14" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-29 18L-80 31" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M17 -12 q12 -14 24 0 q-12 15 -24 0Z" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M29 4L80 -3" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M29 11L80 14" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M29 18L80 31" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M-9 5H9L0 13Z M0 13Q-4 26 -14 18 M0 13Q4 26 14 18" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  </g>
+  <path d="M295 296H340 M354 296H397 M286 146L317 155 M357 155L389 144" stroke="#285785" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="538" cy="181" r="24" fill="#087b74" stroke="none" stroke-width="2"/>
+  <rect x="589" y="163" width="53" height="34" fill="#087b74" rx="14" stroke="none" stroke-width="1.5"/>
+  <path d="M520 291L530 235L566 271Z M586 253Q624 206 642 254Q614 242 586 280Z" stroke="#087b74" stroke-width="3" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M728 191L727 147L763 170 M824 170L860 147L859 191" stroke="#122f4b" stroke-width="3" fill="#ba4d28" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M736 222q19 -25 38 0q-19 25 -38 0Z" stroke="#122f4b" stroke-width="3" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="755" cy="222" r="6" fill="#122f4b" stroke="none" stroke-width="2"/>
+  <path d="M812 222q19 -25 38 0q-19 25 -38 0Z" stroke="#122f4b" stroke-width="3" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
+  <circle cx="831" cy="222" r="6" fill="#122f4b" stroke="none" stroke-width="2"/>
+  <path d="M781 254H805L793 265Z M793 265Q781 283 772 275 M793 265Q805 283 814 275 M724 265L760 275M728 290L760 282 M862 265L826 275 M858 290L826 282" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+</svg>

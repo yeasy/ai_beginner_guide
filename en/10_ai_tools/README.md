@@ -1,4 +1,4 @@
-# Chapter 10 A Guide to Leading AI Tools
+# Chapter 10. A Guide to Leading AI Tools
 
 > From your first question to uploading a file and checking the answer.
 

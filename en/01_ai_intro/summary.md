@@ -1,42 +1,25 @@
 ## Chapter Summary
 
-This chapter introduced the basic ideas behind AI, its history, the main types of systems, and their applications.
+**AI can reason from rules written by people or learn from data. It is already part of many everyday services, but today’s systems are still narrow AI.**
 
 ### Key Points
 
-**What AI does**
-
-- Artificial intelligence enables machines to perform cognitive tasks such as learning, reasoning, solving problems, and interpreting sensory information.
-- Machine learning discovers patterns in data. Other approaches to AI use existing knowledge and rules to draw conclusions.
-- Today’s systems can perceive, learn, reason, make decisions, and generate content.
-
-**How the field developed**
-
-- The Dartmouth workshop in 1956 marked the emergence of AI as a distinct field.
-- Periods of rapid growth alternated with AI winters.
-- A deep learning breakthrough in 2012 opened a new phase of research.
-- Generative AI came to widespread public attention in 2022.
-
-**Two ways to classify AI**
-
-- **By scope.** Today’s systems are examples of narrow AI. General intelligence remains a research goal, and superintelligence is hypothetical.
-- **By task.** Discriminative models classify inputs or predict outcomes. Generative models produce content.
-
-**Where AI is used**
-
-- Everyday applications include smartphones, voice assistants, smart homes, and personalized recommendations.
-- Professional applications include diagnostic support, financial risk management, autonomous driving, and manufacturing.
-- Creative applications include writing, illustration, music production, and video generation.
+- **What AI is.** When a task such as recognizing cats is hard to capture in rules, a model can learn it from labeled examples. We then test it on examples it has never seen.
+- **How the field developed.** Expectations that ran far ahead of capabilities led to two AI winters. After algorithms, computing power, and data had all improved, deep learning broke through in 2012 and ChatGPT reached a wide audience in 2022.
+- **Kinds of AI.** By scope, AI is either narrow or general (AGI), and AGI has not been achieved. By output, models are discriminative or generative.
+- **Where AI is used.** Recommendations, navigation, translation, and payments may all rely on AI. Once the technology matures, people often stop calling it AI.
 
 ### Further Questions
 
-1. Do today’s systems understand the material they process, or are they performing sophisticated pattern matching?
-2. How might society change if researchers achieved artificial general intelligence?
+1. Does a model that recognizes cats accurately understand what a cat is? How would you test it?
+
+2. If researchers achieved AGI, how would its effects on society differ from those of today’s narrow AI?
+
 3. Which human abilities will become more important as AI spreads?
 
 ### Next Chapter
 
-Chapter 2 explains how AI, machine learning, and deep learning fit together and how data, algorithms, and training shape what a model can do.
+Chapter 2 explains how AI, machine learning, and deep learning fit together and how data, algorithms, and training produce a model.
 
 ---
 

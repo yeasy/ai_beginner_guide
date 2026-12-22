@@ -1,4 +1,4 @@
-# Chapter 8 New Architectures and Case Studies in Innovation
+# Chapter 8. New Architectures and Case Studies in Innovation
 
 > The longer the content, the more compute AI needs. How have engineers brought the cost down?
 

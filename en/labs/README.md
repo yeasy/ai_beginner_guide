@@ -1,4 +1,4 @@
-# Appendix E: Lab Code for Engineers
+# Appendix E. Lab Code for Engineers
 
 The [labs directory](https://github.com/yeasy/ai_beginner_guide/tree/main/labs) contains five reproducible experiments for Track B. They use fixed inputs, run on the CPU alone, and require no online APIs or API keys. The Python 3.11+ standard library is all you need. Each file exposes two stable entry points. `run_experiment()` returns serializable results, and `evaluate(result)` returns an evaluation report with an overall `passed` flag and individual `checks`.
 
@@ -40,7 +40,7 @@ The [labs directory](https://github.com/yeasy/ai_beginner_guide/tree/main/labs) 
 | --- | --- | --- | --- |
 | 01 Linear regression | Random seed 42, 100 synthetic home prices, 80/20 split | Slope 4.5–5.5, RMSE 20–70, R² > 0.9 | If the results change, check that the seed, sample count, and split order are unchanged. |
 | 02 Structured output | One valid object, one object with extra fields, and one malformed JSON input | `true / false / false`, in that order | If the object with extra fields passes, check that the validator still rejects extra fields. |
-| 03 Overfitting | Random seed 42, 12 noisy samples, 4000 epochs of training a high-capacity model | Best epoch < 4000, final validation loss higher than the best value | If validation loss never rises again, check whether the noise, learning rate, or validation set has changed. |
+| 03 Overfitting | Random seed 42, 12 noisy training samples and 81 noisy validation samples, 4000 epochs of training a high-capacity model | Best epoch < 4000, final validation loss higher than the best value | If validation loss never rises again, check whether the noise, learning rate, or validation set has changed. |
 | 04 Minimal RAG | A fixed local corpus and the question “How does RAG relate to context engineering?” | The top hit contains RAG, and both the context and the answer cite the retrieved evidence. | If there are no hits, check the tokenization rules and confirm that the corpus still contains RAG. |
 | 05 Agent evaluation | Two fixed questions with answers and context | 2 cases, average relevance ≥ 0.8, both consistency and faithfulness checks pass | If scores drop, check whether the output introduces information outside the context. |
 

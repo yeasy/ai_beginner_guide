@@ -4,7 +4,7 @@
 
 ---
 
-A chatbot can suggest a plan for a trip. An agent with access to the right tools can also look up fares and check hotel availability. Several agents can also divide the work like a team: one gathers material, one drafts, and one looks for mistakes. More perspectives may catch more omissions, but whether the result beats a single AI depends on the task, so compare the two.
+A chatbot can suggest a plan for a trip. An agent with access to the right tools can also look up fares and check hotel availability. Several agents can divide the work like a team: one gathers material, one drafts, and one looks for mistakes. More perspectives may catch more omissions, but whether the result beats a single AI depends on the task, so compare the two.
 
 This chapter starts with how one agent works. You will then build a simple workflow and use a chat tool to simulate several roles working together. No programming is required.
 

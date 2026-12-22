@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, Arial, sans-serif">
+  <title>大模型训练的三个阶段</title>
+  <rect x="0" y="0" width="920" height="420" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">大模型训练的三个阶段</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M232 140L381.6 140" stroke="#425c73" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(392 140) rotate(0)" d="M0 0L-13 -7.8V7.8Z" fill="#425c73"/>
+  <circle cx="162" cy="140" r="50" fill="#285785" stroke="none" stroke-width="2"/>
+  <rect x="135" y="118" width="54" height="12" fill="#ffffff" rx="2" stroke="none" stroke-width="1.5"/>
+  <path d="M146 118L146 130" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="135" y="138" width="54" height="12" fill="#ffffff" rx="2" stroke="none" stroke-width="1.5"/>
+  <path d="M146 138L146 150" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <rect x="135" y="158" width="54" height="12" fill="#ffffff" rx="2" stroke="none" stroke-width="1.5"/>
+  <path d="M146 158L146 170" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="162" y="235" font-size="26" font-weight="700" fill="#285785" text-anchor="middle">预训练</text>
+  <text x="162" y="274" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">学语言和知识</text>
+  <text x="162" y="321" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">在大量文本上反复练习</text>
+  <text x="162" y="351" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">预测下一个 Token</text>
+  <path d="M529 140L678.6 140" stroke="#425c73" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(689 140) rotate(0)" d="M0 0L-13 -7.8V7.8Z" fill="#425c73"/>
+  <circle cx="459" cy="140" r="50" fill="#087b74" stroke="none" stroke-width="2"/>
+  <path d="M430 119h58v30h-19l-15 13v-13h-24z" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M442 130L476 130" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M442 139L463 139" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="459" y="235" font-size="26" font-weight="700" fill="#087b74" text-anchor="middle">监督微调（SFT）</text>
+  <text x="459" y="274" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">学按要求回答</text>
+  <text x="459" y="321" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">人写出要求和合适的回答</text>
+  <text x="459" y="351" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">模型照着示范学</text>
+  <circle cx="756" cy="140" r="50" fill="#ba4d28" stroke="none" stroke-width="2"/>
+  <path d="M727 128l10 10 20 -21 M761 142l19 19 M780 142l-19 19" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="756" y="235" font-size="26" font-weight="700" fill="#ba4d28" text-anchor="middle">RLHF</text>
+  <text x="756" y="274" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">学人的偏好</text>
+  <text x="756" y="321" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">人给多个回答排序</text>
+  <text x="756" y="351" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">奖励模型据此打分</text>
+  <text x="756" y="381" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">引导模型多写高分回答</text>
+</svg>

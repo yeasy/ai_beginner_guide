@@ -4,11 +4,9 @@
 
 ---
 
-Artificial intelligence (AI), once a theme of science fiction, is now part of everyday life. A voice assistant reads your morning schedule. A navigation app plans a route around traffic. Online stores recommend products, and streaming services suggest films.
+Voice assistants, route planning in navigation apps, and recommendations on shopping and video sites often rely on artificial intelligence (AI). **Artificial intelligence** is technology that lets machines perform tasks that normally require human intelligence, such as recognizing images, understanding language, reasoning, and making decisions.
 
-How do these services use AI? What do they have in common, and how might they change our lives?
-
-This chapter introduces the basic idea behind AI, traces its history, and looks at how different kinds of AI work in practice.
+This chapter uses cat recognition to show how a machine learns from data. It then traces the history of AI, distinguishes different kinds of AI, and looks at the part AI plays in everyday services.
 
 ## In This Chapter
 
@@ -16,5 +14,5 @@ This chapter introduces the basic idea behind AI, traces its history, and looks 
 
 - **1.1 The Supercomputer That Couldn’t Recognize a Cat.** How learning from examples differs from following rules.
 - **1.2 A Summer at Dartmouth and Two AI Winters.** Turning points in the history of AI.
-- **1.3 How Close Are We to JARVIS?** The distinction between narrow and general intelligence.
+- **1.3 How Close Are We to JARVIS?** Narrow and general intelligence, discriminative and generative models.
 - **1.4 Self-Checkout and the Algorithms We Overlook.** Where AI works behind the scenes.

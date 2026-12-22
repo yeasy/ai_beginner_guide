@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="471" viewBox="0 0 920 471" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, Arial, sans-serif">
+  <title>RNN 怎样传递信息</title>
+  <rect x="0" y="0" width="920" height="471" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
+  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">RNN 怎样传递信息</text>
+  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path d="M263 172L263 208.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(263 218) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <path d="M263 279L263 315.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(263 325) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <rect x="189" y="113" width="148" height="54" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
+  <text x="263" y="147.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">我</text>
+  <rect x="189" y="220" width="148" height="54" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
+  <text x="263" y="254.59" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">状态 1</text>
+  <rect x="189" y="327" width="148" height="54" fill="#fff1dc" rx="12" stroke="#ba4d28" stroke-width="2"/>
+  <text x="263" y="361.92" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="middle">爱</text>
+  <path d="M339 247L421.6 247" stroke="#087b74" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(432 247) rotate(0)" d="M0 0L-13 -7.8V7.8Z" fill="#087b74"/>
+  <path d="M509 172L509 208.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(509 218) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <path d="M509 279L509 315.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(509 325) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <rect x="435" y="113" width="148" height="54" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
+  <text x="509" y="147.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">爱</text>
+  <rect x="435" y="220" width="148" height="54" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
+  <text x="509" y="254.59" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">状态 2</text>
+  <rect x="435" y="327" width="148" height="54" fill="#fff1dc" rx="12" stroke="#ba4d28" stroke-width="2"/>
+  <text x="509" y="361.92" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="middle">你</text>
+  <path d="M585 247L667.6 247" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(678 247) rotate(0)" d="M0 0L-13 -7.8V7.8Z" fill="#285785"/>
+  <path d="M755 172L755 208.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(755 218) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <path d="M755 279L755 315.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <path transform="translate(755 325) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
+  <rect x="681" y="113" width="148" height="54" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
+  <text x="755" y="147.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">你</text>
+  <rect x="681" y="220" width="148" height="54" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
+  <text x="755" y="254.59" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">状态 3</text>
+  <rect x="681" y="327" width="148" height="54" fill="#fff1dc" rx="12" stroke="#ba4d28" stroke-width="2"/>
+  <text x="755" y="361.92" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="middle">。</text>
+  <text x="151" y="148" font-size="23" font-weight="600" fill="#122f4b" text-anchor="end">输入</text>
+  <text x="151" y="255" font-size="23" font-weight="600" fill="#122f4b" text-anchor="end">隐藏状态</text>
+  <text x="151" y="362" font-size="23" font-weight="600" fill="#122f4b" text-anchor="end">预测</text>
+  <path d="M30 428L890 428" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+  <text x="30" y="453" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">序列越长，早期输入的影响往往越弱。</text>
+</svg>

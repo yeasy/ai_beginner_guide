@@ -1,36 +1,15 @@
 ## Chapter Summary
 
+**Machine learning infers patterns from data. The four approaches differ mainly in where their feedback comes from. The patterns come from the past, so they may fail under new conditions.**
+
 ### Key Points
 
-**The central idea of machine learning**
-- Machine learning relies on induction. As the story of Russell’s turkey illustrates, past patterns may fail under new conditions.
-- The four approaches below differ in the feedback they use.
-
-**Supervised learning**
-- A model learns from labeled examples. Reliable labels can be costly.
-- Classification predicts a category. Regression estimates a quantity.
-
-**Unsupervised learning**
-- Clustering groups similar examples. Dimensionality reduction represents them with fewer variables. Anomaly detection flags unusual cases.
-- All three can work with unlabeled data.
-
-**Reinforcement learning**
-- An agent learns from rewards and penalties as it interacts with its environment.
-- Delayed rewards make it hard to tell which actions helped.
-- Reinforcement learning from human feedback (RLHF) helped ChatGPT respond more naturally.
-
-**Self-supervised learning**
-- The data supplies the labels. This lets researchers pretrain models on large amounts of unlabeled text.
-- GPT predicts the next token. BERT predicts masked tokens.
-
-### Comparing the Four Paradigms
-
-| Paradigm | Data | How it learns | Typical applications |
-|------|------|----------|----------|
-| Supervised learning | Labeled | Learns from examples | Classification, regression |
-| Unsupervised learning | Unlabeled | Discovers patterns | Clustering, dimensionality reduction |
-| Reinforcement learning | Generated through interaction | Learns by trial and error | Games, control |
-| Self-supervised learning | Raw data | Predicts parts of the data from other parts | Language models, pretraining |
+- **Induction.** Conclusions can be wrong, as Russell’s turkey shows.
+- **Supervised learning.** A model learns from labeled data. Classification selects a category, and regression estimates a quantity. Labels are often costly, and results must be checked on data the model has not seen.
+- **Unsupervised learning.** It needs no labels. Common uses are clustering, dimensionality reduction, and anomaly detection.
+- **Reinforcement learning.** An agent adjusts its strategy based on rewards and penalties. Delayed rewards make it hard to tell which actions helped, and a poorly designed reward invites reward hacking.
+- **RLHF.** Human preferences train a reward model, which then guides adjustments to the language model.
+- **Self-supervised learning.** The data supplies the labels. BERT fills in blanks and GPT predicts the next token, so large amounts of unlabeled text can be used for pretraining.
 
 ### Further Questions
 
@@ -42,7 +21,7 @@
 
 ### Next Chapter
 
-Chapter 5 examines how neural networks learn and compares CNNs, RNNs, and Transformers.
+Chapter 5 covers deep learning. It explains how neural networks work, how they are trained, and how CNNs, RNNs, and Transformers differ.
 
 ---
 

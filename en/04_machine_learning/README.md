@@ -4,7 +4,7 @@
 
 ---
 
-> **Reading tip.** You can use AI without mastering every detail of how it works. Feel free to return to topics such as Bayesian methods later.
+> **Reading tip.** You can use AI without mastering every detail of how it works. If a concept is hard to follow, skip it and come back later.
 
 When a task is difficult to describe in rules, a computer can often learn from examples. This chapter compares four approaches to machine learning, the feedback each one uses, and the problems each can solve.
 

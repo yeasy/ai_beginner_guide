@@ -1,38 +1,25 @@
 ## Chapter Summary
 
+**AI applications rest on chips, infrastructure, frameworks, and models. Choose a platform, tools, and a place to run the model by starting with your own constraints.**
+
 ### Key Points
 
-**Layers of the AI technology stack**
-- Hardware such as GPUs is expensive to develop. NVIDIA dominates this market.
-- Infrastructure providers supply computing power and services.
-- Frameworks such as PyTorch give developers tools to design and train models.
-- Applications make those models useful to end users.
-
-**Major AI platforms and services**
-- Azure emphasizes enterprise integration and governance. Google Cloud combines models and data services. AWS offers a broad selection of models and infrastructure.
-- Compliance, technical requirements, and organizational fit all affect the choice.
-
-**Open source frameworks and tools**
-- PyTorch is popular in research and open source projects. TensorFlow offers mature deployment tools. JAX supports high-performance training.
-- Hugging Face lowers the cost of experimenting with models and datasets.
-- Copilot and Cursor can draft and revise code. Developers still need to review it.
-
-**Cloud AI and edge AI**
-- The cloud can support large models but requires connectivity and may raise privacy concerns.
-- Local processing can reduce latency and keep data private, within the limits of the device.
-- A hybrid system can handle routine tasks locally and send complex ones to the cloud.
+- **The technology stack.** Chips are at the base, where barriers to entry are highest and NVIDIA dominates. There are more participants farther up. Developers usually start with a pretrained model and seldom train one from scratch.
+- **Cloud platforms.** Azure ties in closely with enterprise software. Google Cloud’s models work well with its data products. AWS offers a wide choice of models. Start with compliance, model performance, and your existing systems.
+- **Open source tools.** Beginners can start with PyTorch and Hugging Face. TensorFlow is now in maintenance. Coding assistants such as Copilot and Cursor (now Grok Build) can write code, but the results still need testing and review.
+- **Cloud and device.** The cloud can run larger models but requires a connection and sends your data to a provider. On-device AI responds quickly and works offline, within the limits of the hardware. Many products combine the two.
 
 ### Further Questions
 
-1. As on-device AI becomes more capable, how will cloud AI providers’ business models change?
+1. As on-device AI becomes more capable, which tasks will move from the cloud to the device? How would that affect cloud providers?
 
-2. How will competition between open and closed source models evolve?
+2. How does downloading a model from Hugging Face and running it yourself compare with calling a model through a cloud platform?
 
-3. How should you choose a technology stack and deployment architecture for a new AI project?
+3. How should you choose a technology stack and deployment method for a new AI project?
 
 ### Next Chapter
 
-Chapter 4 opens Part II with a question. How does a computer learn from data?
+Chapter 4 opens Part II, on core technology, with the principles of machine learning.
 
 ---
 

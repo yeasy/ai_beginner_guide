@@ -67,7 +67,7 @@ This book assumes no prior knowledge of AI. It uses familiar examples to explain
 
 <summary>Preview the book locally</summary>
 
-Install [mdPress](https://github.com/yeasy/mdpress) and run the following command from the repository root. Open `http://localhost:9000` to switch between English and Chinese. The command was tested with mdPress 0.23.1.
+Install [mdPress](https://github.com/yeasy/mdpress) and run the following command from the repository root. Open `http://localhost:9000` to switch between English and Chinese. The command was tested with mdPress 0.31.0.
 
 ```bash
 mdpress serve

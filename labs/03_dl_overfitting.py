@@ -29,10 +29,12 @@ def run_experiment() -> dict[str, object]:
         feature = -1.0 + 2.0 * index / 11.0
         target = math.sin(math.pi * feature) + generator.gauss(0.0, 0.8)
         training.append((feature, target))
-    validation = [
-        (feature := -1.0 + 2.0 * index / 80.0, math.sin(math.pi * feature))
-        for index in range(81)
-    ]
+    # Validation samples carry the same noise as the training samples, as real data would.
+    validation = []
+    for index in range(81):
+        feature = -1.0 + 2.0 * index / 80.0
+        target = math.sin(math.pi * feature) + generator.gauss(0.0, 0.8)
+        validation.append((feature, target))
 
     weights = [0.0] * 19
     epochs = 4000

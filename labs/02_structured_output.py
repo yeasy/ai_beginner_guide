@@ -12,7 +12,7 @@ def verify_json(text: str) -> bool:
     """Accept an object only when it has exactly the required string fields."""
     try:
         data = json.loads(text)
-    except json.JSONDecodeError:
+    except (ValueError, RecursionError):  # bad syntax, oversized numbers, deep nesting
         return False
     if not isinstance(data, dict) or set(data) != set(REQUIRED_FIELDS):
         return False
