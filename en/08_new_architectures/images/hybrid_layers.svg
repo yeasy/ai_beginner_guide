@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" width="720" height="392" role="img" aria-labelledby="hybrid_layers-t hybrid_layers-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="hybrid_layers-t">Hybrid architecture: most layers take notes, a few look back</title>
+<desc id="hybrid_layers-d">Three models drawn with 8 layers each; text passes through every layer from bottom to top. All 8 Transformer layers use attention. All 8 state space layers use note cards. The hybrid follows Jamba’s ratio, 7 note card layers and 1 attention layer. The position of the attention layer is illustrative.</desc>
+<defs><marker id="hybrid_layers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="hybrid_layers-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="hybrid_layers-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="hybrid_layers-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="392" fill="#FFFFFF"/>
+<rect x="248" y="8" width="224" height="338" rx="12" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="120" y="34" font-size="15" font-weight="600" text-anchor="middle">Transformer</text>
+<rect x="40" y="74" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="96" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="118" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="140" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="162" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="184" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="206" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="228" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<path d="M120 276L120 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<path d="M120 70L120 48" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<text x="120" y="292" font-size="12.5" text-anchor="middle" fill="#393939">Input text</text>
+<text x="120" y="316" font-size="13" text-anchor="middle">Looks back precisely</text>
+<text x="120" y="335" font-size="13" text-anchor="middle">Struggles as text grows</text>
+<text x="360" y="34" font-size="15" font-weight="600" text-anchor="middle">Hybrid</text>
+<rect x="280" y="74" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 83L332 83" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="96" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 105L332 105" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="118" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 127L332 127" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="140" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 149L332 149" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="162" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="280" y="184" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 193L332 193" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="206" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 215L332 215" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="228" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 237L332 237" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<path d="M360 276L360 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<path d="M360 70L360 48" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<text x="360" y="292" font-size="12.5" text-anchor="middle" fill="#393939">Input text</text>
+<text x="360" y="316" font-size="13" text-anchor="middle">Economical most of the time</text>
+<text x="360" y="335" font-size="13" text-anchor="middle">Looks back when needed</text>
+<text x="600" y="34" font-size="15" font-weight="600" text-anchor="middle">State space model</text>
+<rect x="520" y="74" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 83L572 83" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="96" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 105L572 105" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="118" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 127L572 127" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="140" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 149L572 149" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="162" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 171L572 171" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="184" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 193L572 193" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="206" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 215L572 215" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="228" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 237L572 237" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<path d="M600 276L600 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<path d="M600 70L600 48" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<text x="600" y="292" font-size="12.5" text-anchor="middle" fill="#393939">Input text</text>
+<text x="600" y="316" font-size="13" text-anchor="middle">Economical on long text</text>
+<text x="600" y="335" font-size="13" text-anchor="middle">Loses details</text>
+<rect x="30" y="362" width="34" height="16" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<text x="72" y="375" font-size="12.5">Attention: looks back</text>
+<rect x="214" y="362" width="34" height="16" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M220 370L238 370" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<text x="256" y="375" font-size="12.5">Note card: reads the card</text>
+<text x="694" y="375" font-size="12" text-anchor="end" fill="#525252">Jamba’s ratio; attention position illustrative</text>
+</svg>

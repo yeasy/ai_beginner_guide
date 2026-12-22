@@ -1,45 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="471" viewBox="0 0 920 471" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>How an RNN carries information forward</title>
-  <rect x="0" y="0" width="920" height="471" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How an RNN carries information forward</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M263 172L263 208.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(263 218) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <path d="M263 279L263 315.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(263 325) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <rect x="189" y="113" width="148" height="54" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="263" y="147.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">I</text>
-  <rect x="189" y="220" width="148" height="54" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="263" y="254.59" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">State 1</text>
-  <rect x="189" y="327" width="148" height="54" fill="#fff1dc" rx="12" stroke="#ba4d28" stroke-width="2"/>
-  <text x="263" y="361.92" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="middle">love</text>
-  <path d="M339 247L421.6 247" stroke="#087b74" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(432 247) rotate(0)" d="M0 0L-13 -7.8V7.8Z" fill="#087b74"/>
-  <path d="M509 172L509 208.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(509 218) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <path d="M509 279L509 315.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(509 325) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <rect x="435" y="113" width="148" height="54" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="509" y="147.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">love</text>
-  <rect x="435" y="220" width="148" height="54" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="509" y="254.59" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">State 2</text>
-  <rect x="435" y="327" width="148" height="54" fill="#fff1dc" rx="12" stroke="#ba4d28" stroke-width="2"/>
-  <text x="509" y="361.92" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="middle">you</text>
-  <path d="M585 247L667.6 247" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(678 247) rotate(0)" d="M0 0L-13 -7.8V7.8Z" fill="#285785"/>
-  <path d="M755 172L755 208.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(755 218) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <path d="M755 279L755 315.4" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(755 325) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <rect x="681" y="113" width="148" height="54" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="755" y="147.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">you</text>
-  <rect x="681" y="220" width="148" height="54" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="755" y="254.59" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">State 3</text>
-  <rect x="681" y="327" width="148" height="54" fill="#fff1dc" rx="12" stroke="#ba4d28" stroke-width="2"/>
-  <text x="755" y="361.92" font-size="24" font-weight="700" fill="#ba4d28" text-anchor="middle">.</text>
-  <text x="151" y="148" font-size="23" font-weight="600" fill="#122f4b" text-anchor="end">Input</text>
-  <text x="151" y="255" font-size="23" font-weight="600" fill="#122f4b" text-anchor="end">Memory</text>
-  <text x="151" y="362" font-size="23" font-weight="600" fill="#122f4b" text-anchor="end">Prediction</text>
-  <path d="M30 428L890 428" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="30" y="453" font-size="19" font-weight="400" fill="#425c73" text-anchor="start">As the sequence grows, the influence of earlier inputs can fade.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 328" width="720" height="328" role="img" aria-labelledby="rnn_memory-t rnn_memory-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="rnn_memory-t">How an RNN carries memory forward</title>
+<desc id="rnn_memory-d">Reading the Chinese sentence for I love you, one character at a time. After the first character the memory holds I; after the second, I and love; after the third, I, love, and you. Each step passes its memory to the next. Earlier characters are paler because less of them remains.</desc>
+<defs><marker id="rnn_memory-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="rnn_memory-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="rnn_memory-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="rnn_memory-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="328" fill="#FFFFFF"/>
+<text x="20" y="57" font-weight="600">Reads in order</text>
+<text x="20" y="171" font-weight="600">Memory</text>
+<text x="20" y="281" font-weight="600">Predicts next</text>
+<text x="20" y="190" font-size="12.5" fill="#393939">(hidden state)</text>
+<rect x="184" y="30" width="44" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="206" y="53" font-size="17" font-weight="600" text-anchor="middle" fill="#161616">我</text>
+<text x="206" y="69" font-size="12" text-anchor="middle" fill="#393939">I</text>
+<path d="M206 78L206 120" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#rnn_memory-a)"/>
+<rect x="128" y="124" width="156" height="84" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="185" y="145" width="42" height="42" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.6"/>
+<text x="206" y="166" font-size="15.5" font-weight="600" text-anchor="middle" fill="#161616">我</text>
+<text x="206" y="181" font-size="12" text-anchor="middle" fill="#161616">I</text>
+<path d="M206 212L206 248" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#rnn_memory-a)"/>
+<rect x="184" y="252" width="44" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="206" y="274" font-size="16" text-anchor="middle">爱</text>
+<text x="206" y="290" font-size="12" text-anchor="middle" fill="#393939">love</text>
+<path d="M288 166L324 166" fill="none" stroke="#8D8D8D" stroke-width="2.2" marker-end="url(#rnn_memory-a)"/>
+<rect x="384" y="30" width="44" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="406" y="53" font-size="17" font-weight="600" text-anchor="middle" fill="#161616">爱</text>
+<text x="406" y="69" font-size="12" text-anchor="middle" fill="#393939">love</text>
+<path d="M406 78L406 120" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#rnn_memory-a)"/>
+<rect x="328" y="124" width="156" height="84" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="361" y="145" width="42" height="42" rx="6" fill="#EDF5FF" stroke="#78A9FF" stroke-width="1"/>
+<text x="382" y="166" font-size="15.5" text-anchor="middle" fill="#393939">我</text>
+<text x="382" y="181" font-size="12" text-anchor="middle" fill="#393939">I</text>
+<rect x="409" y="145" width="42" height="42" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.6"/>
+<text x="430" y="166" font-size="15.5" font-weight="600" text-anchor="middle" fill="#161616">爱</text>
+<text x="430" y="181" font-size="12" text-anchor="middle" fill="#161616">love</text>
+<path d="M406 212L406 248" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#rnn_memory-a)"/>
+<rect x="384" y="252" width="44" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="406" y="274" font-size="16" text-anchor="middle">你</text>
+<text x="406" y="290" font-size="12" text-anchor="middle" fill="#393939">you</text>
+<path d="M488 166L524 166" fill="none" stroke="#8D8D8D" stroke-width="2.2" marker-end="url(#rnn_memory-a)"/>
+<rect x="584" y="30" width="44" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="606" y="53" font-size="17" font-weight="600" text-anchor="middle" fill="#161616">你</text>
+<text x="606" y="69" font-size="12" text-anchor="middle" fill="#393939">you</text>
+<path d="M606 78L606 120" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#rnn_memory-a)"/>
+<rect x="528" y="124" width="156" height="84" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="537" y="145" width="42" height="42" rx="6" fill="#FFF" stroke="#C1D9FF" stroke-width="1"/>
+<text x="558" y="166" font-size="15.5" text-anchor="middle" fill="#6F6F6F">我</text>
+<text x="558" y="181" font-size="12" text-anchor="middle" fill="#6F6F6F">I</text>
+<rect x="585" y="145" width="42" height="42" rx="6" fill="#EDF5FF" stroke="#78A9FF" stroke-width="1"/>
+<text x="606" y="166" font-size="15.5" text-anchor="middle" fill="#393939">爱</text>
+<text x="606" y="181" font-size="12" text-anchor="middle" fill="#393939">love</text>
+<rect x="633" y="145" width="42" height="42" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1.6"/>
+<text x="654" y="166" font-size="15.5" font-weight="600" text-anchor="middle" fill="#161616">你</text>
+<text x="654" y="181" font-size="12" text-anchor="middle" fill="#161616">you</text>
+<path d="M606 212L606 248" fill="none" stroke="#8D8D8D" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#rnn_memory-a)"/>
+<rect x="584" y="252" width="44" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="606" y="281" font-size="18" text-anchor="middle">。</text>
+<text x="684" y="318" font-size="12" text-anchor="end" fill="#525252">Paler means less of it remains</text>
 </svg>

@@ -1,28 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="444" viewBox="0 0 920 444" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>An agent learns from the consequences of its actions</title>
-  <rect x="0" y="0" width="920" height="444" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">An agent learns from the consequences of its actions</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="31" y="124" width="194" height="254" fill="#fff1dc" rx="18" stroke="none" stroke-width="1.5"/>
-  <rect x="695" y="124" width="194" height="254" fill="#dff3ee" rx="18" stroke="none" stroke-width="1.5"/>
-  <rect x="74" y="190" width="108" height="86" fill="#ffffff" rx="18" stroke="#ba4d28" stroke-width="5"/>
-  <circle cx="105" cy="226" r="7" fill="#ba4d28" stroke="none" stroke-width="2"/>
-  <circle cx="151" cy="226" r="7" fill="#ba4d28" stroke="none" stroke-width="2"/>
-  <path d="M108 250L148 250" stroke="#ba4d28" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M128 164L128 190" stroke="#ba4d28" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="128" cy="164" r="8" fill="#fff1dc" stroke="#ba4d28" stroke-width="5"/>
-  <path d="M63 215L63 248" stroke="#ba4d28" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M193 215L193 248" stroke="#ba4d28" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M728 218V160H855V285H728V240 M728 189H761V160 M761 189V219H732 M802 160V194H855 M816 194V250H780V285 M752 254V235H786 M845 251H855" stroke="#087b74" stroke-width="6" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="128" y="331" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">Agent</text>
-  <text x="792" y="331" font-size="25" font-weight="700" fill="#122f4b" text-anchor="middle">Environment</text>
-  <text x="460" y="144" font-size="25" font-weight="700" fill="#ba4d28" text-anchor="middle">Action (A)</text>
-  <path d="M241 160L666.4 160" stroke="#ba4d28" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(680 160) rotate(0)" d="M0 0L-17 -10.2V10.2Z" fill="#ba4d28"/>
-  <text x="460" y="249" font-size="25" font-weight="700" fill="#087b74" text-anchor="middle">New state (S)</text>
-  <path d="M680 265L254.6 265" stroke="#087b74" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(241 265) rotate(180)" d="M0 0L-17 -10.2V10.2Z" fill="#087b74"/>
-  <text x="460" y="354" font-size="25" font-weight="700" fill="#285785" text-anchor="middle">Reward (R)</text>
-  <path d="M680 370L254.6 370" stroke="#285785" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(241 370) rotate(180)" d="M0 0L-17 -10.2V10.2Z" fill="#285785"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 286" width="720" height="286" role="img" aria-labelledby="rl_loop-t rl_loop-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="rl_loop-t">How an agent interacts with its environment</title>
+<desc id="rl_loop-d">AlphaGo as an example. The agent chooses an action and places a stone. The environment is the Go game. It returns a new position and a reward, plus 1 for a win and minus 1 for a loss. The agent adjusts its strategy and chooses again.</desc>
+<defs><marker id="rl_loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="rl_loop-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="rl_loop-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="rl_loop-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="286" fill="#FFFFFF"/>
+<rect x="14" y="30" width="184" height="226" rx="10" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<rect x="522" y="30" width="184" height="226" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(106 98) scale(1.35)" fill="none" stroke="#525252" stroke-width="1.19" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="1.19"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="106" y="152" font-size="15" font-weight="600" text-anchor="middle">Agent</text>
+<text x="106" y="172" font-size="12.5" text-anchor="middle" fill="#393939">e.g., AlphaGo</text>
+<text x="106" y="204" font-size="12.5" text-anchor="middle">Adjusts its strategy</text>
+<text x="106" y="222" font-size="12.5" text-anchor="middle">to earn more reward</text>
+<text x="106" y="240" font-size="12.5" text-anchor="middle">over the long run</text>
+<path d="M555 40h118v118h-118z" fill="#FFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M563 48L654 48" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 48L563 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 61L654 61" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M576 48L576 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 74L654 74" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M589 48L589 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 87L654 87" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M602 48L602 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 100L654 100" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M615 48L615 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 113L654 113" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M628 48L628 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 126L654 126" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M641 48L641 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 139L654 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M654 48L654 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<circle cx="589" cy="74" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="602" cy="74" r="5" fill="#FFF" stroke="#393939" stroke-width="1.1"/>
+<circle cx="602" cy="87" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="589" cy="87" r="5" fill="#FFF" stroke="#393939" stroke-width="1.1"/>
+<circle cx="628" cy="100" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="615" cy="113" r="5" fill="#FFF" stroke="#393939" stroke-width="1.1"/>
+<circle cx="628" cy="113" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="615" cy="87" r="5" fill="#FFF" stroke="#393939" stroke-width="1.1"/>
+<circle cx="589" cy="113" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="628" cy="74" r="5" fill="#FFF" stroke="#0F62FE" stroke-width="2"/>
+<text x="614" y="186" font-size="15" font-weight="600" text-anchor="middle">Environment</text>
+<text x="614" y="206" font-size="12.5" text-anchor="middle" fill="#393939">e.g., a game of Go</text>
+<text x="614" y="236" font-size="12.5" text-anchor="middle">Changes as both sides play</text>
+<circle cx="304" cy="90.5" r="5" fill="#FFF" stroke="#0F62FE" stroke-width="2"/>
+<path d="M206 76L514 76" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#rl_loop-a)"/>
+<text x="360" y="65" font-weight="600" text-anchor="middle">Action</text>
+<text x="360" y="95" font-size="12.5" text-anchor="middle" fill="#393939">Place a stone</text>
+<path d="M514 148L206 148" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#rl_loop-a)"/>
+<text x="360" y="137" font-weight="600" text-anchor="middle">New state</text>
+<text x="360" y="167" font-size="12.5" text-anchor="middle" fill="#393939">The position after the move</text>
+<path d="M514 220L206 220" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#rl_loop-a)"/>
+<text x="360" y="209" font-weight="600" text-anchor="middle">Reward</text>
+<text x="360" y="239" font-size="12.5" text-anchor="middle" fill="#393939">Win +1, lose −1</text>
 </svg>

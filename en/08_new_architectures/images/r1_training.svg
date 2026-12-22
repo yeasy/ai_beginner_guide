@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 338" width="720" height="338" role="img" aria-labelledby="r1_training-t r1_training-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="r1_training-t">How DeepSeek-R1 was trained</title>
+<desc id="r1_training-d">Two routes start from the DeepSeek-V3 base model. The first one tried skipped the examples and went straight to practice problems. It produced R1-Zero, which checks its work but writes hard-to-read reasoning in mixed Chinese and English. The other studies a few examples, solves many problems for points, consolidates, and becomes DeepSeek-R1, which then teaches smaller models with its solutions.</desc>
+<defs><marker id="r1_training-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="r1_training-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="r1_training-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="r1_training-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="338" fill="#FFFFFF"/>
+<rect x="14" y="102" width="104" height="64" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="66" y="129.5" font-weight="600" text-anchor="middle">DeepSeek-V3</text>
+<text x="66" y="148" font-size="12.5" text-anchor="middle">base model</text>
+<text x="160" y="30" font-size="13.5" font-weight="600" fill="#525252">Tried first: skip the examples</text>
+<path d="M66 98L66 74Q66 66 74 66L156 66" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#r1_training-a)"/>
+<rect x="160" y="44" width="130" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="225" y="71" font-size="13" text-anchor="middle">Straight to practice</text>
+<path d="M294 66L316 66" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#r1_training-a)"/>
+<rect x="320" y="44" width="104" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="372" y="71" font-weight="600" text-anchor="middle">R1-Zero</text>
+<text x="440" y="61.5" font-size="13">Checks its work, but hard to read</text>
+<text x="440" y="80.5" font-size="13">and mixes Chinese and English</text>
+<path d="M66 170L66 196Q66 204 74 204L156 204" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#r1_training-a)"/>
+<text x="160" y="146" font-size="13.5" font-weight="600">Final route: examples first, then practice</text>
+<rect x="160" y="162" width="128" height="84" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="224" y="190" font-weight="600" text-anchor="middle">A few examples</text>
+<text x="224" y="208.5" font-size="12.5" text-anchor="middle">Learn to explain</text>
+<text x="224" y="227.5" font-size="12.5" text-anchor="middle">clearly</text>
+<path d="M292 204L312 204" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#r1_training-a)"/>
+<rect x="316" y="162" width="128" height="84" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="380" y="190" font-weight="600" text-anchor="middle">Much practice</text>
+<text x="380" y="208.5" font-size="12.5" text-anchor="middle">Points for</text>
+<text x="380" y="227.5" font-size="12.5" text-anchor="middle">right answers</text>
+<path d="M448 204L468 204" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#r1_training-a)"/>
+<rect x="472" y="162" width="128" height="84" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="536" y="190" font-weight="600" text-anchor="middle">Consolidate</text>
+<text x="536" y="208.5" font-size="12.5" text-anchor="middle">Best solutions,</text>
+<text x="536" y="227.5" font-size="12.5" text-anchor="middle">then more practice</text>
+<path d="M604 204L624 204" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#r1_training-a)"/>
+<rect x="628" y="172" width="80" height="64" rx="8" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="668" y="209" font-size="19" font-weight="600" text-anchor="middle">R1</text>
+<path d="M668 240L668 282Q668 290 660 290L508 290" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#r1_training-a)"/>
+<rect x="541" y="282" width="110" height="16" fill="#FFFFFF" stroke-width="0"/>
+<text x="596" y="294.5" font-size="13" text-anchor="middle" fill="#393939" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Writes solutions</text>
+<rect x="316" y="264" width="188" height="52" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="410" y="285.5" font-size="13.5" font-weight="600" text-anchor="middle">Smaller models (distilled)</text>
+<text x="410" y="304" font-size="12.5" text-anchor="middle">based on Qwen and Llama</text>
+<text x="302" y="295" font-size="12.5" text-anchor="end" fill="#393939">Like a teacher sharing notes</text>
+</svg>

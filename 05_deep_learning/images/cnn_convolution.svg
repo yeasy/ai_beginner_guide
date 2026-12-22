@@ -1,63 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, Arial, sans-serif">
-  <title>CNN 怎样识别图像特征</title>
-  <rect x="0" y="0" width="920" height="420" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">CNN 怎样识别图像特征</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="32" y="125" width="190" height="204" fill="#eaf1f8" rx="12" stroke="none" stroke-width="1.5"/>
-  <text x="127" y="106" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">输入</text>
-  <text x="127" y="366" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">扫描图像</text>
-  <path d="M225 228L243.2 228" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(252 228) rotate(0)" d="M0 0L-11 -6.6V6.6Z" fill="#122f4b"/>
-  <rect x="254" y="125" width="190" height="204" fill="#eaf1f8" rx="12" stroke="none" stroke-width="1.5"/>
-  <text x="349" y="106" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">第一层</text>
-  <text x="349" y="366" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">边缘</text>
-  <path d="M447 228L465.2 228" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(474 228) rotate(0)" d="M0 0L-11 -6.6V6.6Z" fill="#122f4b"/>
-  <rect x="476" y="125" width="190" height="204" fill="#dff3ee" rx="12" stroke="none" stroke-width="1.5"/>
-  <text x="571" y="106" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">第二层</text>
-  <text x="571" y="366" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">形状</text>
-  <path d="M669 228L687.2 228" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(696 228) rotate(0)" d="M0 0L-11 -6.6V6.6Z" fill="#122f4b"/>
-  <rect x="698" y="125" width="190" height="204" fill="#fff1dc" rx="12" stroke="none" stroke-width="1.5"/>
-  <text x="793" y="106" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">第三层</text>
-  <text x="793" y="366" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">部件</text>
-  <g transform="translate(127 240) scale(1.08)">
-  <path d="M-65 -27L-70 -82L-25 -51Q0 -59 25 -51L70 -82L65 -27C99 70 -99 70 -65 -27Z" stroke="#122f4b" stroke-width="3" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-41 -12 q12 -14 24 0 q-12 15 -24 0Z" stroke="#122f4b" stroke-width="2.5" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="-29" cy="-12" r="4" fill="#122f4b" stroke="none" stroke-width="2"/>
-  <path d="M-29 4L-80 -3" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-29 11L-80 14" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-29 18L-80 31" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M17 -12 q12 -14 24 0 q-12 15 -24 0Z" stroke="#122f4b" stroke-width="2.5" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="29" cy="-12" r="4" fill="#122f4b" stroke="none" stroke-width="2"/>
-  <path d="M29 4L80 -3" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M29 11L80 14" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M29 18L80 31" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-9 5H9L0 13Z M0 13Q-4 26 -14 18 M0 13Q4 26 14 18" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  </g>
-  <rect x="44" y="138" width="66" height="66" fill="none" rx="2" stroke="#ba4d28" stroke-width="4"/>
-  <path d="M119 150L198.2 150" stroke="#ba4d28" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(207 150) rotate(0)" d="M0 0L-11 -6.6V6.6Z" fill="#ba4d28"/>
-  <g transform="translate(349 249) scale(1)">
-  <path d="M-65 -27L-70 -82L-25 -51Q0 -59 25 -51L70 -82L65 -27C99 70 -99 70 -65 -27Z" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-41 -12 q12 -14 24 0 q-12 15 -24 0Z" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-29 4L-80 -3" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-29 11L-80 14" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-29 18L-80 31" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M17 -12 q12 -14 24 0 q-12 15 -24 0Z" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M29 4L80 -3" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M29 11L80 14" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M29 18L80 31" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M-9 5H9L0 13Z M0 13Q-4 26 -14 18 M0 13Q4 26 14 18" stroke="#122f4b" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  </g>
-  <path d="M295 296H340 M354 296H397 M286 146L317 155 M357 155L389 144" stroke="#285785" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="538" cy="181" r="24" fill="#087b74" stroke="none" stroke-width="2"/>
-  <rect x="589" y="163" width="53" height="34" fill="#087b74" rx="14" stroke="none" stroke-width="1.5"/>
-  <path d="M520 291L530 235L566 271Z M586 253Q624 206 642 254Q614 242 586 280Z" stroke="#087b74" stroke-width="3" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M728 191L727 147L763 170 M824 170L860 147L859 191" stroke="#122f4b" stroke-width="3" fill="#ba4d28" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M736 222q19 -25 38 0q-19 25 -38 0Z" stroke="#122f4b" stroke-width="3" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="755" cy="222" r="6" fill="#122f4b" stroke="none" stroke-width="2"/>
-  <path d="M812 222q19 -25 38 0q-19 25 -38 0Z" stroke="#122f4b" stroke-width="3" fill="#087b74" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="831" cy="222" r="6" fill="#122f4b" stroke="none" stroke-width="2"/>
-  <path d="M781 254H805L793 265Z M793 265Q781 283 772 275 M793 265Q805 283 814 275 M724 265L760 275M728 290L760 282 M862 265L826 275 M858 290L826 282" stroke="#122f4b" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 474" width="720" height="474" role="img" aria-labelledby="cnn_convolution-t cnn_convolution-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="cnn_convolution-t">卷积核怎样扫过图片</title>
+<desc id="cnn_convolution-d">上半部分：3×3 的卷积核从左到右、从上到下扫过 6×6 的图片，每停一处，就把对应位置相乘再相加，得到特征图中的一格。这个卷积核只看中间一列，所以碰到竖线时数值最大。下半部分：第一层识别线条，第二层把线条组成圆圈和方块，第三层组成眼睛和轮子。</desc>
+<defs><marker id="cnn_convolution-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="cnn_convolution-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="cnn_convolution-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="cnn_convolution-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="474" fill="#FFFFFF"/>
+<text x="112" y="30" font-weight="600" text-anchor="middle">图片</text>
+<text x="112" y="49" font-size="12.5" text-anchor="middle" fill="#393939">深色格为 1，其余为 0</text>
+<text x="344" y="30" font-weight="600" text-anchor="middle">卷积核</text>
+<text x="344" y="49" font-size="12.5" text-anchor="middle" fill="#393939">一小块权重，专找竖线</text>
+<text x="598" y="30" font-weight="600" text-anchor="middle">特征图</text>
+<text x="598" y="49" font-size="12.5" text-anchor="middle" fill="#393939">数越大，越像竖线</text>
+<path d="M22 66h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M52 66h30v30h-30z" fill="#8D8D8D" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M82 66h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M112 66h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M142 66h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M172 66h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M22 96h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M52 96h30v30h-30z" fill="#8D8D8D" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M82 96h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M112 96h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M142 96h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M172 96h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M22 126h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M52 126h30v30h-30z" fill="#8D8D8D" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M82 126h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M112 126h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M142 126h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M172 126h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M22 156h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M52 156h30v30h-30z" fill="#8D8D8D" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M82 156h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M112 156h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M142 156h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M172 156h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M22 186h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M52 186h30v30h-30z" fill="#8D8D8D" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M82 186h30v30h-30z" fill="#8D8D8D" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M112 186h30v30h-30z" fill="#8D8D8D" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M142 186h30v30h-30z" fill="#8D8D8D" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M172 186h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M22 216h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M52 216h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M82 216h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M112 216h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M142 216h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M172 216h30v30h-30z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<path d="M22 66h90v90h-90z" fill="#0F62FE" fill-opacity=".12" stroke="#0F62FE" stroke-width="2.5"/>
+<path d="M54 68h90v86h-90" fill="none" stroke="#0F62FE" stroke-width="1.3" stroke-dasharray="5 4"/>
+<path d="M152 111H198" fill="none" stroke="#0F62FE" stroke-width="2" marker-end="url(#cnn_convolution-b)"/>
+<path d="M67 164V230" fill="none" stroke="#0F62FE" stroke-width="2" marker-end="url(#cnn_convolution-b)"/>
+<text x="112" y="268" font-size="12.5" text-anchor="middle">从左到右、从上到下，一格一格扫过</text>
+<path d="M296 96h32v32h-32z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="312" y="117" text-anchor="middle">0</text>
+<path d="M328 96h32v32h-32z" fill="#D0E2FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="344" y="117" font-weight="600" text-anchor="middle">1</text>
+<path d="M360 96h32v32h-32z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="376" y="117" text-anchor="middle">0</text>
+<path d="M296 128h32v32h-32z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="312" y="149" text-anchor="middle">0</text>
+<path d="M328 128h32v32h-32z" fill="#D0E2FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="344" y="149" font-weight="600" text-anchor="middle">1</text>
+<path d="M360 128h32v32h-32z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="376" y="149" text-anchor="middle">0</text>
+<path d="M296 160h32v32h-32z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="312" y="181" text-anchor="middle">0</text>
+<path d="M328 160h32v32h-32z" fill="#D0E2FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="344" y="181" font-weight="600" text-anchor="middle">1</text>
+<path d="M360 160h32v32h-32z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="376" y="181" text-anchor="middle">0</text>
+<path d="M296 96h96v96h-96z" fill="none" stroke="#0F62FE" stroke-width="2.5"/>
+<path d="M218 144L284 144" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#cnn_convolution-a)"/>
+<path d="M404 144L516 144" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#cnn_convolution-a)"/>
+<text x="344" y="218" font-size="13" text-anchor="middle">对应位置相乘，再相加</text>
+<text x="344" y="238" font-size="13" text-anchor="middle">蓝框处：1 + 1 + 1 = 3</text>
+<path d="M530 96h34v34h-34z" fill="#4589FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="547" y="118" font-weight="600" text-anchor="middle">3</text>
+<path d="M564 96h34v34h-34z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="581" y="118" text-anchor="middle">0</text>
+<path d="M598 96h34v34h-34z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="615" y="118" text-anchor="middle">0</text>
+<path d="M632 96h34v34h-34z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="649" y="118" text-anchor="middle">0</text>
+<path d="M530 130h34v34h-34z" fill="#4589FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="547" y="152" font-weight="600" text-anchor="middle">3</text>
+<path d="M564 130h34v34h-34z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="581" y="152" text-anchor="middle">0</text>
+<path d="M598 130h34v34h-34z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="615" y="152" text-anchor="middle">0</text>
+<path d="M632 130h34v34h-34z" fill="#FFF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="649" y="152" text-anchor="middle">0</text>
+<path d="M530 164h34v34h-34z" fill="#4589FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="547" y="186" font-weight="600" text-anchor="middle">3</text>
+<path d="M564 164h34v34h-34z" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="581" y="186" text-anchor="middle">1</text>
+<path d="M598 164h34v34h-34z" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="615" y="186" text-anchor="middle">1</text>
+<path d="M632 164h34v34h-34z" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="649" y="186" text-anchor="middle">1</text>
+<path d="M530 198h34v34h-34z" fill="#A6C8FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="547" y="220" text-anchor="middle">2</text>
+<path d="M564 198h34v34h-34z" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="581" y="220" text-anchor="middle">1</text>
+<path d="M598 198h34v34h-34z" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="615" y="220" text-anchor="middle">1</text>
+<path d="M632 198h34v34h-34z" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="0.8"/>
+<text x="649" y="220" text-anchor="middle">1</text>
+<path d="M530 96h34v34h-34z" fill="none" stroke="#0F62FE" stroke-width="3"/>
+<rect x="14" y="300" width="692" height="160" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="30" y="326" font-weight="600">逐层组合</text>
+<rect x="88" y="338" width="124" height="66" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="150" y="426" font-size="13.5" font-weight="600" text-anchor="middle">第一层：线条</text>
+<text x="150" y="446" font-size="12.5" text-anchor="middle" fill="#393939">横线、竖线</text>
+<rect x="304" y="338" width="124" height="66" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="366" y="426" font-size="13.5" font-weight="600" text-anchor="middle">第二层：形状</text>
+<text x="366" y="446" font-size="12.5" text-anchor="middle" fill="#393939">线条组成圆圈、方块</text>
+<rect x="520" y="338" width="124" height="66" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="582" y="426" font-size="13.5" font-weight="600" text-anchor="middle">第三层：部件</text>
+<text x="582" y="446" font-size="12.5" text-anchor="middle" fill="#393939">形状组成眼睛、轮子</text>
+<path d="M106 361H146M106 381H146" fill="none" stroke="#393939" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M170 351V391M190 351V391" fill="none" stroke="#393939" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="338" cy="371" r="20" fill="#FFF" stroke="#393939" stroke-width="3"/>
+<path d="M374 351H414V391H374Z" fill="none" stroke="#393939" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(552 371)" fill="none" stroke="#393939" stroke-width="2.4"><path d="M-25 0Q0 -26 25 0Q0 26 -25 0Z" fill="#FFF"/><circle r="9" fill="#D0E2FF"/><circle r="3.5" fill="#393939"/></g>
+<g transform="translate(612 371)" fill="none" stroke="#393939"><circle r="21" fill="#FFF" stroke-width="4"/><circle r="5" stroke-width="2.4"/><path d="M0 -19V-6M0 6V19M-19 0H-6M6 0H19M-13.4 -13.4L-4 -4M4 4L13.4 13.4M-13.4 13.4L-4 4M4 -4L13.4 -13.4" stroke-width="1.8"/></g>
+<path d="M218 371L298 371" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#cnn_convolution-a)"/>
+<path d="M434 371L514 371" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#cnn_convolution-a)"/>
 </svg>

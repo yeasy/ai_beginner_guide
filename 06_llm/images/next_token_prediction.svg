@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 302" width="720" height="302" role="img" aria-labelledby="next_token_prediction-t next_token_prediction-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="next_token_prediction-t">大模型怎样预测下一个词</title>
+<desc id="next_token_prediction-d">上文是“白日依山”。模型为每个可能的下一个字算出概率：尽 99%，高 0.5%，重 0.4%，其他字合计 0.1%。选中概率最高的“尽”，接到后面，再根据“白日依山尽”预测下一个字，如此反复。数字仅为示意。</desc>
+<defs><marker id="next_token_prediction-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="next_token_prediction-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="next_token_prediction-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="next_token_prediction-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="302" fill="#FFFFFF"/>
+<text x="20" y="64" font-weight="600">上文</text>
+<rect x="20" y="78" width="36" height="40" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="38" y="105" font-size="19" text-anchor="middle">白</text>
+<rect x="60" y="78" width="36" height="40" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="78" y="105" font-size="19" text-anchor="middle">日</text>
+<rect x="100" y="78" width="36" height="40" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="118" y="105" font-size="19" text-anchor="middle">依</text>
+<rect x="140" y="78" width="36" height="40" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="158" y="105" font-size="19" text-anchor="middle">山</text>
+<path d="M186 98L214 98" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#next_token_prediction-a)"/>
+<rect x="218" y="56" width="116" height="86" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(276 94) scale(0.92)" fill="none" stroke="#525252" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="1.74"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="276" y="130" font-size="13.5" font-weight="600" text-anchor="middle">大模型</text>
+<path d="M338 98L374 98" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#next_token_prediction-a)"/>
+<rect x="378" y="14" width="328" height="178" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="394" y="40" font-weight="600">下一个字的概率</text>
+<text x="478" y="74" font-size="15" font-weight="600" text-anchor="end">尽</text>
+<rect x="488" y="60" width="150.48" height="20" fill="#4589FF" stroke-width="0"/>
+<text x="646.48" y="75" font-size="13.5" font-weight="600">99%</text>
+<text x="478" y="106" font-size="15" text-anchor="end">高</text>
+<rect x="488" y="92" width="1" height="20" fill="#A8A8A8" stroke-width="0"/>
+<text x="496.76" y="107" font-size="13.5">0.5%</text>
+<text x="478" y="138" font-size="15" text-anchor="end">重</text>
+<rect x="488" y="124" width="1" height="20" fill="#A8A8A8" stroke-width="0"/>
+<text x="496.608" y="139" font-size="13.5">0.4%</text>
+<text x="478" y="170" font-size="12.5" text-anchor="end">其他字合计</text>
+<rect x="488" y="156" width="1" height="20" fill="#A8A8A8" stroke-width="0"/>
+<text x="496.152" y="171" font-size="13.5">0.1%</text>
+<text x="690" y="182" font-size="12" text-anchor="end" fill="#525252">数字仅为示意</text>
+<path d="M542 196L542 228Q542 236 534 236L230 236" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#next_token_prediction-a)"/>
+<rect x="323.5" y="228" width="123" height="16" fill="#FFFFFF" stroke-width="0"/>
+<text x="385" y="240.5" font-size="13" text-anchor="middle" fill="#393939" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">选中“尽”，接到后面</text>
+<rect x="20" y="214" width="36" height="40" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="38" y="241" font-size="19" text-anchor="middle">白</text>
+<rect x="60" y="214" width="36" height="40" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="78" y="241" font-size="19" text-anchor="middle">日</text>
+<rect x="100" y="214" width="36" height="40" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="118" y="241" font-size="19" text-anchor="middle">依</text>
+<rect x="140" y="214" width="36" height="40" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="158" y="241" font-size="19" text-anchor="middle">山</text>
+<rect x="180" y="214" width="36" height="40" rx="5" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="198" y="241" font-size="19" font-weight="600" text-anchor="middle">尽</text>
+<path d="M94 210L94 130" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#next_token_prediction-a)"/>
+<rect x="45.5" y="162" width="97" height="16" fill="#FFFFFF" stroke-width="0"/>
+<text x="94" y="174.5" font-size="13" text-anchor="middle" fill="#393939" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">再预测下一个字</text>
+<text x="20" y="286" font-size="12.5" fill="#393939">反复进行，一次一个字</text>
+</svg>

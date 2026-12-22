@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="ai_tech_stack-t ai_tech_stack-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="ai_tech_stack-t">AI 行业的五个层次</title>
+<desc id="ai_tech_stack-d">倒金字塔，从上往下为应用、模型、框架、基础设施、芯片，越往下越窄。越往下门槛越高、厂商越少；越往上参与者越多。</desc>
+<defs><marker id="ai_tech_stack-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="ai_tech_stack-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="ai_tech_stack-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="ai_tech_stack-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="322" fill="#FFFFFF"/>
+<path d="M14.0 12H538.0L509.3 64H42.7Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1" stroke-linejoin="round"/>
+<text x="276" y="33.5" font-size="14.5" font-weight="600" text-anchor="middle">应用</text>
+<text x="276" y="52" font-size="12.5" text-anchor="middle">ChatGPT、Midjourney、GitHub Copilot</text>
+<path d="M46.0 70H506.0L477.3 122H74.7Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1" stroke-linejoin="round"/>
+<text x="276" y="91.5" font-size="14.5" font-weight="600" text-anchor="middle">模型</text>
+<text x="276" y="110" font-size="12.5" text-anchor="middle">GPT、Claude、Gemini、Qwen</text>
+<path d="M78.0 128H474.0L445.3 180H106.7Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1" stroke-linejoin="round"/>
+<text x="276" y="149.5" font-size="14.5" font-weight="600" text-anchor="middle">框架</text>
+<text x="276" y="168" font-size="12.5" text-anchor="middle">PyTorch、TensorFlow、JAX</text>
+<path d="M110.0 186H442.0L413.3 238H138.7Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1" stroke-linejoin="round"/>
+<text x="276" y="207.5" font-size="14.5" font-weight="600" text-anchor="middle">基础设施</text>
+<text x="276" y="226" font-size="12.5" text-anchor="middle">云平台、智算中心</text>
+<path d="M142.0 244H410.0L381.3 296H170.7Z" fill="#EDF5FF" stroke="#4589FF" stroke-width="1" stroke-linejoin="round"/>
+<text x="276" y="265.5" font-size="14.5" font-weight="600" text-anchor="middle">芯片</text>
+<text x="276" y="284" font-size="12.5" text-anchor="middle">NVIDIA GPU、谷歌 TPU</text>
+<path d="M580 150L580 14" fill="none" stroke="#8D8D8D" stroke-width="1.6" marker-end="url(#ai_tech_stack-a)"/>
+<path d="M580 166L580 296" fill="none" stroke="#8D8D8D" stroke-width="1.6" marker-end="url(#ai_tech_stack-a)"/>
+<text x="594" y="60" font-size="13.5" font-weight="600">越往上</text>
+<text x="594" y="79" font-size="13">参与者越多</text>
+<text x="594" y="98" font-size="13">普通人的机会越多</text>
+<text x="594" y="216" font-size="13.5" font-weight="600">越往下</text>
+<text x="594" y="235" font-size="13">门槛越高</text>
+<text x="594" y="254" font-size="13">厂商越少</text>
+</svg>

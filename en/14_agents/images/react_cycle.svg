@@ -1,28 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="435" viewBox="0 0 920 435" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>The ReAct loop</title>
-  <rect x="0" y="0" width="920" height="435" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">The ReAct loop</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="38" y="104" width="340" height="106" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="208" y="152" font-size="25" font-weight="700" fill="#285785" text-anchor="middle">Thought</text>
-  <text x="208" y="188" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Decide what to find out.</text>
-  <rect x="542" y="104" width="340" height="106" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="712" y="152" font-size="25" font-weight="700" fill="#087b74" text-anchor="middle">Action</text>
-  <text x="712" y="188" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Use a tool.</text>
-  <rect x="542" y="292" width="340" height="106" fill="#fff1dc" rx="12" stroke="#ba4d28" stroke-width="2"/>
-  <text x="712" y="340" font-size="25" font-weight="700" fill="#ba4d28" text-anchor="middle">Observation</text>
-  <text x="712" y="376" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Read the result.</text>
-  <path d="M386 157L521.8 157" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(533 157) rotate(0)" d="M0 0L-14 -8.4V8.4Z" fill="#285785"/>
-  <path d="M712 218L712 274.8" stroke="#087b74" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(712 286) rotate(90)" d="M0 0L-14 -8.4V8.4Z" fill="#087b74"/>
-  <path d="M535 345H460V228H366V221" stroke="#ba4d28" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(366 213) rotate(-90)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
-  <text x="474" y="292" font-size="19" font-weight="500" fill="#ba4d28" text-anchor="start">Repeat</text>
-  <path d="M208 218L208 281.8" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(208 293) rotate(90)" d="M0 0L-14 -8.4V8.4Z" fill="#285785"/>
-  <rect x="90" y="238" width="236" height="32" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="208" y="260" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">Enough information</text>
-  <rect x="38" y="297.5" width="340" height="95" fill="#eaf1f8" rx="12" stroke="#122f4b" stroke-width="2"/>
-  <text x="208" y="353.58" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">Final answer</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 378" width="720" height="378" role="img" aria-labelledby="react_cycle-t react_cycle-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="react_cycle-t">The ReAct loop: thought, action, observation</title>
+<desc id="react_cycle-d">Task: how old is Jay Chou now, and what is twice his age. Round 1: find the birth date, call search, get January 18, 1979. Round 2: today’s date is needed, call GetTime, get 2026-02-13. Round 3: his birthday has passed, so 47; call the calculator for 47 times 2, get 94. With enough information, give the final answer.</desc>
+<defs><marker id="react_cycle-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="react_cycle-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="react_cycle-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="react_cycle-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="378" fill="#FFFFFF"/>
+<text x="14" y="28" font-size="14.5"><tspan font-weight="600">Task: </tspan><tspan>How old is Jay Chou now? What is his age multiplied by 2?</tspan></text>
+<rect x="88" y="46" width="204" height="256" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="190" y="68" font-size="15" font-weight="600" text-anchor="middle">Thought</text>
+<text x="190" y="86" font-size="12.5" text-anchor="middle" fill="#393939">What is missing?</text>
+<rect x="308" y="46" width="192" height="256" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="404" y="68" font-size="15" font-weight="600" text-anchor="middle">Action</text>
+<text x="404" y="86" font-size="12.5" text-anchor="middle" fill="#393939">Call a tool</text>
+<rect x="516" y="46" width="192" height="256" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="612" y="68" font-size="15" font-weight="600" text-anchor="middle">Observation</text>
+<text x="612" y="86" font-size="12.5" text-anchor="middle" fill="#393939">Read the result</text>
+<text x="14" y="128" font-size="13" font-weight="600">Round 1</text>
+<rect x="96" y="98" width="188" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="190" y="128" font-size="13.5" text-anchor="middle">Need the birth date</text>
+<rect x="316" y="98" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="404" y="118.5" font-size="12.5" font-family="SF Mono, Menlo, Consolas, PingFang SC, Microsoft YaHei, monospace" text-anchor="middle" fill="#161616">Search(&quot;Jay Chou</text>
+<text x="404" y="136.5" font-size="12.5" font-family="SF Mono, Menlo, Consolas, PingFang SC, Microsoft YaHei, monospace" text-anchor="middle" fill="#161616">date of birth&quot;)</text>
+<rect x="524" y="98" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="612" y="128" font-size="13.5" text-anchor="middle">January 18, 1979</text>
+<path d="M286 123L314 123" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M494 123L522 123" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M612 150L612 153.5Q612 157 604 157L198 157Q190 157 190 161L190 165" fill="none" stroke="#4589FF" stroke-width="1.8" marker-end="url(#react_cycle-m)"/>
+<text x="14" y="196" font-size="13" font-weight="600">Round 2</text>
+<rect x="96" y="166" width="188" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="190" y="196" font-size="13.5" text-anchor="middle">Need today’s date too</text>
+<rect x="316" y="166" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="404" y="195.5" font-size="12.5" font-family="SF Mono, Menlo, Consolas, PingFang SC, Microsoft YaHei, monospace" text-anchor="middle" fill="#161616">GetTime()</text>
+<rect x="524" y="166" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="612" y="187" font-size="13.5" text-anchor="middle">2026-02-13</text>
+<text x="612" y="204.5" font-size="12.5" text-anchor="middle">(example date)</text>
+<path d="M286 191L314 191" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M494 191L522 191" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M612 218L612 221.5Q612 225 604 225L198 225Q190 225 190 229L190 233" fill="none" stroke="#4589FF" stroke-width="1.8" marker-end="url(#react_cycle-m)"/>
+<text x="14" y="264" font-size="13" font-weight="600">Round 3</text>
+<rect x="96" y="234" width="188" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="190" y="255" font-size="13.5" text-anchor="middle">Birthday has passed: 47.</text>
+<text x="190" y="273" font-size="13.5" text-anchor="middle">Now multiply by 2</text>
+<rect x="316" y="234" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="404" y="263.5" font-size="12.5" font-family="SF Mono, Menlo, Consolas, PingFang SC, Microsoft YaHei, monospace" text-anchor="middle" fill="#161616">Calculate(47 * 2)</text>
+<rect x="524" y="234" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="612" y="264" font-size="13.5" text-anchor="middle">94</text>
+<path d="M286 259L314 259" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M494 259L522 259" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<rect x="92" y="322" width="410" height="44" rx="8" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="297" y="349" font-size="14.5" font-weight="600" text-anchor="middle">Final answer: Jay Chou is 47. Twice his age is 94.</text>
+<path d="M612 290L612 336Q612 344 604 344L506 344" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<text x="622" y="330" font-size="13">Enough info</text>
 </svg>

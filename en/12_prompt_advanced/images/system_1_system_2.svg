@@ -1,36 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="394" viewBox="0 0 920 394" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Fast and slow thinking</title>
-  <rect x="0" y="0" width="920" height="394" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Fast and slow thinking</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="31" y="90" width="408" height="276" fill="#fff1dc" rx="14" stroke="none" stroke-width="1.5"/>
-  <text x="235" y="139" font-size="28" font-weight="700" fill="#ba4d28" text-anchor="middle">System 1</text>
-  <text x="235" y="177" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">Intuitive judgment</text>
-  <circle cx="91" cy="245" r="24" fill="#ffffff" stroke="#ba4d28" stroke-width="2"/>
-  <text x="91" y="253" font-size="22" font-weight="700" fill="#ba4d28" text-anchor="middle">A</text>
-  <path d="M120 245L340.4 245" stroke="#ba4d28" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(350 245) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
-  <circle cx="379" cy="245" r="24" fill="#ffffff" stroke="#ba4d28" stroke-width="2"/>
-  <text x="379" y="253" font-size="22" font-weight="700" fill="#ba4d28" text-anchor="middle">B</text>
-  <text x="235" y="310" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Recognize a familiar pattern</text>
-  <text x="235" y="340" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">and respond immediately.</text>
-  <rect x="481" y="90" width="408" height="276" fill="#eaf1f8" rx="14" stroke="none" stroke-width="1.5"/>
-  <text x="685" y="139" font-size="28" font-weight="700" fill="#285785" text-anchor="middle">System 2</text>
-  <text x="685" y="177" font-size="22" font-weight="500" fill="#122f4b" text-anchor="middle">Deliberate reasoning</text>
-  <circle cx="541" cy="245" r="24" fill="#ffffff" stroke="#285785" stroke-width="2"/>
-  <text x="541" y="253" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">A</text>
-  <path d="M570 245L598.4 245" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(608 245) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <circle cx="637" cy="245" r="24" fill="#ffffff" stroke="#285785" stroke-width="2"/>
-  <text x="637" y="253" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">1</text>
-  <path d="M666 245L694.4 245" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(704 245) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <circle cx="733" cy="245" r="24" fill="#ffffff" stroke="#285785" stroke-width="2"/>
-  <text x="733" y="253" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">2</text>
-  <path d="M762 245L790.4 245" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(800 245) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <circle cx="829" cy="245" r="24" fill="#ffffff" stroke="#285785" stroke-width="2"/>
-  <text x="829" y="253" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">B</text>
-  <text x="685" y="310" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">Work through the problem</text>
-  <text x="685" y="340" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">one step at a time.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 382" width="720" height="382" role="img" aria-labelledby="system_1_system_2-t system_1_system_2-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="system_1_system_2-t">Fast and slow thinking</title>
+<desc id="system_1_system_2-d">One apple problem, two ways. Left, System 1: an immediate answer from intuition and experience, 35, which misses the 2 apples eaten. Right, System 2: three steps, 5 minus 2 is 3, 3 times 10 is 30, 3 plus 30 is 33, which is correct.</desc>
+<defs><marker id="system_1_system_2-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="system_1_system_2-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="system_1_system_2-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="system_1_system_2-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="382" fill="#FFFFFF"/>
+<rect x="14" y="12" width="692" height="56" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="45" font-size="15" font-weight="600" text-anchor="middle">He had 5 apples, ate 2, then bought 3 baskets of 10. How many now?</text>
+<path d="M184 72L184 94" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#system_1_system_2-a)"/>
+<path d="M536 72L536 94" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#system_1_system_2-a)"/>
+<rect x="14" y="98" width="340" height="272" rx="12" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="366" y="98" width="340" height="272" rx="12" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="184" y="126" font-size="15.5" font-weight="600" text-anchor="middle">System 1: fast</text>
+<text x="184" y="147" font-size="13" text-anchor="middle" fill="#393939">Intuition and experience, at once</text>
+<text x="536" y="126" font-size="15.5" font-weight="600" text-anchor="middle">System 2: slow</text>
+<text x="536" y="147" font-size="13" text-anchor="middle" fill="#393939">One logical step at a time</text>
+<rect x="44" y="218" width="82" height="44" rx="22" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="85" y="245" text-anchor="middle">Problem</text>
+<path d="M122 212C146 172 206 172 232 212" fill="none" stroke="#8D8D8D" stroke-width="2.4" marker-end="url(#system_1_system_2-a)"/>
+<rect x="210" y="216" width="90" height="48" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="255" y="245" font-size="20" font-weight="600" text-anchor="middle">35</text>
+<circle cx="300" cy="216" r="10" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1.4"/><path d="M296.2 212.2l7.6 7.6m0 -7.6l-7.6 7.6" stroke="#DA1E28" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="184" y="296" font-size="13.5" text-anchor="middle">Missed the 2 apples he ate</text>
+<rect x="392" y="162" width="212" height="32" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="410" cy="178" r="9" fill="#F2F4F8" stroke="#C1C7CD" stroke-width="1"/>
+<text x="410" y="182.5" font-size="12.5" font-weight="600" text-anchor="middle">1</text>
+<text x="428" y="183" font-size="14.5">5 − 2 = 3</text>
+<text x="596" y="183" font-size="12.5" text-anchor="end" fill="#393939">ate 2</text>
+<path d="M498 195L498 203" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<rect x="392" y="204" width="212" height="32" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="410" cy="220" r="9" fill="#F2F4F8" stroke="#C1C7CD" stroke-width="1"/>
+<text x="410" y="224.5" font-size="12.5" font-weight="600" text-anchor="middle">2</text>
+<text x="428" y="225" font-size="14.5">3 × 10 = 30</text>
+<text x="596" y="225" font-size="12.5" text-anchor="end" fill="#393939">3 baskets</text>
+<path d="M498 237L498 245" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<rect x="392" y="246" width="212" height="32" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<circle cx="410" cy="262" r="9" fill="#F2F4F8" stroke="#C1C7CD" stroke-width="1"/>
+<text x="410" y="266.5" font-size="12.5" font-weight="600" text-anchor="middle">3</text>
+<text x="428" y="267" font-size="14.5" font-weight="600">3 + 30 = 33</text>
+<text x="596" y="267" font-size="12.5" text-anchor="end" fill="#393939">together</text>
+<path d="M608 262L630 262" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#system_1_system_2-a)"/>
+<rect x="634" y="238" width="58" height="48" rx="8" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="663" y="267" font-size="20" font-weight="600" text-anchor="middle">33</text>
+<circle cx="692" cy="238" r="10" fill="#FFF" stroke="#0F62FE" stroke-width="1.4"/><path d="M687.8 238.2l3 3.4l5.6 -6.6" stroke="#0F62FE" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="536" y="310" font-size="13.5" text-anchor="middle">Every condition used, every line checkable</text>
+<path d="M44 330L324 330" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+<text x="184" y="353" font-size="13.5" font-weight="600" text-anchor="middle">Suits simple, familiar questions</text>
+<path d="M396 330L676 330" fill="none" stroke="#DDE1E6" stroke-width="1"/>
+<text x="536" y="353" font-size="13.5" font-weight="600" text-anchor="middle">Suits questions with many steps</text>
 </svg>

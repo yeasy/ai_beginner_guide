@@ -1,75 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="443" viewBox="0 0 920 443" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>How temperature affects token selection</title>
-  <rect x="0" y="0" width="920" height="443" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How temperature affects token selection</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="151" y="114" font-size="23" font-weight="700" fill="#285785" text-anchor="middle">Most likely token</text>
-  <path d="M60 247L242 247" stroke="#285785" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="70" y="148" width="30" height="98" fill="#285785"/>
-  <text x="85" y="142" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">100%</text>
-  <text x="85" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">A</text>
-  <text x="129" y="240" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">0%</text>
-  <text x="129" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">B</text>
-  <text x="173" y="240" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">0%</text>
-  <text x="173" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">C</text>
-  <text x="217" y="240" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">0%</text>
-  <text x="217" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">D</text>
-  <rect x="378" y="179" width="30" height="67" fill="#087b74"/>
-  <text x="393" y="173" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">68%</text>
-  <text x="393" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">A</text>
-  <rect x="422" y="222" width="30" height="24" fill="#087b74"/>
-  <text x="437" y="216" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">25%</text>
-  <text x="437" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">B</text>
-  <rect x="466" y="240" width="30" height="6" fill="#087b74"/>
-  <text x="481" y="234" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">6%</text>
-  <text x="481" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">C</text>
-  <rect x="510" y="245" width="30" height="1" fill="#087b74"/>
-  <text x="525" y="239" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">1%</text>
-  <text x="525" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">D</text>
-  <rect x="686" y="197" width="30" height="49" fill="#ba4d28"/>
-  <text x="701" y="191" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">50%</text>
-  <text x="701" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">A</text>
-  <rect x="730" y="217" width="30" height="29" fill="#ba4d28"/>
-  <text x="745" y="211" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">30%</text>
-  <text x="745" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">B</text>
-  <rect x="774" y="231" width="30" height="15" fill="#ba4d28"/>
-  <text x="789" y="225" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">15%</text>
-  <text x="789" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">C</text>
-  <rect x="818" y="241" width="30" height="5" fill="#ba4d28"/>
-  <text x="833" y="235" font-size="15" font-weight="600" fill="#122f4b" text-anchor="middle">5%</text>
-  <text x="833" y="266" font-size="15" font-weight="400" fill="#425c73" text-anchor="middle">D</text>
-  <circle cx="151" cy="290" r="6" fill="#285785" stroke="none" stroke-width="2"/>
-  <text x="151" y="339" font-size="26" font-weight="700" fill="#285785" text-anchor="middle">0</text>
-  <text x="151" y="383" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">Code and calculations</text>
-  <text x="459" y="114" font-size="23" font-weight="700" fill="#087b74" text-anchor="middle">Moderate variation</text>
-  <path d="M368 247L550 247" stroke="#087b74" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="459" cy="290" r="6" fill="#087b74" stroke="none" stroke-width="2"/>
-  <text x="459" y="339" font-size="26" font-weight="700" fill="#087b74" text-anchor="middle">0.5</text>
-  <text x="459" y="383" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">General writing</text>
-  <text x="767" y="114" font-size="23" font-weight="700" fill="#ba4d28" text-anchor="middle">More variation</text>
-  <path d="M676 247L858 247" stroke="#ba4d28" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="767" cy="290" r="6" fill="#ba4d28" stroke="none" stroke-width="2"/>
-  <text x="767" y="339" font-size="26" font-weight="700" fill="#ba4d28" text-anchor="middle">1</text>
-  <text x="767" y="383" font-size="21" font-weight="400" fill="#122f4b" text-anchor="middle">Poetry and ideas</text>
-  <path d="M151 290L212.6 290" stroke="#285785" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="151" cy="290" r="5" fill="#285785" stroke="none" stroke-width="2"/>
-  <path d="M212.6 290L274.2 290" stroke="#285785" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="212.6" cy="290" r="5" fill="#285785" stroke="none" stroke-width="2"/>
-  <path d="M274.2 290L335.8 290" stroke="#285785" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="274.2" cy="290" r="5" fill="#285785" stroke="none" stroke-width="2"/>
-  <path d="M335.8 290L397.4 290" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="335.8" cy="290" r="5" fill="#087b74" stroke="none" stroke-width="2"/>
-  <path d="M397.4 290L459 290" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="397.4" cy="290" r="5" fill="#087b74" stroke="none" stroke-width="2"/>
-  <path d="M459 290L520.6 290" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="459" cy="290" r="5" fill="#087b74" stroke="none" stroke-width="2"/>
-  <path d="M520.6 290L582.2 290" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="520.6" cy="290" r="5" fill="#087b74" stroke="none" stroke-width="2"/>
-  <path d="M582.2 290L643.8 290" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="582.2" cy="290" r="5" fill="#ba4d28" stroke="none" stroke-width="2"/>
-  <path d="M643.8 290L705.4 290" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="643.8" cy="290" r="5" fill="#ba4d28" stroke="none" stroke-width="2"/>
-  <path d="M705.4 290L767 290" stroke="#ba4d28" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <circle cx="705.4" cy="290" r="5" fill="#ba4d28" stroke="none" stroke-width="2"/>
-  <text x="460" y="425" font-size="19" font-weight="400" fill="#425c73" text-anchor="middle">Illustrative probabilities for four candidate tokens, A to D</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 356" width="720" height="356" role="img" aria-labelledby="llm_temperature-t llm_temperature-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="llm_temperature-t">How temperature changes word choice</title>
+<desc id="llm_temperature-d">Completing the sentence The weather today is, with four candidates: nice, hot, cold, odd. At temperature 1 they have 50, 30, 15, and 5 percent. At 0.5 they have 68, 25, 6, and 1 percent. At 0 only nice is chosen. At 2 they have 38, 29, 21, and 12 percent, so unlikely words get a better chance.</desc>
+<defs><marker id="llm_temperature-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="llm_temperature-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="llm_temperature-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="llm_temperature-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="356" fill="#FFFFFF"/>
+<text x="360" y="30" font-size="16" text-anchor="middle"><tspan font-weight="600">Complete: “The weather today is</tspan><tspan fill="#0F62FE" font-weight="600"> ?”</tspan></text>
+<rect x="14" y="48" width="167" height="240" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="97.5" y="74" font-weight="600" text-anchor="middle">Temperature 0</text>
+<text x="97.5" y="94" font-size="12.5" text-anchor="middle" fill="#393939">Only the likeliest</text>
+<rect x="29" y="130" width="29" height="128" fill="#4589FF" stroke-width="0"/>
+<text x="43.5" y="124" font-size="12.5" font-weight="600" text-anchor="middle">100%</text>
+<text x="43.5" y="277" font-size="12.5" font-weight="600" text-anchor="middle">nice</text>
+<text x="79.5" y="252" font-size="12.5" text-anchor="middle">0%</text>
+<text x="79.5" y="277" font-size="12.5" text-anchor="middle">hot</text>
+<text x="115.5" y="252" font-size="12.5" text-anchor="middle">0%</text>
+<text x="115.5" y="277" font-size="12.5" text-anchor="middle">cold</text>
+<text x="151.5" y="252" font-size="12.5" text-anchor="middle">0%</text>
+<text x="151.5" y="277" font-size="12.5" text-anchor="middle">odd</text>
+<path d="M24 258.5L171 258.5" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="189" y="48" width="167" height="240" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="272.5" y="74" font-weight="600" text-anchor="middle">Temperature 0.5</text>
+<text x="272.5" y="94" font-size="12.5" text-anchor="middle" fill="#393939">More concentrated</text>
+<rect x="204" y="170.96" width="29" height="87.04" fill="#4589FF" stroke-width="0"/>
+<text x="218.5" y="164.96" font-size="12.5" font-weight="600" text-anchor="middle">68%</text>
+<text x="218.5" y="277" font-size="12.5" font-weight="600" text-anchor="middle">nice</text>
+<rect x="240" y="226" width="29" height="32" fill="#C1C7CD" stroke-width="0"/>
+<text x="254.5" y="220" font-size="12.5" text-anchor="middle">25%</text>
+<text x="254.5" y="277" font-size="12.5" text-anchor="middle">hot</text>
+<rect x="276" y="250.32" width="29" height="7.68" fill="#C1C7CD" stroke-width="0"/>
+<text x="290.5" y="244.32" font-size="12.5" text-anchor="middle">6%</text>
+<text x="290.5" y="277" font-size="12.5" text-anchor="middle">cold</text>
+<rect x="312" y="256.72" width="29" height="1.28" fill="#8D8D8D" stroke-width="0"/>
+<text x="326.5" y="250.72" font-size="12.5" text-anchor="middle">1%</text>
+<text x="326.5" y="277" font-size="12.5" text-anchor="middle">odd</text>
+<path d="M199 258.5L346 258.5" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="364" y="48" width="167" height="240" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="447.5" y="74" font-weight="600" text-anchor="middle">Temperature 1</text>
+<text x="447.5" y="94" font-size="12.5" text-anchor="middle" fill="#393939">As calculated</text>
+<rect x="379" y="194" width="29" height="64" fill="#4589FF" stroke-width="0"/>
+<text x="393.5" y="188" font-size="12.5" font-weight="600" text-anchor="middle">50%</text>
+<text x="393.5" y="277" font-size="12.5" font-weight="600" text-anchor="middle">nice</text>
+<rect x="415" y="219.6" width="29" height="38.4" fill="#C1C7CD" stroke-width="0"/>
+<text x="429.5" y="213.6" font-size="12.5" text-anchor="middle">30%</text>
+<text x="429.5" y="277" font-size="12.5" text-anchor="middle">hot</text>
+<rect x="451" y="238.8" width="29" height="19.2" fill="#C1C7CD" stroke-width="0"/>
+<text x="465.5" y="232.8" font-size="12.5" text-anchor="middle">15%</text>
+<text x="465.5" y="277" font-size="12.5" text-anchor="middle">cold</text>
+<rect x="487" y="251.6" width="29" height="6.4" fill="#8D8D8D" stroke-width="0"/>
+<text x="501.5" y="245.6" font-size="12.5" text-anchor="middle">5%</text>
+<text x="501.5" y="277" font-size="12.5" text-anchor="middle">odd</text>
+<path d="M374 258.5L521 258.5" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="539" y="48" width="167" height="240" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="622.5" y="74" font-weight="600" text-anchor="middle">Temperature 2</text>
+<text x="622.5" y="94" font-size="12.5" text-anchor="middle" fill="#393939">More spread out</text>
+<rect x="554" y="209.36" width="29" height="48.64" fill="#4589FF" stroke-width="0"/>
+<text x="568.5" y="203.36" font-size="12.5" font-weight="600" text-anchor="middle">38%</text>
+<text x="568.5" y="277" font-size="12.5" font-weight="600" text-anchor="middle">nice</text>
+<rect x="590" y="220.88" width="29" height="37.12" fill="#C1C7CD" stroke-width="0"/>
+<text x="604.5" y="214.88" font-size="12.5" text-anchor="middle">29%</text>
+<text x="604.5" y="277" font-size="12.5" text-anchor="middle">hot</text>
+<rect x="626" y="231.12" width="29" height="26.88" fill="#C1C7CD" stroke-width="0"/>
+<text x="640.5" y="225.12" font-size="12.5" text-anchor="middle">21%</text>
+<text x="640.5" y="277" font-size="12.5" text-anchor="middle">cold</text>
+<rect x="662" y="242.64" width="29" height="15.36" fill="#8D8D8D" stroke-width="0"/>
+<text x="676.5" y="236.64" font-size="12.5" text-anchor="middle">12%</text>
+<text x="676.5" y="277" font-size="12.5" text-anchor="middle">odd</text>
+<path d="M549 258.5L696 258.5" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M24 318L696 318" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#llm_temperature-a)"/>
+<text x="24" y="340" font-size="13">Consistent: code, calculations</text>
+<text x="696" y="340" font-size="13" text-anchor="end">Varied: poetry, ideas; too high loses coherence</text>
+<rect x="298.5" y="310" width="123" height="16" fill="#FFFFFF" stroke-width="0"/>
+<text x="360" y="322.5" font-size="13" text-anchor="middle" fill="#393939" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Rising temperature</text>
 </svg>

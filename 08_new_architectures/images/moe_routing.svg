@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 322" width="720" height="322" role="img" aria-labelledby="moe_routing-t moe_routing-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="moe_routing-t">混合专家模型：每个 Token 只请几个专家</title>
+<desc id="moe_routing-d">一个 Token 先到路由器，它像医院的挂号台，从许多专家中选出几个来计算（图中画两个），其余专家这次不参与，最后把选中专家的结果合并。专家数量仅为示意。DeepSeek-V3 处理一个 Token 约用全部参数的 5.5%。</desc>
+<defs><marker id="moe_routing-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="moe_routing-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="moe_routing-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="moe_routing-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="322" fill="#FFFFFF"/>
+<rect x="14" y="126" width="104" height="48" rx="24" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="66" y="155" text-anchor="middle">一个 Token</text>
+<path d="M122 150L150 150" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#moe_routing-a)"/>
+<rect x="154" y="112" width="112" height="76" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="210" y="146" font-size="15" font-weight="600" text-anchor="middle">路由器</text>
+<text x="210" y="163.5" font-size="12.5" text-anchor="middle">像医院挂号台</text>
+<rect x="376" y="10" width="160" height="280" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="456" y="33" font-weight="600" text-anchor="middle">专家</text>
+<path d="M270 150C330 150 320 58.5 392 58.5" fill="none" stroke="#C1C7CD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="394" y="46.0" width="124" height="25" rx="5" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<g transform="translate(412 59.5) scale(0.55)" fill="#FFF" stroke="#A8A8A8" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="464" y="63" font-size="12.5" text-anchor="middle" fill="#6F6F6F">这次不参与</text>
+<path d="M270 150C330 150 320 88.0 392 88.0" fill="none" stroke="#C1C7CD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="394" y="75.5" width="124" height="25" rx="5" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<g transform="translate(412 89) scale(0.55)" fill="#FFF" stroke="#A8A8A8" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="464" y="92.5" font-size="12.5" text-anchor="middle" fill="#6F6F6F">这次不参与</text>
+<path d="M270 150C330 150 320 117.5 392 117.5" fill="none" stroke="#0F62FE" stroke-width="2.4" marker-end="url(#moe_routing-b)"/>
+<path d="M520 117.5C580 117.5 560 150 602 150" fill="none" stroke="#0F62FE" stroke-width="2.4" marker-end="url(#moe_routing-b)"/>
+<rect x="394" y="105.0" width="124" height="25" rx="5" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<g transform="translate(412 118.5) scale(0.55)" fill="#FFF" stroke="#0F62FE" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="464" y="122" font-size="12.5" font-weight="600" text-anchor="middle" fill="#161616">选中</text>
+<path d="M270 150C330 150 320 147.0 392 147.0" fill="none" stroke="#C1C7CD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="394" y="134.5" width="124" height="25" rx="5" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<g transform="translate(412 148) scale(0.55)" fill="#FFF" stroke="#A8A8A8" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="464" y="151.5" font-size="12.5" text-anchor="middle" fill="#6F6F6F">这次不参与</text>
+<path d="M270 150C330 150 320 176.5 392 176.5" fill="none" stroke="#C1C7CD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="394" y="164.0" width="124" height="25" rx="5" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<g transform="translate(412 177.5) scale(0.55)" fill="#FFF" stroke="#A8A8A8" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="464" y="181" font-size="12.5" text-anchor="middle" fill="#6F6F6F">这次不参与</text>
+<path d="M270 150C330 150 320 206.0 392 206.0" fill="none" stroke="#0F62FE" stroke-width="2.4" marker-end="url(#moe_routing-b)"/>
+<path d="M520 206.0C580 206.0 560 150 602 150" fill="none" stroke="#0F62FE" stroke-width="2.4" marker-end="url(#moe_routing-b)"/>
+<rect x="394" y="193.5" width="124" height="25" rx="5" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<g transform="translate(412 207) scale(0.55)" fill="#FFF" stroke="#0F62FE" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="464" y="210.5" font-size="12.5" font-weight="600" text-anchor="middle" fill="#161616">选中</text>
+<path d="M270 150C330 150 320 235.5 392 235.5" fill="none" stroke="#C1C7CD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="394" y="223.0" width="124" height="25" rx="5" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<g transform="translate(412 236.5) scale(0.55)" fill="#FFF" stroke="#A8A8A8" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="464" y="240" font-size="12.5" text-anchor="middle" fill="#6F6F6F">这次不参与</text>
+<path d="M270 150C330 150 320 265.0 392 265.0" fill="none" stroke="#C1C7CD" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="394" y="252.5" width="124" height="25" rx="5" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<g transform="translate(412 266) scale(0.55)" fill="#FFF" stroke="#A8A8A8" stroke-width="2.91" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="464" y="269.5" font-size="12.5" text-anchor="middle" fill="#6F6F6F">这次不参与</text>
+<rect x="606" y="123" width="100" height="54" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="656" y="155" text-anchor="middle">合并结果</text>
+<text x="14" y="312" font-size="12.5" fill="#393939">专家数量仅为示意。DeepSeek-V3 处理一个 Token，约用到全部参数的 5.5%。</text>
+</svg>

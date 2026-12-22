@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" height="366" role="img" aria-labelledby="context_window-t context_window-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="context_window-t">模型回答前能看到的全部信息</title>
+<desc id="context_window-d">以推荐电影为例，上下文窗口里有六类信息：系统提示、用户信息、之前的对话、相关文档、任务说明，以及用户当前的消息“推荐一部电影”。模型综合这些信息，推荐《十二怒汉》。</desc>
+<defs><marker id="context_window-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="context_window-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="context_window-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="context_window-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="366" fill="#FFFFFF"/>
+<rect x="14" y="12" width="430" height="342" rx="12" fill="#FFFFFF" stroke="#0F62FE" stroke-width="2"/>
+<text x="32" y="40" font-size="15.5" font-weight="600">上下文窗口</text>
+<text x="426" y="40" font-size="13" text-anchor="end" fill="#393939">模型能看到的全部信息</text>
+<rect x="28" y="54" width="402" height="41" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="42" y="79.5" font-weight="600">系统提示</text>
+<text x="146" y="79.5" font-size="13.5" fill="#393939">你是影片推荐助手</text>
+<rect x="28" y="102" width="402" height="41" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="42" y="127.5" font-weight="600">用户信息</text>
+<text x="146" y="127.5" font-size="13.5" fill="#393939">我是医生，每天都很疲惫</text>
+<rect x="28" y="150" width="402" height="41" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="42" y="175.5" font-weight="600">之前的对话</text>
+<text x="146" y="175.5" font-size="13.5" fill="#393939">最近看了《盗梦空间》和《记忆碎片》</text>
+<rect x="28" y="198" width="402" height="41" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="42" y="223.5" font-weight="600">相关文档</text>
+<text x="146" y="223.5" font-size="13.5" fill="#393939">影片简介、片长</text>
+<rect x="28" y="246" width="402" height="41" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="42" y="271.5" font-weight="600">任务说明</text>
+<text x="146" y="271.5" font-size="13.5" fill="#393939">不要暴力镜头，片长 3 小时以内</text>
+<rect x="28" y="294" width="402" height="41" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="42" y="319.5" font-weight="600">当前的消息</text>
+<text x="146" y="319.5" font-size="13.5" fill="#161616">推荐一部电影</text>
+<path d="M450 183L480 183" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#context_window-a)"/>
+<rect x="484" y="140" width="92" height="86" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(530 176) scale(0.8)" fill="none" stroke="#525252" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="2.00"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="530" y="213" font-weight="600" text-anchor="middle">模型</text>
+<text x="530" y="250" font-size="12.5" text-anchor="middle" fill="#393939">综合这些信息</text>
+<path d="M530 136L530 104" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#context_window-a)"/>
+<rect x="462" y="26" width="244" height="74" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="584" y="57" font-size="15" font-weight="600" text-anchor="middle">推荐《十二怒汉》</text>
+<text x="584" y="79" font-size="13" text-anchor="middle">需要动脑，片长约一个半小时</text>
+<text x="462" y="300" font-size="13" fill="#393939">只说“推荐一部电影”，</text>
+<text x="462" y="320" font-size="13" fill="#393939">可能只得到大众熟悉的影片</text>
+</svg>

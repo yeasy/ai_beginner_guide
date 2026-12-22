@@ -1,39 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="469" viewBox="0 0 920 469" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>Three stages of language model training</title>
-  <rect x="0" y="0" width="920" height="469" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">Three stages of language model training</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M232 140L381.6 140" stroke="#425c73" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(392 140) rotate(0)" d="M0 0L-13 -7.8V7.8Z" fill="#425c73"/>
-  <circle cx="162" cy="140" r="50" fill="#285785" stroke="none" stroke-width="2"/>
-  <rect x="135" y="118" width="54" height="12" fill="#ffffff" rx="2" stroke="none" stroke-width="1.5"/>
-  <path d="M146 118L146 130" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="135" y="138" width="54" height="12" fill="#ffffff" rx="2" stroke="none" stroke-width="1.5"/>
-  <path d="M146 138L146 150" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="135" y="158" width="54" height="12" fill="#ffffff" rx="2" stroke="none" stroke-width="1.5"/>
-  <path d="M146 158L146 170" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="162" y="235" font-size="26" font-weight="700" fill="#285785" text-anchor="middle">Pretraining</text>
-  <text x="162" y="274" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">Learning patterns</text>
-  <text x="162" y="321" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">The model predicts</text>
-  <text x="162" y="351" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">tokens in a large</text>
-  <text x="162" y="381" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">collection of texts.</text>
-  <path d="M529 140L678.6 140" stroke="#425c73" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(689 140) rotate(0)" d="M0 0L-13 -7.8V7.8Z" fill="#425c73"/>
-  <circle cx="459" cy="140" r="50" fill="#087b74" stroke="none" stroke-width="2"/>
-  <path d="M430 119h58v30h-19l-15 13v-13h-24z" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M442 130L476 130" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path d="M442 139L463 139" stroke="#ffffff" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="459" y="235" font-size="26" font-weight="700" fill="#087b74" text-anchor="middle">Fine-tuning (SFT)</text>
-  <text x="459" y="274" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">Following instructions</text>
-  <text x="459" y="321" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">People provide examples</text>
-  <text x="459" y="351" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">of requests and suitable</text>
-  <text x="459" y="381" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">responses.</text>
-  <circle cx="756" cy="140" r="50" fill="#ba4d28" stroke="none" stroke-width="2"/>
-  <path d="M727 128l10 10 20 -21 M761 142l19 19 M780 142l-19 19" stroke="#ffffff" stroke-width="5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="756" y="235" font-size="26" font-weight="700" fill="#ba4d28" text-anchor="middle">RLHF</text>
-  <text x="756" y="274" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">Learning preferences</text>
-  <text x="756" y="321" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">Reviewers rank replies.</text>
-  <text x="756" y="351" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">A reward model helps</text>
-  <text x="756" y="381" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">train the system to favor</text>
-  <text x="756" y="411" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">preferred responses.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 364" width="720" height="364" role="img" aria-labelledby="llm_training_stages-t llm_training_stages-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="llm_training_stages-t">Three stages of training a large language model</title>
+<desc id="llm_training_stages-d">The same question, What is the capital of France, put to the model after each stage. After pretraining it only continues the text and writes more questions. After supervised fine-tuning it answers. After reinforcement learning from human feedback its answer is more to people’s liking. The replies are illustrative.</desc>
+<defs><marker id="llm_training_stages-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="llm_training_stages-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="llm_training_stages-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="llm_training_stages-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="364" fill="#FFFFFF"/>
+<rect x="14" y="14" width="212" height="176" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="120" y="40" font-size="14.5" font-weight="600" text-anchor="middle">1  Pretraining</text>
+<text x="120" y="60" font-size="13" text-anchor="middle" fill="#393939">Language and knowledge</text>
+<path d="M230 102L250 102" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#llm_training_stages-a)"/>
+<rect x="254" y="14" width="212" height="176" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="360" y="40" font-size="14.5" font-weight="600" text-anchor="middle">2  Fine-tuning (SFT)</text>
+<text x="360" y="60" font-size="13" text-anchor="middle" fill="#393939">Following instructions</text>
+<path d="M470 102L490 102" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#llm_training_stages-a)"/>
+<rect x="494" y="14" width="212" height="176" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="600" y="40" font-size="14.5" font-weight="600" text-anchor="middle">3  Feedback (RLHF)</text>
+<text x="600" y="60" font-size="13" text-anchor="middle" fill="#393939">People’s preferences</text>
+<path d="M76 76h52l10 10v50h-62z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/><path d="M128 76v10h10" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M84 92L128 92" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M84 100L128 100" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M84 108L116 108" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M84 116L128 116" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M84 124L128 124" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M65 80h52l10 10v50h-62z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/><path d="M117 80v10h10" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M73 96L117 96" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M73 104L117 104" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M73 112L105 112" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M73 120L117 120" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M73 128L117 128" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M54 84h52l10 10v50h-62z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/><path d="M106 84v10h10" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M62 100L106 100" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M62 108L106 108" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M62 116L94 116" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M62 124L106 124" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<path d="M62 132L106 132" fill="none" stroke="#C1C7CD" stroke-width="1.5"/>
+<text x="152" y="112" font-size="12.5">web pages</text>
+<text x="152" y="130" font-size="12.5">books, code</text>
+<text x="120" y="172" font-size="12.5" text-anchor="middle">Huge text, predict the next token</text>
+<rect x="268" y="78" width="56" height="30" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="296" y="98" font-size="12.5" text-anchor="middle">request</text>
+<rect x="268" y="116" width="56" height="30" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="296" y="136" font-size="12.5" text-anchor="middle">reply</text>
+<path d="M334 93L448 93" fill="none" stroke="#C1C7CD" stroke-width="3"/>
+<path d="M334 125L440 125" fill="none" stroke="#A6C8FF" stroke-width="3"/>
+<path d="M334 137L404 137" fill="none" stroke="#A6C8FF" stroke-width="3"/>
+<text x="360" y="172" font-size="12.5" text-anchor="middle">Examples written by people</text>
+<rect x="516" y="88" width="62" height="44" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="547" y="115" font-size="13" text-anchor="middle">Reply A</text>
+<rect x="622" y="88" width="62" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="653" y="115" font-size="13" text-anchor="middle">Reply B</text>
+<text x="600" y="116" font-size="18" font-weight="600" text-anchor="middle">&gt;</text>
+<text x="600" y="150" font-size="12.5" text-anchor="middle">People rank replies</text>
+<text x="600" y="172" font-size="12.5" text-anchor="middle">Write more like the best</text>
+<text x="14" y="216" font-size="13.5" font-weight="600">One question at each stage (illustrative): “What is the capital of France?”</text>
+<path d="M23 234H217Q226 234 226 243V289Q226 298 217 298H40L28 307V298H23Q14 298 14 289V243Q14 234 23 234Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="120" y="261.5" font-size="13" text-anchor="middle">“What is the capital of</text>
+<text x="120" y="279.5" font-size="13" text-anchor="middle">Germany? Of Italy?”</text>
+<text x="48" y="326" font-size="13.5" font-weight="600" fill="#161616">Only continues the text</text>
+<path d="M263 234H457Q466 234 466 243V289Q466 298 457 298H280L268 307V298H263Q254 298 254 289V243Q254 234 263 234Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="360" y="270.5" font-size="13" text-anchor="middle">“Paris.”</text>
+<text x="288" y="326" font-size="13.5" font-weight="600" fill="#161616">Answers the question</text>
+<path d="M503 234H697Q706 234 706 243V289Q706 298 697 298H520L508 307V298H503Q494 298 494 289V243Q494 234 503 234Z" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2" stroke-linejoin="round"/>
+<text x="600" y="261.5" font-size="13" text-anchor="middle">“The capital is Paris,</text>
+<text x="600" y="279.5" font-size="13" text-anchor="middle">also the largest city.”</text>
+<text x="528" y="326" font-size="13.5" font-weight="600" fill="#161616">More useful</text>
 </svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 248" width="720" height="248" role="img" aria-labelledby="meeting_todo_workflow-t meeting_todo_workflow-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="meeting_todo_workflow-t">会议待办助手的三步工作流</title>
+<desc id="meeting_todo_workflow-d">第一步，用户输入：粘贴会议记录“小王周五前交预算表，海报也要重做。”第二步，LLM 找出待办事项。第三步，输出表格：交预算表，小王，周五前；重做海报，负责人和日期都是未说明。</desc>
+<defs><marker id="meeting_todo_workflow-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="meeting_todo_workflow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="meeting_todo_workflow-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="meeting_todo_workflow-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="248" fill="#FFFFFF"/>
+<rect x="14" y="12" width="196" height="224" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="112" y="38" font-size="15" font-weight="600" text-anchor="middle">1  用户输入</text>
+<text x="112" y="58" font-size="13" text-anchor="middle" fill="#393939">粘贴会议记录</text>
+<rect x="254" y="12" width="150" height="224" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="329" y="38" font-size="15" font-weight="600" text-anchor="middle">2  LLM</text>
+<text x="329" y="58" font-size="13" text-anchor="middle" fill="#393939">找出待办事项</text>
+<rect x="448" y="12" width="258" height="224" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="577" y="38" font-size="15" font-weight="600" text-anchor="middle">3  输出</text>
+<text x="577" y="58" font-size="13" text-anchor="middle" fill="#393939">显示结果</text>
+<path d="M214 142L250 142" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#meeting_todo_workflow-a)"/>
+<path d="M408 142L444 142" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#meeting_todo_workflow-a)"/>
+<path d="M30 78h154l10 10v118h-164z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/><path d="M184 78v10h10" fill="none" stroke="#A8A8A8" stroke-width="1"/>
+<text x="42" y="135.5" font-size="13.5">小王周五前交预算表，</text>
+<text x="42" y="157.5" font-size="13.5">海报也要重做。</text>
+<g transform="translate(329 128) scale(1.3)" fill="none" stroke="#525252" stroke-width="1.23" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="1.23"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="329" y="184" font-size="13" text-anchor="middle">没写明的，</text>
+<text x="329" y="203" font-size="13" text-anchor="middle">填“未说明”</text>
+<rect x="460" y="82" width="92" height="36" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="506" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="#161616">事项</text>
+<rect x="552" y="82" width="60" height="36" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="582" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="#161616">负责人</text>
+<rect x="612" y="82" width="82" height="36" fill="#EDF5FF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="653" y="105" font-size="13" font-weight="600" text-anchor="middle" fill="#161616">截止日期</text>
+<rect x="460" y="118" width="92" height="36" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="506" y="141" font-size="13" text-anchor="middle" fill="#161616">交预算表</text>
+<rect x="552" y="118" width="60" height="36" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="582" y="141" font-size="13" text-anchor="middle" fill="#161616">小王</text>
+<rect x="612" y="118" width="82" height="36" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="653" y="141" font-size="13" text-anchor="middle" fill="#161616">周五</text>
+<rect x="460" y="154" width="92" height="36" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="506" y="177" font-size="13" text-anchor="middle" fill="#161616">重做海报</text>
+<rect x="552" y="154" width="60" height="36" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="582" y="177" font-size="13" text-anchor="middle" fill="#6F6F6F">未说明</text>
+<rect x="612" y="154" width="82" height="36" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="653" y="177" font-size="13" text-anchor="middle" fill="#6F6F6F">未说明</text>
+<text x="577" y="214" font-size="12.5" text-anchor="middle" fill="#393939">两条待办，没有编造负责人</text>
+</svg>

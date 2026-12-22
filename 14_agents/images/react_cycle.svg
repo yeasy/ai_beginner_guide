@@ -1,28 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="435" viewBox="0 0 920 435" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, Arial, sans-serif">
-  <title>ReAct 循环</title>
-  <rect x="0" y="0" width="920" height="435" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">ReAct 循环</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="38" y="104" width="340" height="106" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="208" y="152" font-size="25" font-weight="700" fill="#285785" text-anchor="middle">思考（Thought）</text>
-  <text x="208" y="188" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">判断下一步要查什么</text>
-  <rect x="542" y="104" width="340" height="106" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="712" y="152" font-size="25" font-weight="700" fill="#087b74" text-anchor="middle">行动（Action）</text>
-  <text x="712" y="188" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">调用工具</text>
-  <rect x="542" y="292" width="340" height="106" fill="#fff1dc" rx="12" stroke="#ba4d28" stroke-width="2"/>
-  <text x="712" y="340" font-size="25" font-weight="700" fill="#ba4d28" text-anchor="middle">观察（Observation）</text>
-  <text x="712" y="376" font-size="22" font-weight="400" fill="#122f4b" text-anchor="middle">读取工具返回的结果</text>
-  <path d="M386 157L521.8 157" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(533 157) rotate(0)" d="M0 0L-14 -8.4V8.4Z" fill="#285785"/>
-  <path d="M712 218L712 274.8" stroke="#087b74" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(712 286) rotate(90)" d="M0 0L-14 -8.4V8.4Z" fill="#087b74"/>
-  <path d="M535 345H460V228H366V221" stroke="#ba4d28" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(366 213) rotate(-90)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
-  <text x="474" y="292" font-size="19" font-weight="500" fill="#ba4d28" text-anchor="start">重复</text>
-  <path d="M208 218L208 281.8" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(208 293) rotate(90)" d="M0 0L-14 -8.4V8.4Z" fill="#285785"/>
-  <rect x="90" y="238" width="236" height="32" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="208" y="260" font-size="20" font-weight="500" fill="#122f4b" text-anchor="middle">信息已足够</text>
-  <rect x="38" y="297.5" width="340" height="95" fill="#eaf1f8" rx="12" stroke="#122f4b" stroke-width="2"/>
-  <text x="208" y="353.58" font-size="26" font-weight="700" fill="#122f4b" text-anchor="middle">最终回答</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 378" width="720" height="378" role="img" aria-labelledby="react_cycle-t react_cycle-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="react_cycle-t">ReAct 循环：思考、行动、观察</title>
+<desc id="react_cycle-d">任务：周杰伦现在多大，年龄乘以 2 是多少。第一轮：要先查出生日期，调用搜索，查到 1979 年 1 月 18 日。第二轮：还要知道今天的日期，调用 GetTime，得到 2026-02-13。第三轮：已过生日，47 岁，调用计算器算 47 乘以 2，得到 94。信息足够后给出最终回答。</desc>
+<defs><marker id="react_cycle-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="react_cycle-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="react_cycle-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="react_cycle-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="378" fill="#FFFFFF"/>
+<text x="14" y="28" font-size="14.5"><tspan font-weight="600">任务：</tspan><tspan>周杰伦现在多大？年龄乘以 2 是多少？</tspan></text>
+<rect x="88" y="46" width="204" height="256" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="190" y="68" font-size="15" font-weight="600" text-anchor="middle">思考</text>
+<text x="190" y="86" font-size="12.5" text-anchor="middle" fill="#393939">还缺什么信息</text>
+<rect x="308" y="46" width="192" height="256" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="404" y="68" font-size="15" font-weight="600" text-anchor="middle">行动</text>
+<text x="404" y="86" font-size="12.5" text-anchor="middle" fill="#393939">调用工具</text>
+<rect x="516" y="46" width="192" height="256" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="612" y="68" font-size="15" font-weight="600" text-anchor="middle">观察</text>
+<text x="612" y="86" font-size="12.5" text-anchor="middle" fill="#393939">读取工具的结果</text>
+<text x="14" y="128" font-size="13" font-weight="600">第 1 轮</text>
+<rect x="96" y="98" width="188" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="190" y="128" font-size="13.5" text-anchor="middle">要先查出生日期</text>
+<rect x="316" y="98" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="404" y="118.5" font-size="12.5" font-family="SF Mono, Menlo, Consolas, PingFang SC, Microsoft YaHei, monospace" text-anchor="middle" fill="#161616">Search(&quot;周杰伦</text>
+<text x="404" y="136.5" font-size="12.5" font-family="SF Mono, Menlo, Consolas, PingFang SC, Microsoft YaHei, monospace" text-anchor="middle" fill="#161616">出生日期&quot;)</text>
+<rect x="524" y="98" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="612" y="128" font-size="13.5" text-anchor="middle">1979 年 1 月 18 日</text>
+<path d="M286 123L314 123" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M494 123L522 123" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M612 150L612 153.5Q612 157 604 157L198 157Q190 157 190 161L190 165" fill="none" stroke="#4589FF" stroke-width="1.8" marker-end="url(#react_cycle-m)"/>
+<text x="14" y="196" font-size="13" font-weight="600">第 2 轮</text>
+<rect x="96" y="166" width="188" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="190" y="196" font-size="13.5" text-anchor="middle">还要知道今天的日期</text>
+<rect x="316" y="166" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="404" y="195.5" font-size="12.5" font-family="SF Mono, Menlo, Consolas, PingFang SC, Microsoft YaHei, monospace" text-anchor="middle" fill="#161616">GetTime()</text>
+<rect x="524" y="166" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="612" y="187" font-size="13.5" text-anchor="middle">2026-02-13</text>
+<text x="612" y="204.5" font-size="12.5" text-anchor="middle">（示例日期）</text>
+<path d="M286 191L314 191" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M494 191L522 191" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M612 218L612 221.5Q612 225 604 225L198 225Q190 225 190 229L190 233" fill="none" stroke="#4589FF" stroke-width="1.8" marker-end="url(#react_cycle-m)"/>
+<text x="14" y="264" font-size="13" font-weight="600">第 3 轮</text>
+<rect x="96" y="234" width="188" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="190" y="255" font-size="13.5" text-anchor="middle">生日已过，是 47 岁，</text>
+<text x="190" y="273" font-size="13.5" text-anchor="middle">再算乘以 2</text>
+<rect x="316" y="234" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="404" y="263.5" font-size="12.5" font-family="SF Mono, Menlo, Consolas, PingFang SC, Microsoft YaHei, monospace" text-anchor="middle" fill="#161616">Calculate(47 * 2)</text>
+<rect x="524" y="234" width="176" height="50" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="612" y="264" font-size="13.5" text-anchor="middle">94</text>
+<path d="M286 259L314 259" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<path d="M494 259L522 259" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<rect x="92" y="322" width="410" height="44" rx="8" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="297" y="349" font-size="14.5" font-weight="600" text-anchor="middle">最终回答：周杰伦现在 47 岁，年龄乘以 2 是 94</text>
+<path d="M612 290L612 336Q612 344 604 344L506 344" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#react_cycle-a)"/>
+<text x="622" y="330" font-size="13">信息足够</text>
 </svg>

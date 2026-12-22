@@ -1,36 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="556" viewBox="0 0 920 556" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>How agents collaborate to build a game</title>
-  <rect x="0" y="0" width="920" height="556" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How agents collaborate to build a game</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="256" y="92.5" width="408" height="57" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="460" y="128.26" font-size="22" font-weight="700" fill="#285785" text-anchor="middle">User request: Build a Snake game</text>
-  <path d="M460 150V169H225V184" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(225 192) rotate(90)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <rect x="59" y="197" width="332" height="98" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="225" y="241" font-size="25" font-weight="700" fill="#122f4b" text-anchor="middle">Product manager</text>
-  <text x="225" y="273" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">Defines the requirements</text>
-  <rect x="529" y="197" width="332" height="98" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="695" y="241" font-size="25" font-weight="700" fill="#122f4b" text-anchor="middle">Architect</text>
-  <text x="695" y="273" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">Designs the program</text>
-  <rect x="59" y="365" width="332" height="98" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="225" y="409" font-size="25" font-weight="700" fill="#122f4b" text-anchor="middle">Engineer</text>
-  <text x="225" y="441" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">Writes and revises the code</text>
-  <rect x="529" y="365" width="332" height="98" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="695" y="409" font-size="25" font-weight="700" fill="#122f4b" text-anchor="middle">Tester</text>
-  <text x="695" y="441" font-size="21" font-weight="400" fill="#425c73" text-anchor="middle">Tests the game</text>
-  <path d="M395 246L511.8 246" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(523 246) rotate(0)" d="M0 0L-14 -8.4V8.4Z" fill="#285785"/>
-  <path d="M695 295V330H225V351" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(225 361) rotate(90)" d="M0 0L-13 -7.8V7.8Z" fill="#285785"/>
-  <path d="M396 399L515.4 399" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(525 399) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <text x="460" y="388" font-size="19" font-weight="500" fill="#285785" text-anchor="middle">Code</text>
-  <path d="M525 432L405.6 432" stroke="#ba4d28" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(396 432) rotate(180)" d="M0 0L-12 -7.2V7.2Z" fill="#ba4d28"/>
-  <text x="460" y="454" font-size="19" font-weight="500" fill="#ba4d28" text-anchor="middle">Bug reports</text>
-  <path d="M695 466L695 486.6" stroke="#087b74" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(695 497) rotate(90)" d="M0 0L-13 -7.8V7.8Z" fill="#087b74"/>
-  <rect x="529" y="498.5" width="332" height="43" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="695" y="527.26" font-size="22" font-weight="700" fill="#087b74" text-anchor="middle">Playable game</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 412" width="720" height="412" role="img" aria-labelledby="multi_agent_collaboration-t multi_agent_collaboration-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="multi_agent_collaboration-t">Agents divide the work of building a Snake game</title>
+<desc id="multi_agent_collaboration-d">The user says, Write me a Snake game. The product manager agent writes the requirements and hands them to the architect, who designs the code structure and hands it to the engineer, who writes the code and hands it to the tester. The tester sends bugs back to the engineer. When the tests pass, the game is playable. Complex projects still need people for design and acceptance.</desc>
+<defs><marker id="multi_agent_collaboration-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="multi_agent_collaboration-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="multi_agent_collaboration-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="multi_agent_collaboration-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="412" fill="#FFFFFF"/>
+<g transform="translate(40 38) scale(1.05)" fill="#FFF" stroke="#525252" stroke-width="1.52" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<path d="M79 14H311Q320 14 320 23V45Q320 54 311 54H96L84 63V54H79Q70 54 70 45V23Q70 14 79 14Z" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1" stroke-linejoin="round"/>
+<text x="195" y="38.5" font-size="14.5" text-anchor="middle">“Write me a Snake game.”</text>
+<path d="M79 66L79 92" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#multi_agent_collaboration-a)"/>
+<rect x="14" y="96" width="130" height="124" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(79 132) scale(0.8)" fill="none" stroke="#525252" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="2.00"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="79" y="168" font-size="14.5" font-weight="600" text-anchor="middle">Product manager</text>
+<text x="79" y="188" font-size="12.5" text-anchor="middle" fill="#393939">Writes</text>
+<text x="79" y="206" font-size="12.5" text-anchor="middle" fill="#393939">requirements</text>
+<rect x="202" y="96" width="130" height="124" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(267 132) scale(0.8)" fill="none" stroke="#525252" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="2.00"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="267" y="168" font-size="14.5" font-weight="600" text-anchor="middle">Architect</text>
+<text x="267" y="188" font-size="12.5" text-anchor="middle" fill="#393939">Designs the</text>
+<text x="267" y="206" font-size="12.5" text-anchor="middle" fill="#393939">code structure</text>
+<rect x="389" y="96" width="130" height="124" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(454 132) scale(0.8)" fill="none" stroke="#525252" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="2.00"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="454" y="168" font-size="14.5" font-weight="600" text-anchor="middle">Engineer</text>
+<text x="454" y="188" font-size="12.5" text-anchor="middle" fill="#393939">Writes and</text>
+<text x="454" y="206" font-size="12.5" text-anchor="middle" fill="#393939">revises code</text>
+<rect x="576" y="96" width="130" height="124" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(641 132) scale(0.8)" fill="none" stroke="#525252" stroke-width="2.00" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="2.00"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="641" y="168" font-size="14.5" font-weight="600" text-anchor="middle">Tester</text>
+<text x="641" y="188" font-size="12.5" text-anchor="middle" fill="#393939">Looks for</text>
+<text x="641" y="206" font-size="12.5" text-anchor="middle" fill="#393939">bugs</text>
+<path d="M148 158L198 158" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#multi_agent_collaboration-a)"/>
+<text x="173" y="146" font-size="13" text-anchor="middle">Specs</text>
+<path d="M336 158L385 158" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#multi_agent_collaboration-a)"/>
+<text x="360.5" y="146" font-size="13" text-anchor="middle">Design</text>
+<path d="M523 158L572 158" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#multi_agent_collaboration-a)"/>
+<text x="547.5" y="146" font-size="13" text-anchor="middle">Code</text>
+<path d="M616 224L616 244Q616 252 608 252L462 252Q454 252 454 244L454 224" fill="none" stroke="#FA4D56" stroke-width="1.8" marker-end="url(#multi_agent_collaboration-r)"/>
+<rect x="499.5" y="244" width="71" height="16" fill="#FFFFFF" stroke-width="0"/>
+<text x="535" y="256.5" font-size="13" text-anchor="middle" fill="#393939" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Bugs found</text>
+<path d="M668 224L668 284" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#multi_agent_collaboration-a)"/>
+<text x="660" y="274" font-size="13" text-anchor="end">Tests pass</text>
+<rect x="576" y="288" width="128" height="116" rx="8" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<path d="M583 296h112v101h-112z" fill="#FFF" stroke="#A6C8FF" stroke-width="1"/>
+<rect x="606.8" y="363.8" width="9.4" height="9.4" fill="#78A9FF" stroke-width="0"/>
+<rect x="617.8" y="363.8" width="9.4" height="9.4" fill="#78A9FF" stroke-width="0"/>
+<rect x="628.8" y="363.8" width="9.4" height="9.4" fill="#78A9FF" stroke-width="0"/>
+<rect x="639.8" y="363.8" width="9.4" height="9.4" fill="#78A9FF" stroke-width="0"/>
+<rect x="639.8" y="352.8" width="9.4" height="9.4" fill="#78A9FF" stroke-width="0"/>
+<rect x="639.8" y="341.8" width="9.4" height="9.4" fill="#78A9FF" stroke-width="0"/>
+<rect x="650.8" y="341.8" width="9.4" height="9.4" fill="#78A9FF" stroke-width="0"/>
+<rect x="661.8" y="341.8" width="9.4" height="9.4" fill="#0F62FE" stroke-width="0"/>
+<circle cx="677.5" cy="313.5" r="4" fill="#FA4D56" stroke="#FA4D56" stroke-width="1.2"/>
+<text x="566" y="351" font-size="14.5" font-weight="600" text-anchor="end">A playable game</text>
+<g transform="translate(40 346) scale(1.05)" fill="#FFF" stroke="#525252" stroke-width="1.52" stroke-linecap="round" stroke-linejoin="round"><circle cx="0" cy="-12" r="9"/><path d="M-17 16Q-17 1 0 1Q17 1 17 16Z"/></g>
+<text x="68" y="342" font-size="13" fill="#393939">Complex projects still need people</text>
+<text x="68" y="361" font-size="13" fill="#393939">for design and acceptance</text>
 </svg>

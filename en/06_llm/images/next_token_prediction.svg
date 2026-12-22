@@ -1,34 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="410" viewBox="0 0 920 410" role="img" font-family="Arial, Helvetica, sans-serif">
-  <title>How a language model predicts the next token</title>
-  <rect x="0" y="0" width="920" height="410" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">How a language model predicts the next token</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="150" y="118" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Prompt</text>
-  <text x="433" y="118" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Model</text>
-  <text x="671" y="118" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Next token</text>
-  <text x="817" y="118" font-size="23" font-weight="700" fill="#122f4b" text-anchor="middle">Probability</text>
-  <rect x="32" y="180.5" width="234" height="83" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="149" y="231.57" font-size="29" font-weight="700" fill="#285785" text-anchor="middle">Bái rì yī shān</text>
-  <path d="M276 221L310.8 221" stroke="#285785" stroke-width="3" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(322 221) rotate(0)" d="M0 0L-14 -8.4V8.4Z" fill="#285785"/>
-  <rect x="329" y="177" width="209" height="90" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="433" y="215" font-size="24" font-weight="700" fill="#087b74" text-anchor="middle">Language</text>
-  <text x="433" y="245" font-size="24" font-weight="700" fill="#087b74" text-anchor="middle">model</text>
-  <path d="M538 221H568V161H592 M568 221V281H592 M568 221H592" stroke="#285785" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(601 161) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <rect x="610" y="138" width="270" height="46" fill="#087b74" rx="6" stroke="none" stroke-width="1.5"/>
-  <text x="672" y="169" font-size="24" font-weight="600" fill="#ffffff" text-anchor="middle">jìn</text>
-  <text x="819" y="169" font-size="24" font-weight="600" fill="#ffffff" text-anchor="middle">99%</text>
-  <path transform="translate(601 221) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <rect x="610" y="198" width="270" height="46" fill="#eaf1f8" rx="6" stroke="none" stroke-width="1.5"/>
-  <text x="672" y="229" font-size="24" font-weight="600" fill="#122f4b" text-anchor="middle">gāo</text>
-  <text x="819" y="229" font-size="24" font-weight="600" fill="#122f4b" text-anchor="middle">0.5%</text>
-  <path transform="translate(601 281) rotate(0)" d="M0 0L-12 -7.2V7.2Z" fill="#285785"/>
-  <rect x="610" y="258" width="270" height="46" fill="#eaf1f8" rx="6" stroke="none" stroke-width="1.5"/>
-  <text x="672" y="289" font-size="24" font-weight="600" fill="#122f4b" text-anchor="middle">chóng</text>
-  <text x="819" y="289" font-size="24" font-weight="600" fill="#122f4b" text-anchor="middle">0.4%</text>
-  <path d="M34 334L886 334" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="37" y="376" font-size="22" font-weight="500" fill="#425c73" text-anchor="start">Most likely completion</text>
-  <text x="322" y="376" font-size="25" font-weight="700" fill="#087b74" text-anchor="start">Bái rì yī shān jìn</text>
-  <text x="884" y="376" font-size="20" font-weight="400" fill="#425c73" text-anchor="end">Illustrative probabilities</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 302" width="720" height="302" role="img" aria-labelledby="next_token_prediction-t next_token_prediction-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="next_token_prediction-t">How a model predicts the next token</title>
+<desc id="next_token_prediction-d">The text so far is the Chinese line bai ri yi shan. The model gives every possible next character a probability: jin 99 percent, gao 0.5 percent, chong 0.4 percent, all others 0.1 percent. It picks jin, adds it to the text, and repeats with the longer line. Numbers are illustrative.</desc>
+<defs><marker id="next_token_prediction-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="next_token_prediction-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="next_token_prediction-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="next_token_prediction-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="302" fill="#FFFFFF"/>
+<text x="20" y="64" font-weight="600">Text so far</text>
+<rect x="20" y="78" width="36" height="46" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="38" y="100" font-size="17" text-anchor="middle">白</text>
+<text x="38" y="117" font-size="12" text-anchor="middle" fill="#393939">bái</text>
+<rect x="60" y="78" width="36" height="46" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="78" y="100" font-size="17" text-anchor="middle">日</text>
+<text x="78" y="117" font-size="12" text-anchor="middle" fill="#393939">rì</text>
+<rect x="100" y="78" width="36" height="46" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="118" y="100" font-size="17" text-anchor="middle">依</text>
+<text x="118" y="117" font-size="12" text-anchor="middle" fill="#393939">yī</text>
+<rect x="140" y="78" width="36" height="46" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="158" y="100" font-size="17" text-anchor="middle">山</text>
+<text x="158" y="117" font-size="12" text-anchor="middle" fill="#393939">shān</text>
+<path d="M186 98L214 98" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#next_token_prediction-a)"/>
+<rect x="218" y="56" width="116" height="86" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(276 94) scale(0.92)" fill="none" stroke="#525252" stroke-width="1.74" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="1.74"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="276" y="130" font-size="13.5" font-weight="600" text-anchor="middle">Model</text>
+<path d="M338 98L374 98" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#next_token_prediction-a)"/>
+<rect x="378" y="14" width="328" height="178" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="394" y="40" font-weight="600">Probability of the next character</text>
+<text x="478" y="74" font-size="15" font-weight="600" text-anchor="end">尽  jìn</text>
+<rect x="488" y="60" width="150.48" height="20" fill="#4589FF" stroke-width="0"/>
+<text x="646.48" y="75" font-size="13.5" font-weight="600">99%</text>
+<text x="478" y="106" font-size="15" text-anchor="end">高  gāo</text>
+<rect x="488" y="92" width="1" height="20" fill="#A8A8A8" stroke-width="0"/>
+<text x="496.76" y="107" font-size="13.5">0.5%</text>
+<text x="478" y="138" font-size="15" text-anchor="end">重  chóng</text>
+<rect x="488" y="124" width="1" height="20" fill="#A8A8A8" stroke-width="0"/>
+<text x="496.608" y="139" font-size="13.5">0.4%</text>
+<text x="478" y="170" font-size="12.5" text-anchor="end">All others</text>
+<rect x="488" y="156" width="1" height="20" fill="#A8A8A8" stroke-width="0"/>
+<text x="496.152" y="171" font-size="13.5">0.1%</text>
+<text x="690" y="182" font-size="12" text-anchor="end" fill="#525252">Illustrative numbers</text>
+<path d="M542 196L542 228Q542 236 534 236L230 236" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#next_token_prediction-a)"/>
+<rect x="284.5" y="228" width="201" height="16" fill="#FFFFFF" stroke-width="0"/>
+<text x="385" y="240.5" font-size="13" text-anchor="middle" fill="#393939" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Pick 尽 and add it to the text</text>
+<rect x="20" y="214" width="36" height="46" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="38" y="236" font-size="17" text-anchor="middle">白</text>
+<text x="38" y="253" font-size="12" text-anchor="middle" fill="#393939">bái</text>
+<rect x="60" y="214" width="36" height="46" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="78" y="236" font-size="17" text-anchor="middle">日</text>
+<text x="78" y="253" font-size="12" text-anchor="middle" fill="#393939">rì</text>
+<rect x="100" y="214" width="36" height="46" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="118" y="236" font-size="17" text-anchor="middle">依</text>
+<text x="118" y="253" font-size="12" text-anchor="middle" fill="#393939">yī</text>
+<rect x="140" y="214" width="36" height="46" rx="5" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="158" y="236" font-size="17" text-anchor="middle">山</text>
+<text x="158" y="253" font-size="12" text-anchor="middle" fill="#393939">shān</text>
+<rect x="180" y="214" width="36" height="46" rx="5" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="198" y="236" font-size="17" font-weight="600" text-anchor="middle">尽</text>
+<text x="198" y="253" font-size="12" text-anchor="middle" fill="#393939">jìn</text>
+<path d="M94 210L94 134" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#next_token_prediction-a)"/>
+<rect x="48.75" y="162" width="90.5" height="16" fill="#FFFFFF" stroke-width="0"/>
+<text x="94" y="174.5" font-size="13" text-anchor="middle" fill="#393939" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" paint-order="stroke">Predict again</text>
+<text x="20" y="286" font-size="12.5" fill="#393939">And so on, one character at a time</text>
 </svg>

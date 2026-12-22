@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 286" width="720" height="286" role="img" aria-labelledby="rl_loop-t rl_loop-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="rl_loop-t">强化学习中智能体与环境的交互</title>
+<desc id="rl_loop-d">以 AlphaGo 下围棋为例：智能体选择动作，落下一颗棋子；环境是棋局，返回新的局面和奖励，赢棋加 1 分，输棋减 1 分；智能体据此调整策略，再选下一步。</desc>
+<defs><marker id="rl_loop-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="rl_loop-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="rl_loop-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="rl_loop-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="286" fill="#FFFFFF"/>
+<rect x="14" y="30" width="184" height="226" rx="10" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<rect x="522" y="30" width="184" height="226" rx="10" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(106 98) scale(1.35)" fill="none" stroke="#525252" stroke-width="1.19" stroke-linecap="round" stroke-linejoin="round"><path d="M0 -24V-17" /><circle cx="0" cy="-27" r="3" fill="#525252"/><rect x="-22" y="-17" width="44" height="32" rx="8" fill="#FFF" stroke-width="1.19"/><circle cx="-9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><circle cx="9" cy="-3" r="2.8" fill="#0F62FE" stroke="none"/><path d="M-7 7H7M-27 -6V4M27 -6V4"/></g>
+<text x="106" y="152" font-size="15" font-weight="600" text-anchor="middle">智能体</text>
+<text x="106" y="172" font-size="12.5" text-anchor="middle" fill="#393939">例如 AlphaGo</text>
+<text x="106" y="212" font-size="12.5" text-anchor="middle">根据奖励调整策略</text>
+<text x="106" y="230" font-size="12.5" text-anchor="middle">争取长期得到更多奖励</text>
+<path d="M555 40h118v118h-118z" fill="#FFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M563 48L654 48" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 48L563 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 61L654 61" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M576 48L576 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 74L654 74" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M589 48L589 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 87L654 87" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M602 48L602 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 100L654 100" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M615 48L615 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 113L654 113" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M628 48L628 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 126L654 126" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M641 48L641 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M563 139L654 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<path d="M654 48L654 139" fill="none" stroke="#A8A8A8" stroke-width="0.8"/>
+<circle cx="589" cy="74" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="602" cy="74" r="5" fill="#FFF" stroke="#393939" stroke-width="1.1"/>
+<circle cx="602" cy="87" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="589" cy="87" r="5" fill="#FFF" stroke="#393939" stroke-width="1.1"/>
+<circle cx="628" cy="100" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="615" cy="113" r="5" fill="#FFF" stroke="#393939" stroke-width="1.1"/>
+<circle cx="628" cy="113" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="615" cy="87" r="5" fill="#FFF" stroke="#393939" stroke-width="1.1"/>
+<circle cx="589" cy="113" r="5" fill="#393939" stroke="#393939" stroke-width="1.1"/>
+<circle cx="628" cy="74" r="5" fill="#FFF" stroke="#0F62FE" stroke-width="2"/>
+<text x="614" y="186" font-size="15" font-weight="600" text-anchor="middle">环境</text>
+<text x="614" y="206" font-size="12.5" text-anchor="middle" fill="#393939">例如一盘围棋</text>
+<text x="614" y="236" font-size="12.5" text-anchor="middle">双方落子后，局面变化</text>
+<circle cx="300" cy="90.5" r="5" fill="#FFF" stroke="#0F62FE" stroke-width="2"/>
+<path d="M206 76L514 76" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#rl_loop-a)"/>
+<text x="360" y="65" font-weight="600" text-anchor="middle">动作</text>
+<text x="360" y="95" font-size="12.5" text-anchor="middle" fill="#393939">落下一颗棋子</text>
+<path d="M514 148L206 148" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#rl_loop-a)"/>
+<text x="360" y="137" font-weight="600" text-anchor="middle">新的状态</text>
+<text x="360" y="167" font-size="12.5" text-anchor="middle" fill="#393939">落子后的局面</text>
+<path d="M514 220L206 220" fill="none" stroke="#8D8D8D" stroke-width="1.8" marker-end="url(#rl_loop-a)"/>
+<text x="360" y="209" font-weight="600" text-anchor="middle">奖励</text>
+<text x="360" y="239" font-size="12.5" text-anchor="middle" fill="#393939">赢棋 +1 分，输棋 −1 分</text>
+</svg>

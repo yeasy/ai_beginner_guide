@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 338" width="720" height="338" role="img" aria-labelledby="multi_head_attention-t multi_head_attention-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="multi_head_attention-t">多头注意力：几组权重，各看一种关系</title>
+<desc id="multi_head_attention-d">处理“我昨天买的苹果很甜”里的“苹果”。头 1 主要参考“买”，知道苹果是怎么来的；头 2 主要参考“甜”，知道它的味道；还有更多的头。各头的结果合在一起，得到结合上下文的“苹果”。分工仅为示意。</desc>
+<defs><marker id="multi_head_attention-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="multi_head_attention-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="multi_head_attention-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="multi_head_attention-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="338" fill="#FFFFFF"/>
+<rect x="14" y="14" width="530" height="102" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="72" y="54" font-size="14.5" font-weight="600" text-anchor="middle">头 1</text>
+<text x="72" y="76" font-size="12.5" text-anchor="middle" fill="#393939">看“买”</text>
+<rect x="130" y="58" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="153" y="80" font-size="15" text-anchor="middle">我</text>
+<rect x="188" y="58" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="211" y="80" font-size="15" text-anchor="middle">昨天</text>
+<rect x="246" y="58" width="46" height="34" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="269" y="80" font-size="15" font-weight="600" text-anchor="middle">买</text>
+<rect x="304" y="58" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="327" y="80" font-size="15" text-anchor="middle">的</text>
+<rect x="362" y="58" width="46" height="34" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="385" y="80" font-size="15" font-weight="600" text-anchor="middle">苹果</text>
+<rect x="420" y="58" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="443" y="80" font-size="15" text-anchor="middle">很</text>
+<rect x="478" y="58" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="501" y="80" font-size="15" text-anchor="middle">甜</text>
+<path d="M385.0 55C385.0 24 269.0 24 269.0 54" fill="none" stroke="#4589FF" stroke-width="3" marker-end="url(#multi_head_attention-m)"/>
+<text x="337" y="109" font-size="12.5" text-anchor="middle" fill="#393939">苹果是怎么来的</text>
+<rect x="14" y="130" width="530" height="102" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="72" y="170" font-size="14.5" font-weight="600" text-anchor="middle">头 2</text>
+<text x="72" y="192" font-size="12.5" text-anchor="middle" fill="#393939">看“甜”</text>
+<rect x="130" y="174" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="153" y="196" font-size="15" text-anchor="middle">我</text>
+<rect x="188" y="174" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="211" y="196" font-size="15" text-anchor="middle">昨天</text>
+<rect x="246" y="174" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="269" y="196" font-size="15" text-anchor="middle">买</text>
+<rect x="304" y="174" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="327" y="196" font-size="15" text-anchor="middle">的</text>
+<rect x="362" y="174" width="46" height="34" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="385" y="196" font-size="15" font-weight="600" text-anchor="middle">苹果</text>
+<rect x="420" y="174" width="46" height="34" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="443" y="196" font-size="15" text-anchor="middle">很</text>
+<rect x="478" y="174" width="46" height="34" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="501" y="196" font-size="15" font-weight="600" text-anchor="middle">甜</text>
+<path d="M385.0 171C385.0 140 501.0 140 501.0 170" fill="none" stroke="#4589FF" stroke-width="3" marker-end="url(#multi_head_attention-m)"/>
+<text x="337" y="225" font-size="12.5" text-anchor="middle" fill="#393939">苹果是什么味道</text>
+<rect x="14" y="246" width="530" height="40" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="72" y="271" font-size="13.5" font-weight="600" text-anchor="middle">更多的头</text>
+<text x="337" y="271" font-size="12.5" text-anchor="middle" fill="#393939">各有自己的 Query、Key 和 Value</text>
+<path d="M548 65L612 65Q620 65 620 73L620 116" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#multi_head_attention-a)"/>
+<path d="M548 181L560 181Q568 181 568 173L568 154Q568 146 576 146L584 146" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#multi_head_attention-a)"/>
+<path d="M548 266L612 266Q620 266 620 258L620 180" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#multi_head_attention-a)"/>
+<rect x="588" y="120" width="118" height="56" rx="10" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="647" y="143.5" font-weight="600" text-anchor="middle">结合上下文</text>
+<text x="647" y="162.5" text-anchor="middle">的“苹果”</text>
+<text x="630" y="100" font-size="13">合并结果</text>
+<text x="14" y="320" font-size="12.5" fill="#393939">蓝线指向这个头最看重的词。分工仅为示意：没有人指定，训练中自己形成。</text>
+</svg>

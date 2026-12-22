@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 392" width="720" height="392" role="img" aria-labelledby="hybrid_layers-t hybrid_layers-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="hybrid_layers-t">混合架构：多数层记便签，少数层翻书</title>
+<desc id="hybrid_layers-d">三种模型各画 8 层，文字自下而上依次穿过每一层。Transformer 的 8 层都是注意力层；状态空间模型的 8 层都是便签层；混合架构以 Jamba 的比例为例，7 层便签、1 层注意力。注意力层所在的位置仅为示意。</desc>
+<defs><marker id="hybrid_layers-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="hybrid_layers-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="hybrid_layers-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="hybrid_layers-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="392" fill="#FFFFFF"/>
+<rect x="248" y="8" width="224" height="338" rx="12" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="120" y="34" font-size="15" font-weight="600" text-anchor="middle">Transformer</text>
+<rect x="40" y="74" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="96" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="118" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="140" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="162" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="184" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="206" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="40" y="228" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<path d="M120 276L120 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<path d="M120 70L120 48" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<text x="120" y="292" font-size="12.5" text-anchor="middle" fill="#393939">输入文字</text>
+<text x="120" y="316" font-size="13" text-anchor="middle">能精确回看</text>
+<text x="120" y="335" font-size="13" text-anchor="middle">内容越长越吃力</text>
+<text x="360" y="34" font-size="15" font-weight="600" text-anchor="middle">混合架构</text>
+<rect x="280" y="74" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 83L332 83" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="96" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 105L332 105" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="118" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 127L332 127" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="140" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 149L332 149" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="162" width="160" height="18" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="280" y="184" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 193L332 193" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="206" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 215L332 215" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="280" y="228" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M294 237L332 237" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<path d="M360 276L360 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<path d="M360 70L360 48" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<text x="360" y="292" font-size="12.5" text-anchor="middle" fill="#393939">输入文字</text>
+<text x="360" y="316" font-size="13" text-anchor="middle">平时省力</text>
+<text x="360" y="335" font-size="13" text-anchor="middle">必要时精确回看</text>
+<text x="600" y="34" font-size="15" font-weight="600" text-anchor="middle">状态空间模型</text>
+<rect x="520" y="74" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 83L572 83" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="96" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 105L572 105" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="118" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 127L572 127" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="140" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 149L572 149" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="162" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 171L572 171" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="184" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 193L572 193" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="206" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 215L572 215" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<rect x="520" y="228" width="160" height="18" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M534 237L572 237" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<path d="M600 276L600 254" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<path d="M600 70L600 48" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_layers-a)"/>
+<text x="600" y="292" font-size="12.5" text-anchor="middle" fill="#393939">输入文字</text>
+<text x="600" y="316" font-size="13" text-anchor="middle">读长内容省力</text>
+<text x="600" y="335" font-size="13" text-anchor="middle">会丢细节</text>
+<rect x="40" y="362" width="34" height="16" rx="3" fill="#4589FF" stroke="#0F62FE" stroke-width="1"/>
+<text x="82" y="375" font-size="12.5">注意力层：直接回看前文</text>
+<rect x="250" y="362" width="34" height="16" rx="3" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M256 370L274 370" fill="none" stroke="#C1C7CD" stroke-width="2"/>
+<text x="292" y="375" font-size="12.5">便签层：只看便签</text>
+<text x="694" y="375" font-size="12" text-anchor="end" fill="#525252">层数按 Jamba 的比例，注意力层位置为示意</text>
+</svg>

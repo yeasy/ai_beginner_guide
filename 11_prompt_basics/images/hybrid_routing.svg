@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 404" width="720" height="404" role="img" aria-labelledby="hybrid_routing-t hybrid_routing-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="hybrid_routing-t">先判断请求类型，再交给合适的方案</title>
+<desc id="hybrid_routing-d">用户提问后，提示词先判断请求类型。知识问题交给 RAG，从知识库找文档；查询数据交给函数调用，查询数据库；写作任务交给微调模型，按固定风格写。三条路的结果都经过整理答案、安全检查，再交给用户。</desc>
+<defs><marker id="hybrid_routing-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="hybrid_routing-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="hybrid_routing-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="hybrid_routing-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="404" fill="#FFFFFF"/>
+<rect x="24" y="22" width="120" height="46" rx="23" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="84" y="50" font-size="14.5" text-anchor="middle">用户提问</text>
+<path d="M148 45L230 45" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<path d="M253.8 12H466.2L486 45L466.2 78H253.8L234 45Z" fill="#FFFFFF" stroke="#A8A8A8"/>
+<text x="360" y="40" font-size="15" font-weight="600" text-anchor="middle">判断请求类型</text>
+<text x="360" y="59.5" font-size="12.5" text-anchor="middle">由提示词完成</text>
+<path d="M290 80L290 88Q290 96 282 96L130 96Q122 96 122 104L122 116" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<path d="M360 80L360 116" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<path d="M430 80L430 88Q430 96 438 96L590 96Q598 96 598 104L598 116" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<rect x="14" y="120" width="216" height="164" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="122" y="145" font-size="14.5" font-weight="600" text-anchor="middle">知识问题</text>
+<text x="122" y="170" font-size="13" text-anchor="middle" fill="#393939">“我们的产品保修期</text>
+<text x="122" y="188" font-size="13" text-anchor="middle" fill="#393939">是多久？”</text>
+<path d="M122 198L122 212" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<rect x="30" y="216" width="184" height="54" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="122" y="238.5" font-size="14.5" font-weight="600" text-anchor="middle">RAG</text>
+<text x="122" y="257" font-size="12.5" text-anchor="middle">从知识库找文档</text>
+<rect x="252" y="120" width="216" height="164" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="360" y="145" font-size="14.5" font-weight="600" text-anchor="middle">查询数据</text>
+<text x="360" y="170" font-size="13" text-anchor="middle" fill="#393939">“上个月卖出了</text>
+<text x="360" y="188" font-size="13" text-anchor="middle" fill="#393939">多少件？”</text>
+<path d="M360 198L360 212" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<rect x="268" y="216" width="184" height="54" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="238.5" font-size="14.5" font-weight="600" text-anchor="middle">函数调用</text>
+<text x="360" y="257" font-size="12.5" text-anchor="middle">查询数据库</text>
+<rect x="490" y="120" width="216" height="164" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="598" y="145" font-size="14.5" font-weight="600" text-anchor="middle">写作任务</text>
+<text x="598" y="170" font-size="13" text-anchor="middle" fill="#393939">“给新品写一段</text>
+<text x="598" y="188" font-size="13" text-anchor="middle" fill="#393939">介绍文案。”</text>
+<path d="M598 198L598 212" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<rect x="506" y="216" width="184" height="54" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="598" y="238.5" font-size="14.5" font-weight="600" text-anchor="middle">微调模型</text>
+<text x="598" y="257" font-size="12.5" text-anchor="middle">按固定风格写</text>
+<path d="M360 288L360 304" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<path d="M598 288L598 296Q598 304 590 304L130 304Q122 304 122 312L122 330" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<path d="M122 288L122 304" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<rect x="30" y="334" width="184" height="54" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="122" y="366" font-size="14.5" text-anchor="middle">整理答案</text>
+<path d="M218 361L264 361" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<rect x="268" y="334" width="184" height="54" rx="8" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="360" y="356.5" font-size="14.5" font-weight="600" text-anchor="middle">安全检查</text>
+<text x="360" y="375" font-size="12.5" text-anchor="middle">敏感信息、编造内容</text>
+<path d="M456 361L502 361" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#hybrid_routing-a)"/>
+<rect x="506" y="334" width="184" height="54" rx="27" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="598" y="366" font-size="14.5" text-anchor="middle">用户得到答案</text>
+</svg>

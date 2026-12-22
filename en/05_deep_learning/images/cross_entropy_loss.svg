@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-labelledby="cross_entropy_loss-t cross_entropy_loss-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="cross_entropy_loss-t">Cross-entropy: the lower the probability of the right answer, the higher the loss</title>
+<desc id="cross_entropy_loss-d">Left: the photo shows a cat. Model A gives cat 30 percent, for a loss of about 1.20. Model B gives cat 90 percent, for a loss of about 0.11. Right: the loss curve, minus the natural log of p, with both points marked. It climbs faster as the probability nears 0.</desc>
+<defs><marker id="cross_entropy_loss-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="cross_entropy_loss-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="cross_entropy_loss-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="cross_entropy_loss-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="330" fill="#FFFFFF"/>
+<rect x="14" y="14" width="330" height="302" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="30" y="30" width="88" height="78" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<g transform="translate(74 70) scale(0.78)"><path d="M-38 -8L-34 -44L-12 -28Q0 -32 12 -28L34 -44L38 -8Q42 34 0 36Q-42 34 -38 -8Z" fill="#FFF" stroke="#393939" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/><path d="M-30 -20L-29 -35L-18 -26M30 -20L29 -35L18 -26" fill="none" stroke="#393939" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/><path d="M-25 -2Q-16 -11 -7 -2Q-16 7 -25 -2Z" fill="#FFF" stroke="#393939" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-16" cy="-2" r="3.2" fill="#0F62FE" stroke="none"/><path d="M7 -2Q16 -11 25 -2Q16 7 7 -2Z" fill="#FFF" stroke="#393939" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="-2" r="3.2" fill="#0F62FE" stroke="none"/><path d="M-4 11H4L0 15ZM0 15V19M0 19Q-5 24 -9 20M0 19Q5 24 9 20" fill="none" stroke="#393939" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"/><path d="M-20 14L-44 9M-20 18L-44 20M20 14L44 9M20 18L44 20" fill="none" stroke="#393939" stroke-width="1.44" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="136" y="63" font-weight="600">Correct answer: cat</text>
+<text x="136" y="84.5" font-size="12.5">“Cat” should get 100%</text>
+<text x="30" y="154" font-size="13.5" font-weight="600">Gives “cat” 30%</text>
+<rect x="30" y="164" width="89.4" height="30" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/><rect x="119.4" y="164" width="208.6" height="30" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="74.7" y="184" font-size="13" font-weight="600" text-anchor="middle">cat 30%</text>
+<text x="223.7" y="184" font-size="13" text-anchor="middle">not cat 70%</text>
+<text x="328" y="154" font-size="13.5" font-weight="600" text-anchor="end" fill="#DA1E28">loss ≈ 1.20</text>
+<text x="30" y="236" font-size="13.5" font-weight="600">Gives “cat” 90%</text>
+<rect x="30" y="246" width="268.2" height="30" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1"/><rect x="298.2" y="246" width="29.8" height="30" fill="#FFFFFF" stroke="#C1C7CD" stroke-width="1"/>
+<text x="164.1" y="266" font-size="13" font-weight="600" text-anchor="middle">cat 90%</text>
+<text x="328" y="236" font-size="13.5" font-weight="600" text-anchor="end" fill="#161616">loss ≈ 0.11</text>
+<path d="M414 262L414 28" fill="none" stroke="#8D8D8D" stroke-width="1.3" marker-end="url(#cross_entropy_loss-a)"/>
+<path d="M414 262L706 262" fill="none" stroke="#8D8D8D" stroke-width="1.3" marker-end="url(#cross_entropy_loss-a)"/>
+<path d="M409 194L414 194" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<text x="404" y="198.5" font-size="12.5" text-anchor="end" fill="#525252">1</text>
+<path d="M409 126L414 126" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<text x="404" y="130.5" font-size="12.5" text-anchor="end" fill="#525252">2</text>
+<path d="M409 58L414 58" fill="none" stroke="#8D8D8D" stroke-width="1.2"/>
+<text x="404" y="62.5" font-size="12.5" text-anchor="end" fill="#525252">3</text>
+<text x="414" y="282" font-size="12.5" text-anchor="middle" fill="#525252">0%</text>
+<text x="549" y="282" font-size="12.5" text-anchor="middle" fill="#525252">50%</text>
+<text x="684" y="282" font-size="12.5" text-anchor="middle" fill="#525252">100%</text>
+<text x="422" y="34" font-size="13.5" font-weight="600">Loss</text>
+<text x="549" y="306" font-size="13" text-anchor="middle">Probability given to “cat”</text>
+<path d="M426.1 51.1L429.0 65.5L431.9 77.4L434.7 87.5L437.6 96.3L440.5 104.1L443.3 111.1L446.2 117.4L449.1 123.2L451.9 128.5L454.8 133.5L457.7 138.1L460.5 142.4L463.4 146.5L466.3 150.3L469.1 154.0L472.0 157.4L474.9 160.7L477.7 163.8L480.6 166.8L483.4 169.7L486.3 172.4L489.2 175.1L492.0 177.6L494.9 180.1L497.8 182.4L500.6 184.7L503.5 186.9L506.4 189.1L509.2 191.1L512.1 193.2L515.0 195.1L517.8 197.0L520.7 198.9L523.6 200.7L526.4 202.4L529.3 204.1L532.2 205.8L535.0 207.4L537.9 209.0L540.8 210.6L543.6 212.1L546.5 213.6L549.3 215.0L552.2 216.5L555.1 217.9L557.9 219.2L560.8 220.6L563.7 221.9L566.5 223.2L569.4 224.4L572.3 225.7L575.1 226.9L578.0 228.1L580.9 229.3L583.7 230.4L586.6 231.6L589.5 232.7L592.3 233.8L595.2 234.9L598.0 235.9L600.9 237.0L603.8 238.0L606.6 239.0L609.5 240.0L612.4 241.0L615.2 242.0L618.1 243.0L621.0 243.9L623.8 244.9L626.7 245.8L629.6 246.7L632.4 247.6L635.3 248.5L638.2 249.3L641.0 250.2L643.9 251.1L646.8 251.9L649.6 252.7L652.5 253.6L655.4 254.4L658.2 255.2L661.1 256.0L663.9 256.8L666.8 257.5L669.7 258.3L672.5 259.1L675.4 259.8L678.3 260.5L681.1 261.3L684.0 262.0" fill="none" stroke="#6F7C8C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M495 186.13L495 262" fill="none" stroke="#C1C7CD" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="495" cy="180.13" r="6" fill="#FFF" stroke="#FA4D56" stroke-width="2.4"/>
+<path d="M657 260.835L657 262" fill="none" stroke="#C1C7CD" stroke-width="1" stroke-dasharray="3 3"/>
+<circle cx="657" cy="254.835" r="6" fill="#FFF" stroke="#0F62FE" stroke-width="2.4"/>
+<text x="509" y="169.4" font-size="13" font-weight="600">30%, loss 1.20</text>
+<text x="657" y="217" font-size="13" font-weight="600" text-anchor="middle">90%</text>
+<text x="657" y="234" font-size="13" text-anchor="middle">loss 0.11</text>
+<text x="461.2" y="64" font-size="13">Lower probability, higher loss</text>
+</svg>

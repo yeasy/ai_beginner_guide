@@ -1,47 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="455" viewBox="0 0 920 455" role="img" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, Noto Sans SC, Arial, sans-serif">
-  <title>注意力怎样联系不同的词</title>
-  <rect x="0" y="0" width="920" height="455" fill="#ffffff" rx="0" stroke="none" stroke-width="1.5"/>
-  <text x="30" y="46" font-size="30" font-weight="700" fill="#122f4b" text-anchor="start">注意力怎样联系不同的词</text>
-  <path d="M30 65L890 65" stroke="#ccd8e3" stroke-width="1.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <rect x="57" y="173.5" width="104" height="57" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="109" y="209.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">那只</text>
-  <rect x="196" y="173.5" width="104" height="57" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="248" y="209.92" font-size="24" font-weight="700" fill="#087b74" text-anchor="middle">猫</text>
-  <rect x="335" y="173.5" width="104" height="57" fill="#ffffff" rx="12" stroke="#122f4b" stroke-width="2"/>
-  <text x="387" y="209.92" font-size="24" font-weight="700" fill="#122f4b" text-anchor="middle">坐</text>
-  <rect x="474" y="173.5" width="104" height="57" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="526" y="209.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">在</text>
-  <rect x="613" y="173.5" width="104" height="57" fill="#dff3ee" rx="12" stroke="#087b74" stroke-width="2"/>
-  <text x="665" y="209.92" font-size="24" font-weight="700" fill="#087b74" text-anchor="middle">垫子</text>
-  <rect x="752" y="173.5" width="104" height="57" fill="#eaf1f8" rx="12" stroke="#285785" stroke-width="2"/>
-  <text x="804" y="209.92" font-size="24" font-weight="700" fill="#285785" text-anchor="middle">上</text>
-  <path d="M375 167Q322 88 254 159 M399 167Q530 50 660 158" stroke="#087b74" stroke-width="4" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(248 166) rotate(132)" d="M0 0L-13 -7.8V7.8Z" fill="#087b74"/>
-  <path transform="translate(666 165) rotate(40)" d="M0 0L-13 -7.8V7.8Z" fill="#087b74"/>
-  <text x="459" y="275" font-size="24" font-weight="500" fill="#122f4b" text-anchor="middle">处理“坐”时，“猫”和“垫子”的权重较大。</text>
-  <rect x="99" y="326" width="34" height="34" fill="#eaf1f8" rx="5" stroke="#285785" stroke-width="2"/>
-  <path d="M137 343L159.8 343" stroke="#285785" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(167 343) rotate(0)" d="M0 0L-9 -5.4V5.4Z" fill="#285785"/>
-  <path d="M570 302L570 315" stroke="#087b74" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(570 323) rotate(90)" d="M0 0L-10 -6V6Z" fill="#087b74"/>
-  <rect x="553" y="326" width="34" height="34" fill="#dff3ee" rx="5" stroke="#087b74" stroke-width="2"/>
-  <rect x="171" y="326" width="34" height="34" fill="#eaf1f8" rx="5" stroke="#285785" stroke-width="2"/>
-  <path d="M209 343L231.8 343" stroke="#285785" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(239 343) rotate(0)" d="M0 0L-9 -5.4V5.4Z" fill="#285785"/>
-  <path d="M642 302L642 315" stroke="#087b74" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(642 323) rotate(90)" d="M0 0L-10 -6V6Z" fill="#087b74"/>
-  <rect x="625" y="326" width="34" height="34" fill="#dff3ee" rx="5" stroke="#087b74" stroke-width="2"/>
-  <rect x="243" y="326" width="34" height="34" fill="#eaf1f8" rx="5" stroke="#285785" stroke-width="2"/>
-  <path d="M281 343L303.8 343" stroke="#285785" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(311 343) rotate(0)" d="M0 0L-9 -5.4V5.4Z" fill="#285785"/>
-  <path d="M714 302L714 315" stroke="#087b74" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(714 323) rotate(90)" d="M0 0L-10 -6V6Z" fill="#087b74"/>
-  <rect x="697" y="326" width="34" height="34" fill="#dff3ee" rx="5" stroke="#087b74" stroke-width="2"/>
-  <rect x="315" y="326" width="34" height="34" fill="#eaf1f8" rx="5" stroke="#285785" stroke-width="2"/>
-  <path d="M786 302L786 315" stroke="#087b74" stroke-width="2.5" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <path transform="translate(786 323) rotate(90)" d="M0 0L-10 -6V6Z" fill="#087b74"/>
-  <rect x="769" y="326" width="34" height="34" fill="#dff3ee" rx="5" stroke="#087b74" stroke-width="2"/>
-  <path d="M460 304L460 422" stroke="#ccd8e3" stroke-width="2" fill="none" stroke-linecap="butt" stroke-linejoin="round"/>
-  <text x="224" y="405" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">RNN：逐个处理</text>
-  <text x="679" y="405" font-size="23" font-weight="600" fill="#122f4b" text-anchor="middle">Transformer：并行处理</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 404" width="720" height="404" role="img" aria-labelledby="transformer_attention-t transformer_attention-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="transformer_attention-t">注意力怎样联系句子里的词</title>
+<desc id="transformer_attention-d">处理“坐”时，模型给每个词分配权重：猫 35%、垫子 34%、坐 14%，其余较小，总和为 100%。线越粗，权重越大。下方对照：循环神经网络逐个传递，Transformer 同时处理所有词，可以直接联系任意两个词。数字仅为示意。</desc>
+<defs><marker id="transformer_attention-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="transformer_attention-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="transformer_attention-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="transformer_attention-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="404" fill="#FFFFFF"/>
+<text x="304" y="24" font-weight="600" text-anchor="middle">正在处理“坐”</text>
+<path d="M294 104C294 30 80 30 80 101" fill="none" stroke="#A8A8A8" stroke-width="1.0" stroke-linecap="butt" opacity="0.8"/>
+<path d="M294 104C294 49 192 49 192 101" fill="none" stroke="#4589FF" stroke-width="6.0" stroke-linecap="butt" opacity="1"/>
+<path d="M314 104C314 49 416 49 416 101" fill="none" stroke="#A8A8A8" stroke-width="1.0" stroke-linecap="butt" opacity="0.8"/>
+<path d="M314 104C314 30 528 30 528 101" fill="none" stroke="#4589FF" stroke-width="5.8" stroke-linecap="butt" opacity="1"/>
+<path d="M314 104C314 12 640 12 640 101" fill="none" stroke="#A8A8A8" stroke-width="1.4" stroke-linecap="butt" opacity="0.8"/>
+<rect x="40" y="106" width="80" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="80" y="133" font-size="16" text-anchor="middle">那只</text>
+<rect x="58" y="227.2" width="44" height="4.8" fill="#C1C7CD" stroke-width="0"/>
+<text x="80" y="252" font-size="13.5" text-anchor="middle">4%</text>
+<rect x="152" y="106" width="80" height="44" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="192" y="133" font-size="16" font-weight="600" text-anchor="middle">猫</text>
+<rect x="170" y="190" width="44" height="42" fill="#4589FF" stroke-width="0"/>
+<text x="192" y="252" font-size="13.5" font-weight="600" text-anchor="middle">35%</text>
+<rect x="264" y="106" width="80" height="44" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="304" y="133" font-size="16" font-weight="600" text-anchor="middle">坐</text>
+<rect x="282" y="215.2" width="44" height="16.8" fill="#C1C7CD" stroke-width="0"/>
+<text x="304" y="252" font-size="13.5" text-anchor="middle">14%</text>
+<rect x="376" y="106" width="80" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="416" y="133" font-size="16" text-anchor="middle">在</text>
+<rect x="394" y="226" width="44" height="6" fill="#C1C7CD" stroke-width="0"/>
+<text x="416" y="252" font-size="13.5" text-anchor="middle">5%</text>
+<rect x="488" y="106" width="80" height="44" rx="6" fill="#EDF5FF" stroke="#4589FF" stroke-width="1"/>
+<text x="528" y="133" font-size="16" font-weight="600" text-anchor="middle">垫子</text>
+<rect x="506" y="191.2" width="44" height="40.8" fill="#4589FF" stroke-width="0"/>
+<text x="528" y="252" font-size="13.5" font-weight="600" text-anchor="middle">34%</text>
+<rect x="600" y="106" width="80" height="44" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="640" y="133" font-size="16" text-anchor="middle">上</text>
+<rect x="618" y="222.4" width="44" height="9.6" fill="#C1C7CD" stroke-width="0"/>
+<text x="640" y="252" font-size="13.5" text-anchor="middle">8%</text>
+<path d="M28 232.5L692 232.5" fill="none" stroke="#C1C7CD" stroke-width="1"/>
+<text x="692" y="275" font-size="12.5" text-anchor="end" fill="#393939">权重：各参考多少，合计 100%。数字仅为示意</text>
+<rect x="14" y="292" width="338" height="100" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<rect x="368" y="292" width="338" height="100" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="30" y="318" font-size="13.5" font-weight="600">RNN：逐个传递</text>
+<text x="384" y="318" font-size="13.5" font-weight="600">Transformer：同时处理，直接联系</text>
+<rect x="34" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M64 362L84 362" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#transformer_attention-a)"/>
+<rect x="388" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M506 349Q454.0 327 402 349" fill="none" stroke="#4589FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="86" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M116 362L136 362" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#transformer_attention-a)"/>
+<rect x="440" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M506 349Q480.0 335 454 349" fill="none" stroke="#4589FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="138" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M168 362L188 362" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#transformer_attention-a)"/>
+<rect x="492" y="350" width="28" height="24" rx="4" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1"/>
+<rect x="190" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M220 362L240 362" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#transformer_attention-a)"/>
+<rect x="544" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M506 349Q532.0 335 558 349" fill="none" stroke="#4589FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="242" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M272 362L292 362" fill="none" stroke="#8D8D8D" stroke-width="1.2" marker-end="url(#transformer_attention-a)"/>
+<rect x="596" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M506 349Q558.0 327 610 349" fill="none" stroke="#4589FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="294" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<rect x="648" y="350" width="28" height="24" rx="4" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<path d="M506 349Q584.0 319 662 349" fill="none" stroke="#4589FF" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

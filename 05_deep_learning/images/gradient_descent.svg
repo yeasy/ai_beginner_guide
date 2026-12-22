@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 346" width="720" height="346" role="img" aria-labelledby="gradient_descent-t gradient_descent-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" fill="#161616">
+<title id="gradient_descent-t">梯度下降：一步步走向最低点</title>
+<desc id="gradient_descent-d">损失曲线像一座山谷。从左侧高处的起点出发，每一步都朝下坡方向走：坡度大时步子大，接近谷底时坡度变小，步子也变小，最后停在损失最低处附近。</desc>
+<defs><marker id="gradient_descent-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="gradient_descent-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker><marker id="gradient_descent-b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0F62FE"/></marker><marker id="gradient_descent-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4589FF"/></marker></defs>
+<rect width="720" height="346" fill="#FFFFFF"/>
+<path d="M88.7 35.2L94.6 44.3L100.5 53.2L106.3 61.9L112.2 70.4L118.0 78.7L123.9 86.8L129.8 94.8L135.6 102.6L141.5 110.2L147.4 117.6L153.2 124.8L159.1 131.9L165.0 138.7L170.8 145.4L176.7 151.9L182.6 158.2L188.4 164.4L194.3 170.3L200.2 176.1L206.0 181.6L211.9 187.0L217.8 192.3L223.6 197.3L229.5 202.1L235.4 206.8L241.2 211.3L247.1 215.6L253.0 219.7L258.8 223.6L264.7 227.4L270.6 231.0L276.4 234.4L282.3 237.6L288.2 240.6L294.0 243.4L299.9 246.1L305.7 248.5L311.6 250.8L317.5 252.9L323.3 254.8L329.2 256.6L335.1 258.1L340.9 259.5L346.8 260.7L352.7 261.7L358.5 262.5L364.4 263.2L370.3 263.6L376.1 263.9L382.0 264.0L387.9 263.9L393.7 263.6L399.6 263.2L405.5 262.5L411.3 261.7L417.2 260.7L423.1 259.5L428.9 258.1L434.8 256.6L440.7 254.8L446.5 252.9L452.4 250.8L458.3 248.5L464.1 246.1L470.0 243.4L475.8 240.6L481.7 237.6L487.6 234.4L493.4 231.0L499.3 227.4L505.2 223.6L511.0 219.7L516.9 215.6L522.8 211.3L528.6 206.8L534.5 202.1L540.4 197.3L546.2 192.3L552.1 187.0L558.0 181.6L563.8 176.1L569.7 170.3L575.6 164.4L581.4 158.2L587.3 151.9L593.2 145.4L599.0 138.7L604.9 131.9L610.8 124.8L616.6 117.6L622.5 110.2L628.4 102.6L634.2 94.8L640.1 86.8L646.0 78.7L651.8 70.4L657.7 61.9L663.5 53.2L669.4 44.3L675.3 35.2L675.3 300H88.7Z" fill="#F2F4F8" stroke-width="0"/>
+<path d="M88.7 35.2L94.6 44.3L100.5 53.2L106.3 61.9L112.2 70.4L118.0 78.7L123.9 86.8L129.8 94.8L135.6 102.6L141.5 110.2L147.4 117.6L153.2 124.8L159.1 131.9L165.0 138.7L170.8 145.4L176.7 151.9L182.6 158.2L188.4 164.4L194.3 170.3L200.2 176.1L206.0 181.6L211.9 187.0L217.8 192.3L223.6 197.3L229.5 202.1L235.4 206.8L241.2 211.3L247.1 215.6L253.0 219.7L258.8 223.6L264.7 227.4L270.6 231.0L276.4 234.4L282.3 237.6L288.2 240.6L294.0 243.4L299.9 246.1L305.7 248.5L311.6 250.8L317.5 252.9L323.3 254.8L329.2 256.6L335.1 258.1L340.9 259.5L346.8 260.7L352.7 261.7L358.5 262.5L364.4 263.2L370.3 263.6L376.1 263.9L382.0 264.0L387.9 263.9L393.7 263.6L399.6 263.2L405.5 262.5L411.3 261.7L417.2 260.7L423.1 259.5L428.9 258.1L434.8 256.6L440.7 254.8L446.5 252.9L452.4 250.8L458.3 248.5L464.1 246.1L470.0 243.4L475.8 240.6L481.7 237.6L487.6 234.4L493.4 231.0L499.3 227.4L505.2 223.6L511.0 219.7L516.9 215.6L522.8 211.3L528.6 206.8L534.5 202.1L540.4 197.3L546.2 192.3L552.1 187.0L558.0 181.6L563.8 176.1L569.7 170.3L575.6 164.4L581.4 158.2L587.3 151.9L593.2 145.4L599.0 138.7L604.9 131.9L610.8 124.8L616.6 117.6L622.5 110.2L628.4 102.6L634.2 94.8L640.1 86.8L646.0 78.7L651.8 70.4L657.7 61.9L663.5 53.2L669.4 44.3L675.3 35.2" fill="none" stroke="#6F7C8C" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M76 300L76 22" fill="none" stroke="#8D8D8D" stroke-width="1.4" marker-end="url(#gradient_descent-a)"/>
+<path d="M76 300L704 300" fill="none" stroke="#8D8D8D" stroke-width="1.4" marker-end="url(#gradient_descent-a)"/>
+<text transform="translate(40 160) rotate(-90)" text-anchor="middle" font-size="13.5" font-weight="600">损失（海拔）</text>
+<text x="390" y="330" font-size="13.5" font-weight="600" text-anchor="middle">参数的取值（所在位置）</text>
+<path d="M107.0 46.8Q187.4 85.2 208.5 171.7" fill="none" stroke="#0F62FE" stroke-width="1.6" marker-end="url(#gradient_descent-b)"/>
+<path d="M207.1 170.3Q253.5 178.2 272.1 221.4" fill="none" stroke="#0F62FE" stroke-width="1.6" marker-end="url(#gradient_descent-b)"/>
+<path d="M270.5 220.5Q298.2 217.3 312.1 241.4" fill="none" stroke="#0F62FE" stroke-width="1.6" marker-end="url(#gradient_descent-b)"/>
+<path d="M310.8 240.9Q327.7 234.2 337.5 249.5" fill="none" stroke="#0F62FE" stroke-width="1.6" marker-end="url(#gradient_descent-b)"/>
+<path d="M336.3 250.2Q346.7 242.7 353.3 253.7" fill="none" stroke="#0F62FE" stroke-width="1.6" marker-end="url(#gradient_descent-b)"/>
+<circle cx="100" cy="52.5" r="6.5" fill="#FFF" stroke="#0F62FE" stroke-width="2"/>
+<circle cx="201.52" cy="177.37" r="5.5" fill="#0F62FE" stroke="#0F62FE" stroke-width="2"/>
+<circle cx="266.493" cy="228.516" r="5.5" fill="#0F62FE" stroke="#0F62FE" stroke-width="2"/>
+<circle cx="308.075" cy="249.466" r="5.5" fill="#0F62FE" stroke="#0F62FE" stroke-width="2"/>
+<circle cx="334.688" cy="258.047" r="5.5" fill="#0F62FE" stroke="#0F62FE" stroke-width="2"/>
+<circle cx="351.72" cy="261.562" r="5.5" fill="#0F62FE" stroke="#0F62FE" stroke-width="2"/>
+<text x="122" y="48.5" font-weight="600">起点</text>
+<text x="216" y="132" font-size="13">坡陡：步子大</text>
+<text x="314" y="212" font-size="13">坡缓：步子小</text>
+<circle cx="382" cy="264" r="6" fill="#FFF" stroke="#6F7C8C" stroke-width="1.6" stroke-dasharray="3 2"/>
+<path d="M382 272L382 299" fill="none" stroke="#6F7C8C" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="396" y="288" font-size="13.5" font-weight="600">谷底：损失最低</text>
+</svg>
