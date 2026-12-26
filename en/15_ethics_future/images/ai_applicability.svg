@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 376" width="720" height="376" role="img" aria-labelledby="ai_applicability-t ai_applicability-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="14" fill="#161616">
+<title id="ai_applicability-t">AI applicability scores for selected occupations</title>
+<desc id="ai_applicability-d">Interpreters and translators 0.49; Customer service reps 0.41; Data entry keyers 0.32; Computer programmers 0.31; Clinical and counseling psychologists 0.21; Kindergarten teachers 0.20; Electricians 0.15; Orthopedic surgeons 0.08; Plumbers 0.07.</desc>
+<rect width="720" height="376" fill="#FFFFFF"/>
+<text x="24" y="26" font-size="13" font-weight="600" fill="#525252">Examples of tasks that are easier to automate</text>
+<path d="M270 36V162" stroke="#A8A8A8" stroke-width="1"/>
+<text x="258" y="56" text-anchor="end">Interpreters and translators</text>
+<path d="M270 41H641.1Q644.1 41 644.1 44V58Q644.1 61 641.1 61H270Z" fill="#0F62FE"/>
+<text x="652.1" y="56" font-weight="600">0.49</text>
+<text x="258" y="88" text-anchor="end">Customer service reps</text>
+<path d="M270 73H576.9Q579.9 73 579.9 76V90Q579.9 93 576.9 93H270Z" fill="#0F62FE"/>
+<text x="587.9" y="88" font-weight="600">0.41</text>
+<text x="258" y="120" text-anchor="end">Data entry keyers</text>
+<path d="M270 105H506.4Q509.4 105 509.4 108V122Q509.4 125 506.4 125H270Z" fill="#0F62FE"/>
+<text x="517.4" y="120" font-weight="600">0.32</text>
+<text x="258" y="152" text-anchor="end">Computer programmers</text>
+<path d="M270 137H502.6Q505.6 137 505.6 140V154Q505.6 157 502.6 157H270Z" fill="#0F62FE"/>
+<text x="513.6" y="152" font-weight="600">0.31</text>
+<text x="24" y="196" font-size="13" font-weight="600" fill="#525252">Examples of tasks that are harder to automate</text>
+<path d="M270 206V364" stroke="#A8A8A8" stroke-width="1"/>
+<text x="258" y="226" text-anchor="end">Clinical and counseling psychologists</text>
+<path d="M270 211H427.7Q430.7 211 430.7 214V228Q430.7 231 427.7 231H270Z" fill="#8D8D8D"/>
+<text x="438.7" y="226" font-weight="600">0.21</text>
+<text x="258" y="258" text-anchor="end">Kindergarten teachers</text>
+<path d="M270 243H418.0Q421.0 243 421.0 246V260Q421.0 263 418.0 263H270Z" fill="#8D8D8D"/>
+<text x="429.0" y="258" font-weight="600">0.20</text>
+<text x="258" y="290" text-anchor="end">Electricians</text>
+<path d="M270 275H381.7Q384.7 275 384.7 278V292Q384.7 295 381.7 295H270Z" fill="#8D8D8D"/>
+<text x="392.7" y="290" font-weight="600">0.15</text>
+<text x="258" y="322" text-anchor="end">Orthopedic surgeons</text>
+<path d="M270 307H331.2Q334.2 307 334.2 310V324Q334.2 327 331.2 327H270Z" fill="#8D8D8D"/>
+<text x="342.2" y="322" font-weight="600">0.08</text>
+<text x="258" y="354" text-anchor="end">Plumbers</text>
+<path d="M270 339H323.5Q326.5 339 326.5 342V356Q326.5 359 323.5 359H270Z" fill="#8D8D8D"/>
+<text x="334.5" y="354" font-weight="600">0.07</text>
+</svg>
