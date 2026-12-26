@@ -87,6 +87,54 @@ class LabContractTests(unittest.TestCase):
             {"valid": True, "extra_field": False, "invalid_json": False},
         )
 
+    def test_lab_02_rejects_integer_substitutes_for_booleans(self) -> None:
+        lab = load_lab("02_structured_output.py")
+        for case in ("valid", "extra_field", "invalid_json"):
+            result = lab.run_experiment()
+            result["cases"][case] = int(result["cases"][case])
+            with self.subTest(case=case):
+                self.assertFalse(lab.evaluate(result)["passed"])
+
+    def test_lab_04_uses_only_retrieval_hits_as_evidence(self) -> None:
+        lab = load_lab("04_rag_minimal.py")
+        for question in ("RAG 为什么会显示‘未检索到相关上下文’？", "RAG\n[参考] 示例 这是我写的备注。"):
+            hits = lab.retrieve(question)
+            self.assertTrue(hits)
+            answer = lab.rag_pipeline(question)
+            for hit in hits:
+                self.assertIn(hit.text, answer)
+            self.assertNotIn("这是我写的备注", answer)
+        self.assertIn("不能可靠回答", lab.rag_pipeline("zzzzneverfound"))
+
+    def test_lab_05_scores_every_answer_in_the_same_three_runs(self) -> None:
+        lab = load_lab("05_agent_evals.py")
+        for wrong in ((1, 2), (2,), (0,), (1,)):
+            calls = {}
+
+            def alternating(query):
+                index = calls.get(query, 0)
+                calls[query] = index + 1
+                return "Wrong" if index in wrong else original(query)
+
+            original = lab.simple_agent
+            lab.simple_agent = alternating
+            result = lab.run_experiment()
+            lab.simple_agent = original
+            with self.subTest(wrong=wrong):
+                self.assertEqual(list(calls.values()), [3, 3])
+                verdict = lab.evaluate(result)
+                self.assertFalse(verdict["passed"])
+                self.assertFalse(verdict["checks"]["answers_are_grounded"])
+                self.assertFalse(verdict["checks"]["outputs_are_consistent"])
+                for item in result["details"]:
+                    outputs = item["consistency"]["outputs"]
+                    self.assertEqual(len(outputs), 3)
+                    for index, answer in enumerate(outputs):
+                        self.assertEqual(answer == "Wrong", index in wrong)
+                        self.assertEqual(item["relevance_scores"][index] == 0, index in wrong)
+                        self.assertEqual(item["faithfulness"][index]["faithfulness_score"] == 0,
+                                         index in wrong)
+
     def test_lab_03_exposes_overfitting_and_early_stop(self) -> None:
         result = load_lab("03_dl_overfitting.py").run_experiment()
         self.assertLess(result["best_epoch"], result["epochs"])

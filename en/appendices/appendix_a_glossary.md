@@ -141,7 +141,7 @@ A technique in self-supervised learning that hides part of the data and has the 
 An AI art tool that generates images from text descriptions. You can use it on the web or through Discord. See [Section 9.2](../09_multimodal_genai/9.2_image_generation.md).
 
 **Mixture of Experts (MoE)**
-A design in which a model contains many groups of parameters, called experts, and uses only a few of them for each token to reduce computation. The division of labor emerges during training and isn’t assigned by people. All the parameters still have to fit in memory. See [Section 8.6](../08_new_architectures/8.6_mla_moe_innovation.md).
+A design in which a model contains many groups of parameters, called experts, and uses only a few of them for each token to reduce computation. The division of labor emerges during training and isn’t assigned by people. The full model stores all the weights and can load experts on demand. See [Section 8.6](../08_new_architectures/8.6_mla_moe_innovation.md).
 
 **Model as a Service (MaaS)**
 Access to cloud-hosted models on demand, with no need to buy GPU servers. The APIs from OpenAI and Anthropic are examples.

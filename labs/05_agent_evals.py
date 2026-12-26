@@ -17,6 +17,7 @@ from statistics import mean
 from typing import Callable
 
 
+RUNS_PER_CASE = 3
 TOKEN_RE = re.compile(r"[A-Za-z0-9_]+|[\u4e00-\u9fff]")
 
 
@@ -93,31 +94,21 @@ def run_eval_suite(agent_func: Callable[[str], str], test_cases: list[dict]) -> 
     details = []
 
     for test in test_cases:
-        output = agent_func(test["query"])
-        detail = {
-            "query": test["query"],
-            "output": output,
-            "consistency": evaluator.consistency_eval(agent_func, test["query"], runs=2),
-        }
-
+        batch = evaluator.consistency_eval(agent_func, test["query"], runs=RUNS_PER_CASE)
+        outputs = batch["outputs"]
+        detail = {"query": test["query"], "consistency": batch}
         if "expected_answer" in test:
-            detail["relevance_score"] = evaluator.relevance_eval(
-                output,
-                test["expected_answer"],
-            )
-
+            detail["relevance_scores"] = [
+                evaluator.relevance_eval(answer, test["expected_answer"]) for answer in outputs
+            ]
         if "context" in test:
-            detail["faithfulness"] = evaluator.faithfulness_eval(
-                output,
-                test["context"],
-            )
-
+            detail["faithfulness"] = [
+                evaluator.faithfulness_eval(answer, test["context"]) for answer in outputs
+            ]
         details.append(detail)
 
     relevance_scores = [
-        item["relevance_score"]
-        for item in details
-        if "relevance_score" in item
+        score for item in details for score in item.get("relevance_scores", [])
     ]
     return {
         "test_cases_evaluated": len(details),
@@ -157,12 +148,17 @@ def evaluate(result: dict) -> dict[str, object]:
     details = result.get("details", [])
     checks = {
         "two_cases_ran": result.get("test_cases_evaluated") == 2 and len(details) == 2,
-        "relevance_is_acceptable": float(result.get("average_relevance") or 0.0) >= 0.8,
+        "relevance_is_acceptable": (
+            all(len(detail.get("relevance_scores", [])) == RUNS_PER_CASE for detail in details)
+            and float(result.get("average_relevance") or 0.0) >= 0.8
+        ),
         "outputs_are_consistent": all(
-            detail["consistency"]["consistency_score"] == 1.0 for detail in details
+            len(detail["consistency"]["outputs"]) == RUNS_PER_CASE
+            and detail["consistency"]["consistency_score"] == 1.0 for detail in details
         ),
         "answers_are_grounded": all(
-            detail.get("faithfulness", {}).get("faithfulness_score") == 1.0
+            len(detail.get("faithfulness", [])) == RUNS_PER_CASE
+            and all(item["faithfulness_score"] == 1.0 for item in detail["faithfulness"])
             for detail in details
         ),
     }

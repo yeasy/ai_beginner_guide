@@ -141,7 +141,7 @@ AI 的一个分支，让计算机从数据中学习规律，而不依靠人工�
 AI 绘画工具，根据文字描述生成图像，可以在网页或 Discord 中使用。详见 [9.2 节](../09_multimodal_genai/9.2_image_generation.md)。
 
 **混合专家（Mixture of Experts，MoE）**
-模型内部有许多组参数，称为“专家”，处理每个 Token 时只启用其中几组，以减少计算量。专家的分工在训练中自动形成，不是人为指定的；全部参数仍要装进内存。详见 [8.6 节](../08_new_architectures/8.6_mla_moe_innovation.md)。
+模型内部有许多组参数，称为“专家”，处理每个 Token 时只启用其中几组，以减少计算量。专家的分工在训练中自动形成。完整模型要保存所有专家的权重，可以按需加载。详见 [8.6 节](../08_new_architectures/8.6_mla_moe_innovation.md)。
 
 **模型即服务（Model as a Service，MaaS）**
 按需调用云端模型的模式，用户不必自己购买 GPU 服务器。OpenAI 和 Anthropic 的 API 都属于这一类。

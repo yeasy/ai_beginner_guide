@@ -64,6 +64,43 @@ class TitleAndStructureTests(unittest.TestCase):
 
 
 class WorkedExampleTests(unittest.TestCase):
+    def test_attention_head_counts_and_pairwise_scaling(self):
+        for edition in ("", "en"):
+            text = read(Path(edition) / "06_llm/6.3_transformer_attention.md")
+            with self.subTest(edition=edition):
+                llama = next(line for line in text.splitlines() if "Llama 3" in line and "128" in line)
+                self.assertRegex(llama, r"8 个键值头|8 key.value heads")
+                self.assertRegex(llama, r"32.*128")
+                table = next(row for row in text.splitlines() if row.startswith("| 长度变为")
+                             or row.startswith("| When the length doubles"))
+                self.assertRegex(table, r"比较次数|pairwise comparisons")
+                self.assertRegex(text, r"3 倍时.*比较次数|triples.*pairwise comparisons")
+
+    def test_offloading_keeps_all_experts_available_without_reserving_all_memory(self):
+        for edition in ("", "en"):
+            for page in ("08_new_architectures/8.6_mla_moe_innovation.md",
+                         "appendices/appendix_a_glossary.md"):
+                text = read(Path(edition) / page)
+                with self.subTest(edition=edition, page=page):
+                    self.assertRegex(text, r"按需加载|on demand")
+                    self.assertNotRegex(text, r"全部参数仍要|全部参数都要放在内存|all the parameters must stay in memory")
+
+    def test_hardware_projections_name_the_compared_configurations(self):
+        for edition in ("", "en"):
+            text = read(Path(edition) / "16_ai_hardware_quantum/16.1_ai_chips.md")
+            with self.subTest(edition=edition):
+                self.assertIn("4,096", text)
+                self.assertIn("32,768", text)
+                self.assertEqual(4096 * 8, 32768)
+                self.assertRegex(text, r"每卡|per GPU")
+
+    def test_reasoning_example_includes_both_directions_of_change(self):
+        for edition in ("", "en"):
+            text = read(Path(edition) / "07_reasoning_models/7.2_how_reasoning_works.md")
+            with self.subTest(edition=edition):
+                self.assertRegex(text, r"GSM8K.*6\.5%.*14\.3%")
+                self.assertRegex(text, r"AQuA.*25\.5%.*20\.6%")
+
     def assert_in_both(self, path: str, chinese: str, english: str) -> None:
         self.assertIn(chinese, read(path))
         self.assertIn(english, read(Path("en") / path))

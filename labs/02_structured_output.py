@@ -37,9 +37,14 @@ def run_experiment() -> dict[str, object]:
 def evaluate(result: dict[str, object]) -> dict[str, object]:
     """Check that valid output passes and both failure modes are rejected."""
     expected = {"valid": True, "extra_field": False, "invalid_json": False}
+    cases = result.get("cases")
     checks = {
         "required_fields_are_exact": result.get("required_fields") == list(REQUIRED_FIELDS),
-        "case_outcomes_match": result.get("cases") == expected,
+        "case_outcomes_match": (
+            isinstance(cases, dict)
+            and cases.keys() == expected.keys()
+            and all(cases[name] is outcome for name, outcome in expected.items())
+        ),
     }
     return {"passed": all(checks.values()), "checks": checks}
 

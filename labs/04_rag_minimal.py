@@ -12,8 +12,8 @@ Pipeline:
 1. Retrieve: rank local document chunks by TF-IDF cosine similarity, plus a small
    exact-keyword bonus (see `retrieve`) that lets a term such as "RAG" outweigh
    common Chinese characters. The bonus is a teaching crutch, not part of TF-IDF.
-2. Augment: format the top chunks into a bounded context block.
-3. Generate: produce an extractive answer from the retrieved context.
+2. Augment: show the top chunks alongside the question.
+3. Generate: extract the answer directly from the ranked hits.
 """
 
 from __future__ import annotations
@@ -122,31 +122,16 @@ def augment_context(query: str, retrieved_docs: list[SearchHit]) -> str:
     return "检索上下文：\n" + "\n".join(context_lines) + f"\n\n问题：{query}"
 
 
-def generate(context: str, query: str) -> str:
-    """
-    Generate a conservative extractive answer.
-
-    A production RAG system would call an LLM here. This local demo instead
-    returns the most relevant retrieved snippets so the file stays runnable
-    without API keys.
-    """
-    if "未检索到相关上下文" in context:
+def generate(hits: list[SearchHit]) -> str:
+    """Quote the retrieved text without parsing the question or display labels."""
+    if not hits:
         return "我没有在本地知识库中找到足够依据，不能可靠回答。"
-
-    evidence = [
-        line.split(" ", 2)[-1]
-        for line in context.splitlines()
-        if line.startswith("[")
-    ]
-    joined = "；".join(evidence)
-    return f"基于检索结果，{query} 的答案是：{joined}"
+    return "基于检索结果：" + "；".join(hit.text for hit in hits)
 
 
 def rag_pipeline(query: str) -> str:
-    """Complete RAG pipeline: Retrieve -> Augment -> Generate."""
-    hits = retrieve(query)
-    context = augment_context(query, hits)
-    return generate(context, query)
+    """Retrieve and answer. The formatted context is only for display."""
+    return generate(retrieve(query))
 
 
 def run_experiment() -> dict[str, object]:
@@ -154,7 +139,7 @@ def run_experiment() -> dict[str, object]:
     query = "RAG 和上下文工程有什么关系？"
     hits = retrieve(query)
     context = augment_context(query, hits)
-    answer = generate(context, query)
+    answer = generate(hits)
     return {
         "query": query,
         "hits": [asdict(hit) for hit in hits],
