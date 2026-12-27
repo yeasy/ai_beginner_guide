@@ -26,6 +26,7 @@ import json
 
 
 TOKEN_RE = re.compile(r"[A-Za-z0-9_]+|[\u4e00-\u9fff]")
+EXPERIMENT_QUERY = "RAG 和上下文工程有什么关系？"
 
 DOCUMENTS = [
     "Transformer 的注意力机制会为查询 token 计算它与其他 token 的相关性。",
@@ -78,9 +79,10 @@ def cosine_similarity(a: dict[str, float], b: dict[str, float]) -> float:
     if not a or not b:
         return 0.0
     shared = set(a) & set(b)
-    dot = sum(a[token] * b[token] for token in shared)
-    norm_a = math.sqrt(sum(value * value for value in a.values()))
-    norm_b = math.sqrt(sum(value * value for value in b.values()))
+    # Keep the score stable when another process iterates the set in a different order.
+    dot = math.fsum(a[token] * b[token] for token in shared)
+    norm_a = math.sqrt(math.fsum(value * value for value in a.values()))
+    norm_b = math.sqrt(math.fsum(value * value for value in b.values()))
     if norm_a == 0 or norm_b == 0:
         return 0.0
     return dot / (norm_a * norm_b)
@@ -126,7 +128,7 @@ def generate(hits: list[SearchHit]) -> str:
     """Quote the retrieved text without parsing the question or display labels."""
     if not hits:
         return "我没有在本地知识库中找到足够依据，不能可靠回答。"
-    return "基于检索结果：" + "；".join(hit.text for hit in hits)
+    return "基于检索结果：\n" + "\n".join(hit.text for hit in hits)
 
 
 def rag_pipeline(query: str) -> str:
@@ -136,7 +138,7 @@ def rag_pipeline(query: str) -> str:
 
 def run_experiment() -> dict[str, object]:
     """Run one fixed query and return the complete retrieval trace."""
-    query = "RAG 和上下文工程有什么关系？"
+    query = EXPERIMENT_QUERY
     hits = retrieve(query)
     context = augment_context(query, hits)
     answer = generate(hits)
@@ -149,15 +151,23 @@ def run_experiment() -> dict[str, object]:
 
 
 def evaluate(result: dict[str, object]) -> dict[str, object]:
-    """Confirm retrieval, context assembly, and grounded generation."""
-    hits = result.get("hits", [])
-    answer = str(result.get("answer", ""))
-    context = str(result.get("context", ""))
-    evidence = hits[0]["text"] if hits else ""
+    """Check this fixed, extractive exercise against the local corpus."""
+    hits = retrieve(EXPERIMENT_QUERY)
+    trace_matches = (
+        bool(hits)
+        and result.get("query") == EXPERIMENT_QUERY
+        and result.get("hits") == [asdict(hit) for hit in hits]
+        and all(hit.text in DOCUMENTS for hit in hits)
+    )
+    # Check the two outputs independently of the functions being graded.
+    rows = [f"[{hit.rank}] score={hit.score:.3f} {hit.text}" for hit in hits]
+    expected_context = "\n".join(["检索上下文：", *rows, "", f"问题：{EXPERIMENT_QUERY}"])
+    expected_lines = ["基于检索结果："] + [hit.text for hit in hits]
+    answer = result.get("answer")
     checks = {
-        "retrieved_relevant_context": "RAG" in evidence,
-        "context_is_explicit": bool(evidence) and "检索上下文" in context and evidence in context,
-        "answer_is_grounded": bool(evidence) and "基于检索结果" in answer and evidence in answer,
+        "retrieved_relevant_context": trace_matches and "RAG" in hits[0].text,
+        "context_is_explicit": trace_matches and result.get("context") == expected_context,
+        "answer_is_grounded": trace_matches and isinstance(answer, str) and answer.split("\n") == expected_lines,
     }
     return {"passed": all(checks.values()), "checks": checks}
 

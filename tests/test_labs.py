@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import os
+import subprocess
 import sys
 import unittest
 from pathlib import Path
@@ -154,6 +156,42 @@ class LabContractTests(unittest.TestCase):
         for change in ({"context": "检索上下文："}, {"hits": []}, {"answer": "基于检索结果"}):
             with self.subTest(change=change):
                 self.assertFalse(lab.evaluate({**result, **change})["passed"])
+
+    def test_lab_04_rejects_extra_or_missing_evidence(self) -> None:
+        lab = load_lab("04_rag_minimal.py")
+        result = lab.run_experiment()
+        last = result["hits"][-1]["text"]
+        for change in (
+            {"answer": result["answer"] + "检索能保证答案正确。"},
+            {"answer": result["answer"].replace(last, "")},
+            {"context": result["context"].replace(last, "")},
+            {"hits": result["hits"][:-1]},
+            {"hits": [None]},
+        ):
+            with self.subTest(field=next(iter(change))):
+                self.assertFalse(lab.evaluate({**result, **change})["passed"])
+
+        # Even a consistent but invented quote is not in the local corpus.
+        forged = json.loads(json.dumps(result, ensure_ascii=False).replace(last, "编造的引文。"))
+        self.assertFalse(lab.evaluate(forged)["passed"])
+
+    def test_lab_04_grades_context_independently_of_its_formatter(self) -> None:
+        lab = load_lab("04_rag_minimal.py")
+        original = lab.augment_context
+        lab.augment_context = lambda query, hits: original(query, hits[:1])
+        result = lab.run_experiment()
+        self.assertGreater(len(result["hits"]), 1)
+        self.assertFalse(lab.evaluate(result)["checks"]["context_is_explicit"])
+
+    def test_lab_04_accepts_results_from_other_processes(self) -> None:
+        lab = load_lab("04_rag_minimal.py")
+        for seed in ("0", "1"):
+            output = subprocess.check_output(
+                [sys.executable, "-B", lab.__file__],
+                env={**os.environ, "PYTHONHASHSEED": seed},
+            )
+            with self.subTest(seed=seed):
+                self.assertTrue(lab.evaluate(json.loads(output)["result"])["passed"])
 
     def test_lab_05_returns_two_case_eval_report(self) -> None:
         result = load_lab("05_agent_evals.py").run_experiment()
