@@ -21,7 +21,7 @@
 * [第三章 AI 技术生态与工具全景](03_ai_ecosystem/README.md)
   * [3.1 盖房子的艺术](03_ai_ecosystem/3.1_tech_stack.md)
   * [3.2 选云厂商就像选厨房](03_ai_ecosystem/3.2_platforms.md)
-  * [3.3 开源的盛宴：Hold 住你的 Hugging Face](03_ai_ecosystem/3.3_frameworks.md)
+  * [3.3 开源的盛宴：框架与 Hugging Face](03_ai_ecosystem/3.3_frameworks.md)
   * [3.4 中央厨房与自热火锅](03_ai_ecosystem/3.4_cloud_edge.md)
   * [本章小结](03_ai_ecosystem/summary.md)
 
@@ -41,7 +41,7 @@
   * [5.2 深度学习训练](05_deep_learning/5.2_techniques.md)
   * [5.3 深度学习架构](05_deep_learning/5.3_architectures.md)
   * [5.4 深度学习的局限性](05_deep_learning/5.4_challenges.md)
-  * [5.5 数学直觉：理解神经网络的灵魂（可选）](05_deep_learning/5.5_math_intuition.md)
+  * [5.5 神经网络背后的数学（可选）](05_deep_learning/5.5_math_intuition.md)
   * [本章小结](05_deep_learning/summary.md)
 
 * [第六章 大语言模型详解](06_llm/README.md)
@@ -56,8 +56,8 @@
 * [第七章 推理模型与推理计算](07_reasoning_models/README.md)
   * [7.1 两种思维方式：System 1 vs System 2](07_reasoning_models/7.1_system1_vs_system2.md)
   * [7.2 推理模型的工作原理](07_reasoning_models/7.2_how_reasoning_works.md)
-  * [7.3 推理计算：新的 AI 范式](07_reasoning_models/7.3_inference_compute.md)
-  * [7.4 主流推理模型深度对比](07_reasoning_models/7.4_major_reasoning_models.md)
+  * [7.3 推理计算：回答时多花算力](07_reasoning_models/7.3_inference_compute.md)
+  * [7.4 主流推理模型比较](07_reasoning_models/7.4_major_reasoning_models.md)
   * [7.5 推理模型的局限与成本](07_reasoning_models/7.5_limitations_costs.md)
   * [本章小结](07_reasoning_models/summary.md)
 

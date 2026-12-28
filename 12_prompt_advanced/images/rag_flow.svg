@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 768" width="480" height="768" role="img" aria-labelledby="rag_flow-t rag_flow-d" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="16" fill="#161616">
+<title id="rag_flow-t">检索增强生成（RAG）的过程</title>
+<desc id="rag_flow-d">第一步，员工提问：我们的休假政策是什么？第二步，系统检索。《员工手册》事先切成考勤、休假、报销等小段，系统找出休假一段：员工每年享受 20 天带薪假期。第三步，系统把要求、这段资料和问题拼成提示词。第四步，模型作答：每年有 20 天带薪假期，依据是《员工手册》休假一节。第二步出错时，没找到，应当回答手册里没有写；找错段落，就会照着错误的资料作答，读起来仍然通顺。</desc>
+<defs><marker id="rag_flow-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="rag_flow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker></defs>
+<rect width="480" height="768" fill="#FFFFFF"/>
+<rect x="12" y="12" width="424" height="72" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="40" font-size="17" font-weight="600">1  提问</text>
+<text x="420" y="40" font-size="15" text-anchor="end" fill="#393939">员工</text>
+<text x="28" y="68" font-size="16">“我们的休假政策是什么？”</text>
+<path d="M224 88L224 108" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#rag_flow-a)"/>
+<rect x="12" y="112" width="424" height="206" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="140" font-size="17" font-weight="600">2  检索</text>
+<text x="420" y="140" font-size="15" text-anchor="end" fill="#393939">系统完成</text>
+<text x="28" y="168" font-size="15" fill="#393939">《员工手册》事先切成小段，找出相关的一段</text>
+<rect x="28" y="182" width="392" height="37" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="40" y="206.5" font-size="16" font-weight="600">考勤</text>
+<text x="92" y="206.5" font-size="16" fill="#393939">迟到须说明原因</text>
+<rect x="28" y="225" width="392" height="37" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="40" y="249.5" font-size="16" font-weight="600">休假</text>
+<text x="92" y="249.5" font-size="16">员工每年享受 20 天带薪假期</text>
+<rect x="28" y="268" width="392" height="37" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="40" y="292.5" font-size="16" font-weight="600">报销</text>
+<text x="92" y="292.5" font-size="16" fill="#393939">凭发票申请</text>
+<path d="M224 322L224 342" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#rag_flow-a)"/>
+<rect x="12" y="346" width="424" height="158" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="374" font-size="17" font-weight="600">3  拼成提示词</text>
+<text x="420" y="374" font-size="15" text-anchor="end" fill="#393939">系统完成</text>
+<rect x="28" y="386" width="392" height="106" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="40" y="410" font-size="16">请只根据资料回答，资料里没有就直说。</text>
+<rect x="34" y="424" width="380" height="31" rx="5" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1"/>
+<text x="40" y="445" font-size="16">资料：员工每年享受 20 天带薪假期。</text>
+<text x="40" y="478" font-size="16">问题：我们的休假政策是什么？</text>
+<path d="M224 508L224 528" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#rag_flow-a)"/>
+<rect x="12" y="532" width="424" height="98" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="560" font-size="17" font-weight="600">4  作答</text>
+<text x="420" y="560" font-size="15" text-anchor="end" fill="#393939">模型完成</text>
+<text x="28" y="588" font-size="16">“每年有 20 天带薪假期。</text>
+<text x="28" y="613" font-size="15" fill="#393939">依据：《员工手册》休假一节。”</text>
+<path d="M440 243L448 243Q456 243 456 251L456 654" fill="none" stroke="#FA4D56" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#rag_flow-r)"/>
+<rect x="12" y="658" width="456" height="98" rx="10" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="28" y="685" font-size="17" font-weight="600">第 2 步出错时</text>
+<text x="28" y="712" font-size="16" font-weight="600">没找到</text>
+<text x="110" y="712" font-size="16">应当回答“手册里没有写”</text>
+<text x="28" y="739" font-size="16" font-weight="600">找错段落</text>
+<text x="110" y="739" font-size="16">照着错误的资料作答，读起来仍然通顺</text>
+</svg>

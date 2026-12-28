@@ -20,7 +20,7 @@ Tracks A and B specify where to begin, what to produce, and how to assess the re
 
 - A record of three rounds of prompt refinement
 - A fact-checking checklist
-- A workflow card for one of your own use cases
+- A workflow card for your chosen task that lists its steps, which ones AI handles, and how you check the results
 
 **Completion Criteria**
 
@@ -75,7 +75,7 @@ The times below are rough estimates based on about five hours of study a week. T
 1. **Learning the tools**: Choose one or two conversational AI tools from [Appendix B](appendix_b_tools.md). Learn to ask questions, upload files, and check answers.
 2. **Prompting basics**: Use the [BROKE framework](../11_prompt_basics/11.2_principles.md) to spell out the background, role, objectives, and key results.
 3. **Everyday applications**: Try using AI to write weekly reports, translate articles, and plan trips.
-4. **Multimodal AI**: Generate a few images with a tool such as Kling or Jimeng.
+4. **Images and video**: Generate a few images with Jimeng and a short video with Kling.
 
 **Milestone**: You can decide when to use a search engine and when to use AI, and you verify the key facts AI gives you.
 

@@ -15,5 +15,5 @@ This chapter starts with two modes of human thinking to show what problem reason
 - **7.1 Two Ways of Thinking: System 1 vs. System 2**: Which questions allow a quick reply, and which need careful thought
 - **7.2 How Reasoning Models Work**: What a model does with the extra time
 - **7.3 Inference-Time Compute**: Why spending more compute on each answer can improve AI
-- **7.4 An In-Depth Comparison of Leading Reasoning Models**: What OpenAI, Claude, DeepSeek-R1, and Gemini Deep Research are each good for
+- **7.4 Comparing Leading Reasoning Models**: What OpenAI, Claude, DeepSeek-R1, and Gemini Deep Research are each good for
 - **7.5 Limitations and Costs of Reasoning Models**: The price of thinking longer, and the problems it cannot solve

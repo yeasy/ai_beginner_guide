@@ -16,7 +16,7 @@
 - **[附录 A](../appendices/appendix_a_glossary.md)**：常用术语表
 - **[附录 B](../appendices/appendix_b_tools.md)**：常用 AI 工具速查清单
 - **[附录 C](../appendices/appendix_c_resources.md)**：推荐阅读与学习资源
-- **[附录 D](../appendices/appendix_d_learning_path.md)**：从小白到高手的进阶路线图
+- **[附录 D](../appendices/appendix_d_learning_path.md)**：AI 学习路线图
 - **[附录 E](../labs/README.md)**：可以自己运行的实验代码
 - **[附录 F](../appendices/appendix_f_volatile_facts.md)**：型号、价格等快变事实核验表
 

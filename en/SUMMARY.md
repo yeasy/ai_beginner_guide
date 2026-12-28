@@ -57,7 +57,7 @@
   * [7.1 Two Ways of Thinking: System 1 vs. System 2](07_reasoning_models/7.1_system1_vs_system2.md)
   * [7.2 How Reasoning Models Work](07_reasoning_models/7.2_how_reasoning_works.md)
   * [7.3 Inference-Time Compute: A New Paradigm for AI](07_reasoning_models/7.3_inference_compute.md)
-  * [7.4 An In-Depth Comparison of Leading Reasoning Models](07_reasoning_models/7.4_major_reasoning_models.md)
+  * [7.4 Comparing Leading Reasoning Models](07_reasoning_models/7.4_major_reasoning_models.md)
   * [7.5 Limitations and Costs of Reasoning Models](07_reasoning_models/7.5_limitations_costs.md)
   * [Chapter Summary](07_reasoning_models/summary.md)
 

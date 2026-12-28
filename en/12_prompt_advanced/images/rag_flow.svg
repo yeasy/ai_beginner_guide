@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 768" width="480" height="768" role="img" aria-labelledby="rag_flow-t rag_flow-d" font-family="Inter, Helvetica, Arial, sans-serif" font-size="16" fill="#161616">
+<title id="rag_flow-t">How retrieval-augmented generation (RAG) works</title>
+<desc id="rag_flow-d">Step 1: an employee asks, What is our vacation policy? Step 2: the system retrieves. The employee handbook was split into short passages in advance, such as attendance, vacation, and expenses, and the system finds the vacation passage: 20 days of paid vacation per year. Step 3: the system combines the instructions, that passage, and the question into a prompt. Step 4: the model answers, You get 20 days of paid vacation per year, citing the vacation section of the employee handbook. If step 2 fails because nothing is found, the answer should say that the handbook does not cover it. If the wrong passage is found, the answer is wrong but still reads well.</desc>
+<defs><marker id="rag_flow-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8D8D8D"/></marker><marker id="rag_flow-r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L10 5L0 10z" fill="#FA4D56"/></marker></defs>
+<rect width="480" height="768" fill="#FFFFFF"/>
+<rect x="12" y="12" width="424" height="72" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="40" font-size="17" font-weight="600">1  Ask</text>
+<text x="420" y="40" font-size="15" text-anchor="end" fill="#393939">Employee</text>
+<text x="28" y="68" font-size="16">“What is our vacation policy?”</text>
+<path d="M224 88L224 108" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#rag_flow-a)"/>
+<rect x="12" y="112" width="424" height="206" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="140" font-size="17" font-weight="600">2  Retrieve</text>
+<text x="420" y="140" font-size="15" text-anchor="end" fill="#393939">Done by the system</text>
+<text x="28" y="168" font-size="15" fill="#393939">The handbook, split into short passages in advance</text>
+<rect x="28" y="182" width="392" height="37" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="40" y="206.5" font-size="16" font-weight="600">Attendance</text>
+<text x="140" y="206.5" font-size="16" fill="#393939">Explain any late arrival</text>
+<rect x="28" y="225" width="392" height="37" rx="6" fill="#D0E2FF" stroke="#0F62FE" stroke-width="2"/>
+<text x="40" y="249.5" font-size="16" font-weight="600">Vacation</text>
+<text x="140" y="249.5" font-size="16">20 days of paid vacation per year</text>
+<rect x="28" y="268" width="392" height="37" rx="6" fill="#FFFFFF" stroke="#DDE1E6" stroke-width="1"/>
+<text x="40" y="292.5" font-size="16" font-weight="600">Expenses</text>
+<text x="140" y="292.5" font-size="16" fill="#393939">Submit receipts with claims</text>
+<path d="M224 322L224 342" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#rag_flow-a)"/>
+<rect x="12" y="346" width="424" height="158" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="374" font-size="17" font-weight="600">3  Build the prompt</text>
+<text x="420" y="374" font-size="15" text-anchor="end" fill="#393939">Done by the system</text>
+<rect x="28" y="386" width="392" height="106" rx="6" fill="#FFFFFF" stroke="#A8A8A8" stroke-width="1"/>
+<text x="40" y="410" font-size="16">Use only this source. If it has no answer, say so.</text>
+<rect x="34" y="424" width="380" height="31" rx="5" fill="#D0E2FF" stroke="#0F62FE" stroke-width="1"/>
+<text x="40" y="445" font-size="16">Source: 20 days of paid vacation per year.</text>
+<text x="40" y="478" font-size="16">Question: What is our vacation policy?</text>
+<path d="M224 508L224 528" fill="none" stroke="#8D8D8D" stroke-width="2" marker-end="url(#rag_flow-a)"/>
+<rect x="12" y="532" width="424" height="98" rx="10" fill="#F7F8FA" stroke="#DDE1E6" stroke-width="1"/>
+<text x="28" y="560" font-size="17" font-weight="600">4  Answer</text>
+<text x="420" y="560" font-size="15" text-anchor="end" fill="#393939">Done by the model</text>
+<text x="28" y="588" font-size="16">“You get 20 days of paid vacation per year.</text>
+<text x="28" y="613" font-size="15" fill="#393939">Source: Employee Handbook, Vacation section.”</text>
+<path d="M440 243L448 243Q456 243 456 251L456 654" fill="none" stroke="#FA4D56" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#rag_flow-r)"/>
+<rect x="12" y="658" width="456" height="98" rx="10" fill="#FFF1F1" stroke="#FA4D56" stroke-width="1"/>
+<text x="28" y="685" font-size="17" font-weight="600">If step 2 goes wrong</text>
+<text x="28" y="712" font-size="16" font-weight="600">Nothing found</text>
+<text x="156" y="712" font-size="16">Should say “not in the handbook”</text>
+<text x="28" y="739" font-size="16" font-weight="600">Wrong passage</text>
+<text x="156" y="739" font-size="16">A wrong answer that still reads well</text>
+</svg>

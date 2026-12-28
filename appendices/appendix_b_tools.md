@@ -12,7 +12,7 @@ ChatGPT、Claude 和 Gemini 在中国大陆的使用受到限制，注册前先�
 | :--- | :--- | :--- | :--- |
 | **ChatGPT** | [chatgpt.com](https://chatgpt.com) | 综合能力均衡 | 综合问答、逻辑分析、编程 |
 | **Claude** | [claude.ai](https://claude.ai) | 常用于长文阅读和写作 | 长文阅读、创意写作、代码预览 |
-| **Gemini** | [gemini.google.com](https://gemini.google.com) | 生态整合能力强 | 多模态输入、视频分析（免费版限 5 分钟） |
+| **Gemini** | [gemini.google.com](https://gemini.google.com) | 能连接 Gmail、日历等 Google 服务 | 多模态输入、视频分析（免费版限 5 分钟） |
 | **千问** | [qianwen.com](https://www.qianwen.com/) | 阿里的 AI 助手 | 问答、写作、翻译 |
 | **DeepSeek** | [deepseek.com](https://www.deepseek.com/) | 界面简洁，擅长推理 | 解题、写代码、分析问题 |
 | **豆包** | [doubao.com](https://www.doubao.com/) | 支持语音和视频通话 | 日常问答、口语练习 |
