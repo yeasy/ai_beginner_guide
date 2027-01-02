@@ -7,7 +7,7 @@
 * [第一章 走进人工智能世界](01_ai_intro/README.md)
   * [1.1 那个永远认不出猫的超级计算机](01_ai_intro/1.1_what_is_ai.md)
   * [1.2 达特茅斯的夏天与漫长的寒冬](01_ai_intro/1.2_ai_history.md)
-  * [1.3 为什么贾维斯还不够聪明？](01_ai_intro/1.3_ai_types.md)
+  * [1.3 为什么现实里还没有贾维斯？](01_ai_intro/1.3_ai_types.md)
   * [1.4 消失的收银员与看不见的算法](01_ai_intro/1.4_ai_applications.md)
   * [本章小结](01_ai_intro/summary.md)
 
